@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T07:38:27+00:00",
+  "updated_at": "2026-11-29T07:13:24+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 9,
+  "new_items": 0,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -19,19 +19,19 @@
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
-      "Crossref: consequential life cycle assessment allocation",
-      "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: hydrogen life cycle assessment"
-    ],
-    "errors": [
-      "EU 집행위원회 역내시장·산업총국",
       "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: end of life vehicles environmental impact",
+      "Crossref: hydrogen life cycle assessment",
+      "Crossref: product environmental footprint ecodesign regulation"
+    ],
+    "errors": [
+      "EU 집행위원회 역내시장·산업총국",
+      "Crossref: consequential life cycle assessment allocation",
+      "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
-      "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
     ]
   },
@@ -1052,7 +1052,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-11-26"
+      "source_last_attempt": "2026-11-29"
     },
     {
       "id": "d776660b1627c6",
@@ -2012,13 +2012,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "UNFCCC 공식 뉴스",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-11-26"
+      "source_last_attempt": "2026-11-29",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "COP31 concluded with important agreements in key negotiations items, such as on a Just Transition, and concrete real-economy progress across the Global Climate Action Agenda, including a major boost for electrification.",
+          "Across these two parallel and complimentary tracks of the UN Climate Conferences (COPs) – negotiations and the Action Agenda – the progress achieved at COP31 will help strengthen the foundations of implementation. This is vital to help convert pledges and targets into more real-world outcomes, with more benefits for more people.",
+          "However, Parties did not reach agreement on the Presidency-Led “Cover Decision” announced at pre-COP in October by the COP31 Presidency of Türkiye and the President of COP31 Negotiations of Australia, with flow-on impacts across a range of important issues and other mandated negotiations items."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "COP31 concluded with important agreements in key negotiations items, such as on a Just Transition, and concrete real-economy progress across the Global Climate Action Agenda, including a major boost for electrification.",
+          "Across these two parallel and complimentary tracks of the UN Climate Conferences (COPs) – negotiations and the Action Agenda – the progress achieved at COP31 will help strengthen the foundations of implementation. This is vital to help convert pledges and targets into more real-world outcomes, with more benefits for more people.",
+          "However, Parties did not reach agreement on the Presidency-Led “Cover Decision” announced at pre-COP in October by the COP31 Presidency of Türkiye and the President of COP31 Negotiations of Australia, with flow-on impacts across a range of important issues and other mandated negotiations items.",
+          "“I share the deep disappointment of many that COP31 has been unable to agree on issues related to the Presidency-Led Decision. There are lessons that must be learnt. Our process must follow the science and meet the challenge,” UN Climate Change Executive Secretary Simon Stiell said, at the conclusion of COP31.",
+          "“At this COP, key negotiating decisions have been made including on a Just Transition. Fairness and inclusion in the climate fight is essential. We must also recognise that this COP process has two tracks. And across the Action Agenda, COP31 has delivered real progress and concrete results.”"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "8338920bcceee6",
