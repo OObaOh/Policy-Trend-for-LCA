@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T08:02:11+00:00",
+  "updated_at": "2026-12-01T15:57:31+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 2,
+  "new_items": 18,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -19,6 +19,8 @@
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
+      "Crossref: consequential life cycle assessment allocation",
+      "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
@@ -30,12 +32,728 @@
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "EU 집행위원회 역내시장·산업총국",
-      "Crossref: consequential life cycle assessment allocation",
-      "Crossref: waste management life cycle assessment"
+      "EU 집행위원회 역내시장·산업총국"
     ]
   },
   "articles": [
+    {
+      "id": "fd99bc07a9c624",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Notice: UK carbon management innovation challenge",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/uk-carbon-management-innovation-challenge",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "CCUS"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Accelerating the development, demonstration and commercialisation of innovative solutions for carbon capture and greenhouse gas removal in the UK.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG",
+        "CCUS"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK carbon management innovation challenge (accessible webpage)",
+          "UK carbon management innovation challenge: challenge coalition guidance (expression of interest closed)",
+          "UK carbon management innovation challenge: challenge coalition guidance (accessible webpage) (expression of interest closed)"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK carbon management innovation challenge (accessible webpage)",
+          "UK carbon management innovation challenge: challenge coalition guidance (expression of interest closed)",
+          "UK carbon management innovation challenge: challenge coalition guidance (accessible webpage) (expression of interest closed)",
+          "The UK carbon management innovation challenge is part of the UK cleantech innovation challenges programme. It aims to accelerate the development, demonstration and commercialisation of innovative solutions for carbon capture and greenhouse gas removal in the UK. This publication presents the challenge statement and how the challenge will work, incl",
+          "The Coalition for the Carbon Management Innovation Challenge was established in November 2026. More details about the coalition can be found at Coalition for the UK Carbon Management Innovation Challenge ."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "f68b319879d39e",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2027",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2027",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "DESNZ"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 6,
+      "priority": "참고",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "e9a2f6e1fa8a41",
+      "date": "2026-12-01",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "유엔환경계획과 손잡고 환경문제 인공지능 해법 찾는다",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1912140",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "99432d6c1d8e8c",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Statistics at DESNZ",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero/about/statistics",
+      "doi": "",
+      "tags": [
+        "DESNZ"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "We publish data and statistics on emissions, energy sources, prices and efficiency, fuel poverty, and public attitudes towards energy policy.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "987ba0a2671e50",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: UK and England soil nutrient balances, 1990 - 2024 (new methodology)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/statistics/announcements/uk-and-england-soil-nutrient-balances-1990-2024-new-methodology",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Annual estimates of inputs and offtake of nitrogen and phosphorus on agricultural land, produced using a dynamic approach aligned with the Agricultural Emission Inventory. A summary of the methodological update will be published alongside the statistical release, with a full methodology report published on Defra Science Search in Spring 2027.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "71439c33ab3308",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Spring 2027",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-spring-2027",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "DESNZ"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 6,
+      "priority": "참고",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "360092b24a4c96",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Corporate report: Advisory Committee on Releases to the Environment (ACRE) framework document: December 2026",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/advisory-committee-on-releases-to-the-environment-acre-framework-document-december-2026",
+      "doi": "",
+      "tags": [
+        "ACRE"
+      ],
+      "document_type": "연구보고서",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "This document sets out the broad framework within which the Advisory Committee on Releases to the Environment (ACRE) and Defra operate.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "31977b56296b47",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Winter 2026",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-winter-2026",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "DESNZ"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 6,
+      "priority": "참고",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "2d940ff9bf076a",
+      "date": "2026-12-01",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: DESNZ Public Attitudes Tracker: Summer 2027",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistics/announcements/desnz-public-attitudes-tracker-summer-2027",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "DESNZ"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 6,
+      "priority": "참고",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Findings from the Public Attitudes Tracker, a triannual survey that measures public awareness, attitudes, and behaviours regarding topics relevant to the Department for Energy Security and Net Zero."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "f25e17b9a1f7a3",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Scrapped vehicle recycling reaches 89% across EU",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=End-of-life_vehicle_statistics",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "According to Eurostat, around 4.7 million passenger cars and light vans weighing 5.5 million tonnes were scrapped in 2024, with 89.0% of materials reused or recycled and 94.0% reused or recovered.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "4.7 million passenger cars, vans and other light goods vehicles were scrapped in the EU in 2024.",
+          "The total weight of passenger cars, vans and other light goods vehicles scrapped in the EU in 2024 was 5.5 million tonnes; 94.0% of the parts and materials were reused and recovered, while 89.0% were reused and recycled.",
+          "End-of-life vehicles are vehicles that have ended their useful service and are processed as waste; in practice, they are dismantled, shredded, or otherwise disposed. During the dismantling phase, spare parts of the vehicle may be separated and reused for repairing vehicles in service (reuse operation). The rest of the dismantled vehicle will underg"
+        ],
+        "research_ideas": [
+          {
+            "title": "자동차 공급망 제품단위 탄소발자국의 데이터 품질과 배분규칙 연구",
+            "research_question": "품목별 원재료 구성과 공정 할당·데이터 품질 차이가 자동차부품 PCF 불확실성을 얼마나 설명하는가?",
+            "methodology": "Catena-X·ISO 14067·DQR 요구사항 및 할당법 비교·민감도 분석",
+            "novelty": "제품 PCF의 데이터 출처·검증체계와 방법론의 연결을 탐색하는 가설",
+            "data": "공개 IMDS 예시, 소재별 LCI, 공급망 양식, 국가별 전력배출계수"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "4.7 million passenger cars, vans and other light goods vehicles were scrapped in the EU in 2024.",
+          "The total weight of passenger cars, vans and other light goods vehicles scrapped in the EU in 2024 was 5.5 million tonnes; 94.0% of the parts and materials were reused and recovered, while 89.0% were reused and recycled.",
+          "End-of-life vehicles are vehicles that have ended their useful service and are processed as waste; in practice, they are dismantled, shredded, or otherwise disposed. During the dismantling phase, spare parts of the vehicle may be separated and reused for repairing vehicles in service (reuse operation). The rest of the dismantled vehicle will underg",
+          "The data cover end-of-life passenger cars and light goods vehicles such as vans and pick-ups. Information and data are based on Directive 2000/53/EC on End-of-Life Vehicles and Commission Decision 2005/293/EC , which lays down rules on monitoring the reuse/recovery and reuse/recycling of end-of-life vehicles according to the definition of these ope",
+          "Compliance with targets on reuse/recycling and reuse/recovery for end-of-life vehicles"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "e9df3c5de3f9e4",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "UK ETS scope expansion: emissions from international maritime voyages",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-emissions-from-international-maritime-voyages",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "ETS"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The UK ETS Authority is seeking input on proposals for expanding the UK Emissions Trading Scheme to emissions from international maritime.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK ETS scope expansion: emissions from international maritime voyages - summary of responses",
+          "The UK ETS Authority is seeking input on proposals for expanding the UK Emissions Trading Scheme to emissions from international maritime.",
+          "As part of the November 2024 consultation on UK ETS expansion to the maritime sector , we included a section and questions on the possibility of bringing a share of emissions from international voyages to and from the UK into the UK ETS . Responses were generally supportive of this expansion."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK ETS scope expansion: emissions from international maritime voyages - summary of responses",
+          "The UK ETS Authority is seeking input on proposals for expanding the UK Emissions Trading Scheme to emissions from international maritime.",
+          "As part of the November 2024 consultation on UK ETS expansion to the maritime sector , we included a section and questions on the possibility of bringing a share of emissions from international voyages to and from the UK into the UK ETS . Responses were generally supportive of this expansion.",
+          "The Authority confirmed some of the technical aspects of expanding the UK ETS to cover maritime emissions in an interim Authority Response in July 2025. This included the intention to expand the UK ETS to include emissions from international voyages. This, therefore, is a full consultation on the proposed expansion of the UK ETS to a share of emiss",
+          "UK ETS: Scope expansion - emissions from international maritime voyages consultation"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c9e69e348cd1ec",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission seeks views on urban wastewater EPR exemptions",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en",
+      "doi": "",
+      "tags": [
+        "EPR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The evidence gathered on extended producer responsibility (EPR) exceptions will shape an implementing decision that sets out who qualifies.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The European Commission has launched a call for evidence on exemptions from extended producer responsibility (EPR) linked to urban wastewater treatment.",
+          "The evidence will inform a Commission implementing decision setting criteria for when certain medicinal products for human use and cosmetic products may be exempted from contributing to the costs of removing micropollutants from urban wastewater.",
+          "Under the recast Urban Wastewater Treatment Directive , quaternary treatment to remove micropollutants must be phased in by 2045."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The European Commission has launched a call for evidence on exemptions from extended producer responsibility (EPR) linked to urban wastewater treatment.",
+          "The evidence will inform a Commission implementing decision setting criteria for when certain medicinal products for human use and cosmetic products may be exempted from contributing to the costs of removing micropollutants from urban wastewater.",
+          "Under the recast Urban Wastewater Treatment Directive , quaternary treatment to remove micropollutants must be phased in by 2045.",
+          "The Directive also introduced an extended producer responsibility system requiring producers of medicinal products for human use and cosmetic products to cover at least 80% of the related treatment costs. However, Member States must exempt producers who can demonstrate that substances in their products are rapidly biodegradable in wastewater or do ",
+          "Exemption from extended producer responsibility concerning urban wastewater treatment | Have your say"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "af8f58356c376b",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "UK Emissions Trading Scheme: Regional aviation connectivity",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-regional-aviation-connectivity",
+      "doi": "",
+      "tags": [
+        "할당·시스템경계",
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The UK ETS Authority is seeking views on the impact of the end of aviation free allocation in 2026 on regional connectivity.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "할당·시스템경계",
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK Emissions Trading Scheme: Regional aviation connectivity - summary of responses",
+          "The UK ETS Authority is seeking views on the impact of the end of aviation free allocation in 2026 on regional connectivity.",
+          "The UK Emissions Trading Scheme (UK ETS) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking views on:"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK Emissions Trading Scheme: Regional aviation connectivity - summary of responses",
+          "The UK ETS Authority is seeking views on the impact of the end of aviation free allocation in 2026 on regional connectivity.",
+          "The UK Emissions Trading Scheme (UK ETS) Authority (UK Government, Scottish Government, Welsh Government and the Department of Agriculture, Environment and Rural Affairs for Northern Ireland) is seeking views on:",
+          "whether intervention is needed to support regional aviation connectivity in the UK, in the context of the end of free allocation for UK ETS aircraft operators in 2026",
+          "UK Emissions Trading Scheme: Impact of end of aviation free allocation on regional connectivity"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a48494b64df4b5",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/uk-emissions-trading-scheme-treatment-of-sustainable-aviation-fuel",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The UK ETS Authority is seeking views on options for the future treatment of sustainable aviation fuels (SAF) in the UK ETS.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel - summary of responses",
+          "The UK ETS Authority is seeking views on options for the future treatment of sustainable aviation fuels (SAF) in the UK ETS.",
+          "In June 2023, the UK ETS Authority made a commitment to develop, then consult on, proposals regarding the claiming of emissions reductions from sustainable aviation fuels ( SAF ) by aircraft operators under the UK ETS ."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK Emissions Trading Scheme: Treatment of sustainable aviation fuel - summary of responses",
+          "The UK ETS Authority is seeking views on options for the future treatment of sustainable aviation fuels (SAF) in the UK ETS.",
+          "In June 2023, the UK ETS Authority made a commitment to develop, then consult on, proposals regarding the claiming of emissions reductions from sustainable aviation fuels ( SAF ) by aircraft operators under the UK ETS .",
+          "UK Emissions Trading Scheme (ETS): Treatment of sustainable aviation fuel (SAF) consultation",
+          "UK Emissions Trading Scheme (ETS): Treatment of sustainable aviation fuel (SAF) consultation (accessible webpage)"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "9116be21ef74ef",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Innovative Materialien, geschlossene Kreisläufe, neue Perspektiven: Zehn Preisträgerinnen und Preisträger erhalten den Bundespreis Ecodesign 2026",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/innovative-materialien-geschlossene-kreislaeufe-neue-perspektiven-zehn-preistraegerinnen-und-preistraeger-erhalten-den-bundespreis-ecodesign-2026",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Der Bundespreis Ecodesign 2026 zeigt, dass umweltfreundliches Design längst über die Gestaltung einzelner Produkte hinausgeht. Es verändert Produktionsprozesse und eröffnet Perspektiven für eine ressourcenschonende Wirtschaft.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "73ce33e0f9d4f2",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "EU recycling rate climbs to 61% as landfilling drops to 17%",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Waste_management_indicators",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리",
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "New Eurostat figures show the EU recycled 61% of its domestically generated waste in 2024 — up from 53% in 2010 — while cutting landfilled waste by 60 million tonnes over the same period.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 36,
+      "priority": "필독",
+      "priority_reasons": [
+        "폐기물관리·처리",
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "EU waste policy aims at establishing a circular economy where materials and resources are maintained in the economy for as long as possible, and where the disposal of waste is the last option of waste management. This set of waste management indicators provided by Eurostat is a way to monitor progress towards more recycling and less disposal. The s",
+          "recycling accounted for 60.7% or 398 million tonnes",
+          "The increase in recycling and energy recovery resulted in a diversion of waste from landfills. The landfilled amounts decreased from 2010 to 2024 by 60 million tonnes resulting in a landfill rate of 17% in 2024."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "EU waste policy aims at establishing a circular economy where materials and resources are maintained in the economy for as long as possible, and where the disposal of waste is the last option of waste management. This set of waste management indicators provided by Eurostat is a way to monitor progress towards more recycling and less disposal. The s",
+          "recycling accounted for 60.7% or 398 million tonnes",
+          "The increase in recycling and energy recovery resulted in a diversion of waste from landfills. The landfilled amounts decreased from 2010 to 2024 by 60 million tonnes resulting in a landfill rate of 17% in 2024.",
+          "The recycling rate is highly relevant for measuring progress towards a circular economy. In 2024, the EU as a whole recycled 61% of domestically generated waste, which corresponds to 884 kg per inhabitant.",
+          "EU waste management policies aim to reduce the environmental and health impacts of waste and improve Europe’s resource efficiency. The long-term goal is to turn Europe into a recycling society, avoiding waste and using unavoidable waste as a resource wherever possible. The aim is to achieve much higher levels of recycling and to minimise the extrac"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "6addd7ad532a6e",
       "date": "2026-11-30",
@@ -130,6 +848,91 @@
           "* 그린워싱(Greenwashing) : 제품 또는 용역의 환경성과 관련하여 사실과 다르게 표현하거나, 중요한 정보를 은폐·축소 또는 과장하는 등 소비자를 속이거나 잘못 알게 할 우려가 있는 행위로, 관련 법령에서는 이를 ‘부당한 환경성 표시·광고’라고 함",
           "이번 지침서는 11월 30일 오후 기후에너지환경부 누리집( mcee.go.kr ), 공정거래위원회 누리집( ftc.go.kr ), 환경기술산업분야 통합누리집(에코스퀘어, ecosq.or.kr )에서 공개된다.",
           "그간 환경성 표시·광고는 ‘환경기술 및 환경산업 지원법’과 ‘표시·광고의 공정화에 관한 법률’에 따라 각각 규율됐으며, 세부 판단기준*도 별도의 고시와 심사지침으로 운영되어 기업이 관련 기준을 종합적으로 확인하고 적용하는 데 어려움이 있었다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "526cf9ca474e59",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Global Whole Life Carbon Tracker",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/global-whole-life-carbon-tracker",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Research on global building emissions, construction materials and evidence for whole life carbon reductions across world regions.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "02681070a4602e",
+      "date": "2026-11-30",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/uk-ets-scope-expansion-ccs-non-pipeline-transport-of-carbon-dioxide",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "CCUS",
+        "ETS",
+        "CCS"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The UK ETS Authority is consulting on a regulatory framework which will aim to recognise and implement non-pipeline transport in the UK Emissions Trading Scheme.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "탄소배출권·GHG",
+        "CCUS"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide - summary of responses",
+          "The purpose of this consultation is to set out proposals for a regulatory model which will enable UK ETS participants to subtract CO2 sent to permanent storage via non-pipeline transport from their reportable emissions.",
+          "UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK ETS scope expansion - CCS: non-pipeline transport of carbon dioxide - summary of responses",
+          "The purpose of this consultation is to set out proposals for a regulatory model which will enable UK ETS participants to subtract CO2 sent to permanent storage via non-pipeline transport from their reportable emissions.",
+          "UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide",
+          "UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide (HTML)",
+          "UK Emissions Trading Scheme (UK ETS): Non-pipeline transportation of carbon dioxide - analytical annex"
         ],
         "conclusion": "",
         "korea_implications": "",
