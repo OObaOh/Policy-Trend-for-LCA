@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T15:57:31+00:00",
+  "updated_at": "2026-12-02T21:35:43+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 18,
+  "new_items": 13,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -20,22 +20,602 @@
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
+      "Crossref: hydrogen life cycle assessment"
+    ],
+    "errors": [
+      "EU 집행위원회 역내시장·산업총국",
       "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
       "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
-    ],
-    "errors": [
-      "EU 집행위원회 역내시장·산업총국"
     ]
   },
   "articles": [
+    {
+      "id": "e587af3f6016ed",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the State implementation plan (SIP) revision submitted by the State of Oklahoma on March 12, 2026, (Oklahoma's 2026 SIP submission) for the regional haze program's first implementation (planning) period. Oklahoma's 2026 SIP submission revises previously approved source-specific requirements for the American Electric Power/Public Service of Oklahoma (AEP/PSO) Northeastern Power Station as part of the State's long-term strategy for the f",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "de72c5f0c5b051",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Offshore Energy Strategic Environmental Assessment (SEA): An overview of the SEA process",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/guidance/offshore-energy-strategic-environmental-assessment-sea-an-overview-of-the-sea-process",
+      "doi": "",
+      "tags": [
+        "SEA"
+      ],
+      "document_type": "연구보고서",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "An explanation of the offshore SEA process, including documentation of the most recent assessment and related consultation.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "An explanation of the offshore SEA process, including documentation of the most recent assessment and related consultation.",
+          "Strategic Environmental Assessment ( SEA ) is the process of appraisal through which environmental protection and sustainable development may be considered, and factored into national and local decisions regarding Government (and other) plans and programmes – including those relating to offshore energy developments such as renewables, gas, carbon d",
+          "The SEA process aims to help inform ministerial decisions through consideration of the environmental implications of the outcome of a proposed plan/programme. The Department for Energy Security & Net Zero (the Department) has taken a proactive stance on the use of SEA as a means of striking a balance between promoting economic development of the UK"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "An explanation of the offshore SEA process, including documentation of the most recent assessment and related consultation.",
+          "Strategic Environmental Assessment ( SEA ) is the process of appraisal through which environmental protection and sustainable development may be considered, and factored into national and local decisions regarding Government (and other) plans and programmes – including those relating to offshore energy developments such as renewables, gas, carbon d",
+          "The SEA process aims to help inform ministerial decisions through consideration of the environmental implications of the outcome of a proposed plan/programme. The Department for Energy Security & Net Zero (the Department) has taken a proactive stance on the use of SEA as a means of striking a balance between promoting economic development of the UK",
+          "The Department conducted a Strategic Environmental Assessment ( OESEA4 ) of a draft plan/programme to enable future renewable leasing for offshore wind, wave and tidal devices and licensing/leasing for seaward oil and gas rounds, gas and carbon dioxide storage and offshore hydrogen production and transport. The scope of the draft plan/programme and",
+          "The Department is now undertaking a new SEA ( OESEA5 ) with a view to publication of the Environmental Report for consultation in 2027. The draft plan/programme to be covered by OESEA5 includes future leasing/licensing for offshore renewable energy; offshore gas, carbon dioxide and hydrogen storage; and future Transitional Energy Certificates for o"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c54dbb46bb85a0",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/2nd-offshore-carbon-dioxide-storage-licensing-round-appropriate-assessment",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Consultation on the Appropriate Assessment (AA) of areas applied for in the 2nd Offshore Carbon Dioxide Storage Licensing Round",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
+          "The final Appropriate Assessment (AA) of areas applied for in the 2nd Carbon Storage Licensing Round has been issued.",
+          "Consultation on the Appropriate Assessment (AA) of areas applied for in the 2nd Offshore Carbon Dioxide Storage Licensing Round"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "2nd Offshore Carbon Dioxide Storage Licensing Round Appropriate Assessment",
+          "The final Appropriate Assessment (AA) of areas applied for in the 2nd Carbon Storage Licensing Round has been issued.",
+          "Consultation on the Appropriate Assessment (AA) of areas applied for in the 2nd Offshore Carbon Dioxide Storage Licensing Round",
+          "Following the announcement of the 2nd Offshore Carbon Dioxide Storage Licensing Round by the North Sea Transition Authority (NSTA), an initial screening assessment (including consultation with the Statutory Nature Conservation Bodies) of the areas offered was undertaken. The screening identified that 9 of the 14 areas offered would require further ",
+          "The 2nd Offshore Carbon Storage Licensing Round closed for applications on the 24th March 2026. Applications were received covering six of the areas offered, and of these, three areas identified in the screening as requiring further assessment have been subject to AA."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "93dde868a3bfdc",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "LIFE gives construction waste a second chance in Toulouse",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://cinea.ec.europa.eu/news-events/news/life-gives-construction-waste-second-chance-toulouse-2026-11-18_en",
+      "doi": "",
+      "tags": [
+        "LIFE"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The LIFE WASTE2BUILD project has demonstrated how the construction industry can reduce waste by joining demolition and building projects together to reuse materials.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The LIFE WASTE2BUILD project has sought to tackle these challenges by helping the construction industry in Toulouse adopt a circular economy approach, where as much material as possible is reused, repurposed and recycled instead of being discarded. The approach is also helping the industry save on costs too.",
+          "‘The reuse of materials and equipment can reduce the environmental impact of the construction sector whilst boosting the local economy,’ says Jérémie Bernard, coordinator of the WASTE2BUILD project at Toulouse Metropole.",
+          "The WASTE2BUILD team created both a physical and an online market platform where left-over materials or those reclaimed from building demolitions could be valued and sold on for use in other construction work. The project partners also provided training and tools for those in the construction industry to help them switch from a linear model to a ci"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The LIFE WASTE2BUILD project has sought to tackle these challenges by helping the construction industry in Toulouse adopt a circular economy approach, where as much material as possible is reused, repurposed and recycled instead of being discarded. The approach is also helping the industry save on costs too.",
+          "‘The reuse of materials and equipment can reduce the environmental impact of the construction sector whilst boosting the local economy,’ says Jérémie Bernard, coordinator of the WASTE2BUILD project at Toulouse Metropole.",
+          "The WASTE2BUILD team created both a physical and an online market platform where left-over materials or those reclaimed from building demolitions could be valued and sold on for use in other construction work. The project partners also provided training and tools for those in the construction industry to help them switch from a linear model to a ci",
+          "Over 5 years, WASTE2BUILD helped 77 public and private construction projects to integrate an innovative circular economy approach. This included creating supply and reuse loops for materials and equipment across 58 construction, renovation, development and demolition sites, saving resources and costs.",
+          "‘To date, based on 31 finalised project reports, we have achieved the reuse of 87 067 tonnes of materials and equipment and the recycling of 113 287 tonnes of waste,’ says Bernard. For example, the Bénézet school in Toulouse was selectively deconstructed and 65.5 tonnes of recovered material – including benches, radiators, furniture and gates – wer"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "8debff67b9659d",
+      "date": "2026-12-02",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "초미세먼지 환경기준 15→12㎍/㎥로 강화, 2030년부터 적용",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1912440",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 초미세먼지 환경기준 강화 2030년부터 적용(보도자료)(대기환경 12.2).hwpx(980.1 KB) 초미세먼지 환경기준 강화 2030년부터 적용(보도자료)(대기환경 12.2).pdf(259.1 KB)",
+          "기후에너지환경부(장관 김성환)는 국민 건강보호를 강화하기 위해 ‘환경정책기본법 시행령’ 일부개정령안을 12월 3일부터 1월 12일까지 입법예고한다고 밝혔다.",
+          "이번 개정은 국정과제(44번)인 ‘모두가 누리는 쾌적한 환경 구현’의 일환으로, 변화하는 대기질 여건에 맞춰 대기환경기준을 정비하기 위한 것이다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 초미세먼지 환경기준 강화 2030년부터 적용(보도자료)(대기환경 12.2).hwpx(980.1 KB) 초미세먼지 환경기준 강화 2030년부터 적용(보도자료)(대기환경 12.2).pdf(259.1 KB)",
+          "기후에너지환경부(장관 김성환)는 국민 건강보호를 강화하기 위해 ‘환경정책기본법 시행령’ 일부개정령안을 12월 3일부터 1월 12일까지 입법예고한다고 밝혔다.",
+          "이번 개정은 국정과제(44번)인 ‘모두가 누리는 쾌적한 환경 구현’의 일환으로, 변화하는 대기질 여건에 맞춰 대기환경기준을 정비하기 위한 것이다.",
+          "주요 개정내용은 △초미세먼지(PM-2.5) 연평균 환경기준 강화, △아황산가스(SO2) 단기 환경기준 강화 및 연평균 기준 폐지, △벤젠 연평균 환경기준 강화, △오존(O3) 환경기준 평가방법 개선이다.",
+          "먼저, 초미세먼지 연평균 환경기준을 현행 15㎍/㎥에서 12㎍/㎥로 강화한다. 초미세먼지는 장기간 노출될 경우 호흡기·심혈관계 질환 등 건강에 영향을 미칠 수 있는 대표적인 대기오염물질이다. 기후에너지환경부는 이번 기준 강화를 통해 초미세먼지로 인한 건강 위해를 줄이고 국민 건강보호 수준을 한층 높일 계획이다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "78555f2467ae94",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Bundesumweltministerium fördert Klimaschutz in sozialen Einrichtungen in der Erzdiözese Freiburg",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltministerium-foerdert-klimaschutz-in-sozialen-einrichtungen-in-der-erzdioezese-freiburg",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Rita Schwarzelühr-Sutter hat dem Sozialdienst katholischer Frauen e. V. eine Förderurkunde über 270.000 Euro für eine Klimaschutzkoordination für die Mitgliedsvereine in der Erzdiözese Freiburg überreicht.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Die Parlamentarische Staatssekretärin im Bundesumweltministerium, Rita Schwarzelühr-Sutter, hat heute dem \"Sozialdienst katholischer Frauen e. V. - Diözesanverein für die Erzdiözese Freiburg\" eine Förderurkunde für eine Klimaschutzkoordination für die Mitgliedsvereine in der Erzdiözese Freiburg überreicht. Mit der neuen Stelle unterstützt der Sozia",
+          "Parlamentarische Staatssekretärin Rita Schwarzelühr-Sutter: \"Der Freiburger Sozialdienst katholischer Frauen (SkF) ist schon lange im Klimaschutz engagiert und macht dies im engen Schulterschluss mit den Menschen vor Ort, denen er hilft. Das ist ein zusätzlicher Gewinn. Klimaschutz vor Ort braucht starke Vorbilder. Der SkF und seine Ortsvereine sin",
+          "Die Klimaschutzkoordination professionalisiert Klimaschutz, indem sie bei der Entwicklung von Energie- und Treibhausgasbilanzen unterstützt und die Organisationseinheiten beziehungsweise Gemeindeverwaltungen mit regionalen Akteuren und fachlichen Ansprechpartnern vernetzt. In größeren Organisationen oder Landkreisen ist sie ein wichtiges Instrument"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Die Parlamentarische Staatssekretärin im Bundesumweltministerium, Rita Schwarzelühr-Sutter, hat heute dem \"Sozialdienst katholischer Frauen e. V. - Diözesanverein für die Erzdiözese Freiburg\" eine Förderurkunde für eine Klimaschutzkoordination für die Mitgliedsvereine in der Erzdiözese Freiburg überreicht. Mit der neuen Stelle unterstützt der Sozia",
+          "Parlamentarische Staatssekretärin Rita Schwarzelühr-Sutter: \"Der Freiburger Sozialdienst katholischer Frauen (SkF) ist schon lange im Klimaschutz engagiert und macht dies im engen Schulterschluss mit den Menschen vor Ort, denen er hilft. Das ist ein zusätzlicher Gewinn. Klimaschutz vor Ort braucht starke Vorbilder. Der SkF und seine Ortsvereine sin",
+          "Die Klimaschutzkoordination professionalisiert Klimaschutz, indem sie bei der Entwicklung von Energie- und Treibhausgasbilanzen unterstützt und die Organisationseinheiten beziehungsweise Gemeindeverwaltungen mit regionalen Akteuren und fachlichen Ansprechpartnern vernetzt. In größeren Organisationen oder Landkreisen ist sie ein wichtiges Instrument",
+          "Die Gesamtausgaben des Projekts belaufen sich auf insgesamt rund 389.000 Euro, das Bundesumweltministerium unterstützt das Vorhaben mit über 270.000 Euro über eine Laufzeit von vier Jahren.",
+          "Webseite der Nationalen Klimaschutzinitiative (NKI) externe Webseite"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "73af026f61c3de",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Offshore Energy Strategic Environmental Assessment 5 Scoping",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/offshore-energy-strategic-environmental-assessment-5-scoping",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "SEA scoping consultation on the draft plan/programme to enable future offshore energy leasing and licensing",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UK Offshore Energy Strategic Environmental Assessment: Government response to scoping consultation",
+          "SEA scoping consultation on the draft plan/programme to enable future offshore energy leasing and licensing",
+          "The Department is conducting a Strategic Environmental Assessment (SEA) of a draft plan/programme to enable future leasing/licensing for offshore renewable energy; offshore gas, carbon dioxide and hydrogen storage; and future Transitional Energy Certificates for oil and gas and associated infrastructure."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UK Offshore Energy Strategic Environmental Assessment: Government response to scoping consultation",
+          "SEA scoping consultation on the draft plan/programme to enable future offshore energy leasing and licensing",
+          "The Department is conducting a Strategic Environmental Assessment (SEA) of a draft plan/programme to enable future leasing/licensing for offshore renewable energy; offshore gas, carbon dioxide and hydrogen storage; and future Transitional Energy Certificates for oil and gas and associated infrastructure.",
+          "A key purpose of scoping is to identify issues of concern at an early stage so that they can be considered in the SEA. The purpose of the scoping report is to set out sufficient information to enable the Consultation Bodies and other interested parties to form a view and give feedback on the scope and level of detail of the information to be includ",
+          "All feedback from the scoping consultation will be reviewed and, where appropriate, addressed in the OESEA5 Environmental Report. A compilation of the scoping feedback and a response to these will be published at the end of the scoping stage on this consultation page."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "69926df6b34133",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "89% of England's bathing waters rated 'Excellent' or 'Good'",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/news/89-of-englands-bathing-waters-rated-excellent-or-good",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Environment Agency's tougher enforcement and stronger regulation are helping clean up bathing waters",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "4e38429d475c46",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Guidance: Extended producer responsibility for packaging: register of civil sanctions",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-register-of-civil-sanctions",
+      "doi": "",
+      "tags": [
+        "EPR",
+        "PPWR·포장재"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Find an organisation where a civil sanction has been imposed or accepted under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 34,
+      "priority": "필독",
+      "priority_reasons": [
+        "EPR",
+        "PPWR·포장재"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Find an organisation where a civil sanction has been imposed or accepted under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024.",
+          "Register of civil sanctions - Northern Ireland",
+          "These registers list civil sanctions that have been imposed under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024. These regulations are generally known as ‘extended producer responsibility ( EPR ) for packaging’ in GOV.UK guidance."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Find an organisation where a civil sanction has been imposed or accepted under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024.",
+          "Register of civil sanctions - Northern Ireland",
+          "These registers list civil sanctions that have been imposed under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024. These regulations are generally known as ‘extended producer responsibility ( EPR ) for packaging’ in GOV.UK guidance.",
+          "These registers will be reviewed and updated regularly.",
+          "There are individual registers for each of the 4 national regulators. Information relating to any civil sanctions imposed by PackUK (the scheme administrator) is included within the register of the appropriate agency."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "3d4b3235fae17a",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The U.S. Environmental Protection Agency (EPA) is approving a request from the Michigan Department of Environment, Great Lakes, and Energy (EGLE) to redesignate the Detroit, Michigan area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS) because the request meets the statutory requirements for redesignation under the Clean Air Act (CAA). EGLE submitted this request on January 3, 2022, and submitted a supplement to this request on May 18, 2026. The EPA is also approving, as a revision to the Michigan State Implement",
+      "review_status": "원문 검토 필요",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "2573daaf1a6b38",
+      "date": "2026-12-02",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "온실가스 배출권 시장 예측가능성 높인다… 한국형 시장안정화예비분 운영안 의견수렴",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1912460",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02"
+    },
+    {
+      "id": "22f4b8b843625f",
+      "date": "2026-12-02",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "국제 전문가 한자리에 모여 에너지 대전환과 온실가스 대응 고도화 논의",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1912310",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 국제 전문가 한자리에 모여 에너지 대전환과 온실가스 대응 고도화 논의(보도자료)(온실가스 12.2).hwpx(4.4 MB) 국제 전문가 한자리에 모여 에너지 대전환과 온실가스 대응 고도화 논의(보도자료)(온실가스 12.2).pdf(780 KB)",
+          "기후에너지환경부 소속 온실가스종합정보센터(센터장 최민지)와 에너지경제연구원(원장 송재도)은 12월 2일 오전 제이더블유메리어트(서울 서초구 소재)에서 '에너지 대전환기의 새로운 도전과 대응'을 주제로 기후·에너지 국제 학술회(컨퍼런스)*를 개최한다고 밝혔다.",
+          "이번 행사는 에너지경제연구원 개원 40주년과 온실가스종합정보센터의 국립기후과학원 확대 출범을 앞두고 마련됐다. 청정에너지로의 전환, 인공지능(AI)·데이터센터 확대에 따른 전력수요 증가, 전기화, 새로운 국가 온실가스 통계(인벤토리) 국제 지침 등 국내외 정책 및 기술 변화에 대한 대응 방안을 국내외 전문가와 함께 모색한다."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 국제 전문가 한자리에 모여 에너지 대전환과 온실가스 대응 고도화 논의(보도자료)(온실가스 12.2).hwpx(4.4 MB) 국제 전문가 한자리에 모여 에너지 대전환과 온실가스 대응 고도화 논의(보도자료)(온실가스 12.2).pdf(780 KB)",
+          "기후에너지환경부 소속 온실가스종합정보센터(센터장 최민지)와 에너지경제연구원(원장 송재도)은 12월 2일 오전 제이더블유메리어트(서울 서초구 소재)에서 '에너지 대전환기의 새로운 도전과 대응'을 주제로 기후·에너지 국제 학술회(컨퍼런스)*를 개최한다고 밝혔다.",
+          "이번 행사는 에너지경제연구원 개원 40주년과 온실가스종합정보센터의 국립기후과학원 확대 출범을 앞두고 마련됐다. 청정에너지로의 전환, 인공지능(AI)·데이터센터 확대에 따른 전력수요 증가, 전기화, 새로운 국가 온실가스 통계(인벤토리) 국제 지침 등 국내외 정책 및 기술 변화에 대한 대응 방안을 국내외 전문가와 함께 모색한다.",
+          "특히 국가 온실가스 감축목표(NDC) 이행을 뒷받침할 에너지·온실가스 전망과 국가 온실가스 통계 고도화 방향을 공유하고, 기후·에너지 양대 전문기관 간 협업 체계를 구축해 국가 통계 전망의 정합성을 높일 계획이다.",
+          "첫 번째 순서에서는 ‘국가 감축목표 이행 경로: 탄소중립 시대의 에너지·온실가스 전망’을 주제로 △온실가스종합정보센터, △호주 연방과학산업기구(CSIRO), △아세안 에너지센터(ACE) 전문가가 발표한다. 우리나라의 국가 온실가스 감축목표 이행 과제를 비롯해 호주의 배출 감축경로와 감축목표, 제9차 아세안 에너지전망에 담긴 지역 에너지 전환 방향을 공유한다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "1213476b6c93f4",
+      "date": "2026-12-02",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1912670",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "CCUS",
+        "CDR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "탄소배출권·GHG",
+        "CCUS"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-02"
+    },
     {
       "id": "fd99bc07a9c624",
       "date": "2026-12-01",
@@ -1957,7 +2537,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-11-29"
+      "source_last_attempt": "2026-12-02"
     },
     {
       "id": "d776660b1627c6",
