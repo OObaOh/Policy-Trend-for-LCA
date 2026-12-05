@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T01:00:07+00:00",
+  "updated_at": "2026-12-05T01:28:10+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 5,
+  "new_items": 11,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -18,24 +18,393 @@
       "독일 연방환경부",
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
-      "Crossref: prospective life cycle assessment",
-      "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
-      "Crossref: extended producer responsibility life cycle",
-      "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: end of life vehicles environmental impact",
-      "Crossref: automotive parts product carbon footprint",
-      "Crossref: bioenergy avoided emissions carbon removals",
-      "Crossref: product environmental footprint ecodesign regulation",
+      "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
       "EU 집행위원회 역내시장·산업총국",
-      "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: hydrogen life cycle assessment"
+      "Crossref: prospective life cycle assessment",
+      "Crossref: consequential life cycle assessment allocation",
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: recycling recycled plastics product carbon footprint",
+      "Crossref: end of life vehicles environmental impact",
+      "Crossref: automotive parts product carbon footprint",
+      "Crossref: hydrogen life cycle assessment",
+      "Crossref: bioenergy avoided emissions carbon removals",
+      "Crossref: product environmental footprint ecodesign regulation"
     ]
   },
   "articles": [
+    {
+      "id": "ed6c51d78391fd",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24692/air-plan-approval-district-of-columbia-enhanced-vehicle-emission-inspection-and-maintenance-im",
+      "doi": "",
+      "tags": [
+        "NAAQS"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "On November 5, 2026, the U.S. Environmental Protection Agency (EPA) published a proposed rule in the Federal Register proposing to approve a revision to the District of Columbia's (DC) State Implementation Plan (SIP) relating to motor vehicle inspection and maintenance (I/M) requirements. In that document, the EPA incorrectly cited the docket number for commenters to use when sending comments. The correct docket number is EPA-R03-OAR-2026-1024. The EPA is also announcing the extension of the comment period for the proposed rulemaking.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "e6ca8e41c48fe4",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24690/air-plan-approval-illinois-redesignation-of-the-illinois-portion-of-the-st-louis-mo-il-area-to",
+      "doi": "",
+      "tags": [
+        "MO-IL"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Illinois Environmental Protection Agency's (Illinois EPA's) request to redesignate the Illinois portion of the St. Louis, MO-IL area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The EPA is also proposing to approve, as a revision to the Illinois State Implementation Plan (SIP), the State's plan for maintaining the 2015 ozone NAAQS through 2037 in the St. Louis area, including 2037 volatile organic compound (VOC) and oxides of nitrogen",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "abeea1c8de16e0",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Heike Henn zur Aussetzung der Bevollmächtigenregelung in der EU-Verpackungsverordnung",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/heike-henn-zur-aussetzung-der-bevollmaechtigenregelung-in-der-eu-verpackungsverordnung",
+      "doi": "",
+      "tags": [
+        "PPWR·포장재"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Zur vorläufigen Einigung zwischen Europäischem Parlament und Rat über die Vereinfachung von Vorschriften im Rahmen der EU-Verpackungsverordnung (PPWR) hat Staatssekretärin Heike Henn eine Erklärung abgegeben.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 10,
+      "priority": "참고",
+      "priority_reasons": [
+        "PPWR·포장재"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Zur vorläufigen Einigung zwischen Europäischem Parlament und Rat über die Vereinfachung von Vorschriften im Rahmen der EU-Verpackungsverordnung (PPWR) erklärt die Staatssekretärin im Bundesumweltministerium Heike Henn:",
+          "\"Für uns steht als zentrales Ziel der EU-Verpackungsverordnung, dass mehr Verpackungen als bisher wiederverwendet, recycelt und als Rohstoff im Kreislauf bleiben können. Das führt zu mehr Umweltschutz und größerer Unabhängigkeit von Rohstoffimporten. Dafür braucht es eine europäische Lösung, die aber auch für kleinere Händler gut umsetzbar sein mus",
+          "Die mit dem Europäischen Parlament verhandelte Position muss jetzt die weiteren Verfahrensschritte durchlaufen und vom Rat der Europäischen Union sowie vom Europäischen Parlament beschlossen werden. Erst dann sind die Verhandlungen final abgeschlossen und die Neuregelung kann in Kraft treten. Das BMUKN rechnet damit, dass der weitere Prozess zügig "
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Zur vorläufigen Einigung zwischen Europäischem Parlament und Rat über die Vereinfachung von Vorschriften im Rahmen der EU-Verpackungsverordnung (PPWR) erklärt die Staatssekretärin im Bundesumweltministerium Heike Henn:",
+          "\"Für uns steht als zentrales Ziel der EU-Verpackungsverordnung, dass mehr Verpackungen als bisher wiederverwendet, recycelt und als Rohstoff im Kreislauf bleiben können. Das führt zu mehr Umweltschutz und größerer Unabhängigkeit von Rohstoffimporten. Dafür braucht es eine europäische Lösung, die aber auch für kleinere Händler gut umsetzbar sein mus",
+          "Die mit dem Europäischen Parlament verhandelte Position muss jetzt die weiteren Verfahrensschritte durchlaufen und vom Rat der Europäischen Union sowie vom Europäischen Parlament beschlossen werden. Erst dann sind die Verhandlungen final abgeschlossen und die Neuregelung kann in Kraft treten. Das BMUKN rechnet damit, dass der weitere Prozess zügig ",
+          "Hintergrund: Die Pflicht zur Benennung eines Bevollmächtigten für die erweiterte Herstellerverantwortung soll sicherstellen, dass die Erfüllung verpackungsrechtlicher Vorschriften in dem EU-Mitgliedsstaat, in dem diese als Abfall anfallen, gewährleistet wird. Der Bevollmächtigte übernimmt diese Aufgaben für das ihn beauftragende Unternehmen in dem ",
+          "Europäisches Recht über Verpackungen und Verpackungsabfälle Themenseite"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "96a953d752cb8f",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24592/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+      "doi": "",
+      "tags": [],
+      "document_type": "정부 공고",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "On April 30, 2026, Union Pacific Corporation (UPC), Union Pacific Railroad Company (UP) (collectively, Union Pacific), Norfolk Southern Corporation (NSC), and Norfolk Southern Railway Company (NS) (collectively, Norfolk Southern) (Union Pacific and Norfolk Southern collectively, Applicants) filed a revised application with the Surface Transportation Board (Board) seeking approval for Union Pacific to acquire Norfolk Southern (the Transaction). Applicants project that the Transaction would result in changes in operations on certain segments of t",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Notice",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "5ab796fcc241ac",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Discharges to surface water and groundwater: environmental permits",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/discharges-to-surface-water-and-groundwater-environmental-permits",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "When you need an environmental permit to discharge liquid effluent or waste water to surface water or the ground, and how to apply.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "When you need an environmental permit to discharge liquid effluent or waste water to surface water or the ground, and how to apply.",
+          "You may need an environmental permit if you discharge pollutants such as liquid effluent or waste water:",
+          "into or on the ground, such as spreading waste sheep dip, or discharging treated sewage effluent to ground through an infiltration system – known as ‘groundwater activities’"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "When you need an environmental permit to discharge liquid effluent or waste water to surface water or the ground, and how to apply.",
+          "You may need an environmental permit if you discharge pollutants such as liquid effluent or waste water:",
+          "into or on the ground, such as spreading waste sheep dip, or discharging treated sewage effluent to ground through an infiltration system – known as ‘groundwater activities’",
+          "If your water discharge or groundwater discharge is part of a waste operation, installation or mining waste operation, you can make the discharge part of your installation permit or waste or mining waste permit .",
+          "For discharges of uncontaminated water (such as rainwater) from excavations, you do not currently need an environmental permit if you meet the requirements of the temporary dewatering from excavations to surface water regulatory position statement."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "1340d626852aeb",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+      "doi": "",
+      "tags": [
+        "MO-IL"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Missouri Department of Natural Resources' (MoDNR's) February 5, 2026, request to redesignate the Missouri portion of the St. Louis, MO-IL bi-state nonattainment area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS). The St. Louis area includes Boles Township of Franklin County, St. Charles County, Jefferson County, St. Louis County, and St. Louis City in Missouri, and Madison, Monroe, and St. Clair counties in Illinois. The EPA is also prop",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "0041536608ec00",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Timber Procurement Policy (TPP): prove legality and sustainability",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/timber-procurement-policy-tpp-prove-legality-and-sustainablity",
+      "doi": "",
+      "tags": [
+        "TPP"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Comply with the TPP and check documentary evidence to show that timber is legal and sustainable: for government procurers and suppliers.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Third party, independent forest certification schemes, referred to as ‘Category A’ evidence under the timber procurement policy, provide a way of defining sustainable forest management, as well as verifying that a timber source meets the definition of sustainability.",
+          "Defra announced that all schemes scored highly overall and would be included in Category A of the Timber Procurement Policy. See the Category A Scheme Assessment Summary Report .",
+          "‘Broken chain of custody’ is when you purchase timber and timber products from a supplier who is not directly certified but who claims their supply is. You may be able to show that it meets the requirements for legality and sustainability by following the steps outlined in the practical guides and framework document."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Third party, independent forest certification schemes, referred to as ‘Category A’ evidence under the timber procurement policy, provide a way of defining sustainable forest management, as well as verifying that a timber source meets the definition of sustainability.",
+          "Defra announced that all schemes scored highly overall and would be included in Category A of the Timber Procurement Policy. See the Category A Scheme Assessment Summary Report .",
+          "‘Broken chain of custody’ is when you purchase timber and timber products from a supplier who is not directly certified but who claims their supply is. You may be able to show that it meets the requirements for legality and sustainability by following the steps outlined in the practical guides and framework document.",
+          "Timber traceable to a forest with a fully implemented forest management plan in line with the UK Forestry Standard ( UKFS ) requirements and guidelines meets the UK government’s Timber Procurement Policy.",
+          "The guidance has been updated. The content has been restructured to improve readability and accessibility. Removed the 'Checklist to show how to check certificates from forest certification scheme (Category A)' document and replaced this with a link to the 'Checklist for checking Category A evidence' in the 'Timber procurement advice note (TPAN)' d"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "e6436a5821ed27",
       "date": "2026-12-03",
@@ -550,6 +919,28 @@
       }
     },
     {
+      "id": "78de13818eb2ac",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Study calls for EU-wide standards on emissions from indoor building materials",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/study-calls-eu-wide-standards-emissions-indoor-building-materials-2026-12-02_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Building materials used indoors can emit toxic airborne chemicals. European countries have different regulations on acceptable levels, however, and researchers argue that these should be harmonised.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
       "id": "78555f2467ae94",
       "date": "2026-12-02",
       "category": "국제 정책",
@@ -699,6 +1090,89 @@
       }
     },
     {
+      "id": "5db4d18efeafa5",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Pretreatment methods pivotal to maximise impact of lithium-ion battery recycling",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/pretreatment-methods-pivotal-maximise-impact-lithium-ion-battery-recycling-2026-12-02_en",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용",
+        "배터리·패스포트"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Recycling lithium-ion batteries is an essential part of EU circular economy efforts. Comparisons of different recycling pretreatments suggests that chemical approaches could increase recovery of vital materials.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 32,
+      "priority": "필독",
+      "priority_reasons": [
+        "순환경제·재활용",
+        "배터리·패스포트"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Global battery demand is set to increase 14-fold by 2030, with the European Union representing around 17% of that market. The use of Lithium-ion batteries is particularly surging, driven by the boom in electric vehicles and energy storage. New approaches to both battery production and waste management are needed to reduce the environmental impact o",
+          "Recovering materials from batteries is key to the circular economy approach of the European Green Deal . The EU Batteries Regulation calls for 73% of used waste portable batteries to be collected for recycling by the end of 2030, with increasingly ambitious targets for the recovery of materials such as lithium, nickel, cobalt and copper – and devel",
+          "In particular, the EU is looking to achieve a 70% recycling efficiency rate for lithium-based battery materials by 2030. Pretreatment is an important stage in recycling these batteries, but the impact of different methods has been given relatively little attention, according to researchers behind a new study. Pretreatment involves chemical, mechani"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Global battery demand is set to increase 14-fold by 2030, with the European Union representing around 17% of that market. The use of Lithium-ion batteries is particularly surging, driven by the boom in electric vehicles and energy storage. New approaches to both battery production and waste management are needed to reduce the environmental impact o",
+          "Recovering materials from batteries is key to the circular economy approach of the European Green Deal . The EU Batteries Regulation calls for 73% of used waste portable batteries to be collected for recycling by the end of 2030, with increasingly ambitious targets for the recovery of materials such as lithium, nickel, cobalt and copper – and devel",
+          "In particular, the EU is looking to achieve a 70% recycling efficiency rate for lithium-based battery materials by 2030. Pretreatment is an important stage in recycling these batteries, but the impact of different methods has been given relatively little attention, according to researchers behind a new study. Pretreatment involves chemical, mechani",
+          "To do this, they modelled an industrial-scale facility consisting of a single workshop with two parallel production lines which can process 1.5 tonnes of spent lithium-ion (LIB) batteries per hour (a rate which they say represents industry norms). They simulated the three pretreatment methods for different battery chemistries, calculating throughpu",
+          "The work’s key finding that the pretreatment stage is a decisive factor in determining both material recovery efficiency and environmental impacts in LIB recycling could help refine recycling targets, emissions control, technology standards, and circular economy strategies. The researchers also make the case for using multi-impact assessments to gu"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "4ed81fb62a99ec",
+      "date": "2026-12-02",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Environmental persistence of organic pollutants is significantly affected by biological and physical conditions",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/environmental-persistence-organic-pollutants-significantly-affected-biological-and-physical-2026-12-02_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Environmental persistence is an important factor in assessing the risk posed by potentially hazardous chemicals – but all environmental conditions are not equal. Levels of bacteria and oxygen should be taken into account, say researchers.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
       "id": "4e38429d475c46",
       "date": "2026-12-02",
       "category": "국제 정책",
@@ -824,7 +1298,7 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 12,
       "priority": "우선 검토",
@@ -832,7 +1306,39 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-02"
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 온실가스 배출권 시장 예측가능성 높인다…한국형 시장안정화예비분 운영안 의견수렴(보도자료)(기후경제 12.2).hwpx(393.9 KB) 온실가스 배출권 시장 예측가능성 높인다…한국형 시장안정화예비분 운영안 의견수렴(보도자료)(기후경제 12.2).pdf(378.4 KB)",
+          "기후에너지환경부(장관 김성환)는 온실가스 배출권 시장 예측가능성을 높이기 위해 ‘제4차 계획기간(2026~2030) 한국형 시장안정화예비분(K-MSR*) 운영방안(안)’에 대한 이해관계자와 국민의 의견을 듣기 위해 배출권시장협의회와 함께 12월 3일 오전 10시부터 한국프레스센터(서울 중구 소재) 국제회의장에서 공개 설명회를 개최한다고 밝혔다.",
+          "* 시장안정화예비분(Market Stability Reserve): 온실가스 배출권 시장에서 일정 기준 도달시 예비분을 경매로 추가 공급하거나, 경매량을 예비분으로 흡수하여 공급량을 조절하는 제도"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 온실가스 배출권 시장 예측가능성 높인다…한국형 시장안정화예비분 운영안 의견수렴(보도자료)(기후경제 12.2).hwpx(393.9 KB) 온실가스 배출권 시장 예측가능성 높인다…한국형 시장안정화예비분 운영안 의견수렴(보도자료)(기후경제 12.2).pdf(378.4 KB)",
+          "기후에너지환경부(장관 김성환)는 온실가스 배출권 시장 예측가능성을 높이기 위해 ‘제4차 계획기간(2026~2030) 한국형 시장안정화예비분(K-MSR*) 운영방안(안)’에 대한 이해관계자와 국민의 의견을 듣기 위해 배출권시장협의회와 함께 12월 3일 오전 10시부터 한국프레스센터(서울 중구 소재) 국제회의장에서 공개 설명회를 개최한다고 밝혔다.",
+          "* 시장안정화예비분(Market Stability Reserve): 온실가스 배출권 시장에서 일정 기준 도달시 예비분을 경매로 추가 공급하거나, 경매량을 예비분으로 흡수하여 공급량을 조절하는 제도",
+          "이로 인해 한국형 시장안정화예비분 도입은 배출권 가격 안정성과 예측가능성을 높이고, 감축투자 활성화를 유도할 수 있다.",
+          "일시적 최고·최저 가격 설정 등 그간의 시장 안정화 조치가 시장 상황에 따라 시행 여부와 가격 수준을 정부 재량으로 결정하는 방식이었다면, 한국형 시장안정화예비분은 발동 기준과 공급 물량을 사전에 정한 준칙에 따라 운영한다는 점, 공급량 조정을 통해 가격이 일정 범위 내에서 안정적으로 형성되도록 한다는 점에서 시장 참여자의 예측가능성을 높일 것으로 기대된다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "22f4b8b843625f",
@@ -912,7 +1418,7 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 24,
       "priority": "필독",
@@ -921,7 +1427,39 @@
         "CCUS"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-02"
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).hwpx(3.2 MB) 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).pdf(906.4 KB) 배출권거래제 외부사업 활성화 방안.pdf(808.7 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 1일부터 2일까지 제72차 배출량 인증위원회(이하 인증위원회)를 개최해 탄소 포집·활용·저장(CCUS*) 및 탄소제거(CDR**) 실적을 배출권거래제 외부사업***에서 인정하는 내용을 담은 ‘배출권거래제 외부사업 활성화 방안’을 인증위원회에 보고한 후 이를 공개했다.",
+          "* (Carbon Capture, Utilization and Storage) 배출시설 등에서 포집한 이산화탄소를 제품의 원료로 활용(CCU)하거나 저장 장소로 옮겨 장기간 저장(CCS)하는 기술"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).hwpx(3.2 MB) 탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).pdf(906.4 KB) 배출권거래제 외부사업 활성화 방안.pdf(808.7 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 1일부터 2일까지 제72차 배출량 인증위원회(이하 인증위원회)를 개최해 탄소 포집·활용·저장(CCUS*) 및 탄소제거(CDR**) 실적을 배출권거래제 외부사업***에서 인정하는 내용을 담은 ‘배출권거래제 외부사업 활성화 방안’을 인증위원회에 보고한 후 이를 공개했다.",
+          "* (Carbon Capture, Utilization and Storage) 배출시설 등에서 포집한 이산화탄소를 제품의 원료로 활용(CCU)하거나 저장 장소로 옮겨 장기간 저장(CCS)하는 기술",
+          "** (Carbon Dioxide Removal) 대기 중 이산화탄소를 제거하여 지질, 육상, 해양 저장소 및 제품 등에 장기간 저장하는 활동",
+          "*** (외부사업) 배출권거래제에 참여하는 기업(할당대상업체) 외부의 배출시설·활동 등에서 온실가스를 감축, 흡수 또는 제거하는 사업, 인증된 감축실적은 배출권 시장에서 활용 가능"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "fd99bc07a9c624",
@@ -2390,6 +2928,60 @@
       }
     },
     {
+      "id": "3e7937db2e8ecc",
+      "date": "2026-11-27",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Robots are helping to unblock Ireland’s LCD recycling bottleneck",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/robots-are-helping-unblock-irelands-lcd-recycling-bottleneck-2026-11-27_en",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용",
+        "LCD"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "A university spin-out in Ireland is showing how robotics and automation can enable used LCD screens to be recycled domestically, unlocking the valuable materials they contain.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-05",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "A university spin-out in Ireland is showing how robotics and automation can enable used LCD screens to be recycled domestically, unlocking the valuable materials they contain."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "A university spin-out in Ireland is showing how robotics and automation can enable used LCD screens to be recycled domestically, unlocking the valuable materials they contain."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
       "id": "3016b3db31fb45",
       "date": "2026-11-27",
       "category": "국제 정책",
@@ -2953,7 +3545,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-02"
+      "source_last_attempt": "2026-12-05"
     },
     {
       "id": "d776660b1627c6",
