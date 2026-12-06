@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T01:28:10+00:00",
+  "updated_at": "2026-12-06T07:21:13+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 11,
+  "new_items": 1,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -18,24 +18,75 @@
       "독일 연방환경부",
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
-      "Crossref: waste management life cycle assessment",
-      "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: mass balance recycling chain of custody"
-    ],
-    "errors": [
-      "EU 집행위원회 역내시장·산업총국",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
+      "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
+      "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
-      "Crossref: product environmental footprint ecodesign regulation"
+      "Crossref: product environmental footprint ecodesign regulation",
+      "Crossref: mass balance recycling chain of custody"
+    ],
+    "errors": [
+      "EU 집행위원회 역내시장·산업총국"
     ]
   },
   "articles": [
+    {
+      "id": "f27cf74abcce3e",
+      "date": "2026-12-06",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1913550",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 20,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "폐기물관리·처리"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-06",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치(보도자료)(환경조사 12.6).pdf(1.3 MB) 화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치(보도자료)(환경조사 12.6).hwpx(25.6 MB)",
+          "경기 화성시 농지에 사업장폐기물 2만 4,000여 톤을 불법 매립해 구속 송치된 종합폐기물처리업체가 연천 농지에도 2,600여 톤을 추가로 불법 매립한 사실이 드러났다.",
+          "기후에너지환경부(장관 김성환)은 ‘특별사법경찰(이하 기후부 특사경)’이 올해(2026년) 7월 초 경기 화성시 농지에 사업장폐기물 2만 4,000여 톤을 불법으로 매립한 폐기물 종합재활용업체 실운영자 ㄱ씨 등 2명을 구속 송치한 데 이어, 같은 업체가 경기 연천군 농지에도 사업장폐기물 약 2,600여 톤을 매립한 사실을 추가로 확인하여 ㄱ씨 등 6명*과 ㄱ사 등 법인 2곳**을 ‘폐기물관리법’ 위반 혐의로 11월 27일자로 수원지방공소청에 송치했다고 밝혔다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치(보도자료)(환경조사 12.6).pdf(1.3 MB) 화성 불법매립 ‘구속 송치’ 이어 연천도 적발… 업체 관계자 등 8명 추가 송치(보도자료)(환경조사 12.6).hwpx(25.6 MB)",
+          "경기 화성시 농지에 사업장폐기물 2만 4,000여 톤을 불법 매립해 구속 송치된 종합폐기물처리업체가 연천 농지에도 2,600여 톤을 추가로 불법 매립한 사실이 드러났다.",
+          "기후에너지환경부(장관 김성환)은 ‘특별사법경찰(이하 기후부 특사경)’이 올해(2026년) 7월 초 경기 화성시 농지에 사업장폐기물 2만 4,000여 톤을 불법으로 매립한 폐기물 종합재활용업체 실운영자 ㄱ씨 등 2명을 구속 송치한 데 이어, 같은 업체가 경기 연천군 농지에도 사업장폐기물 약 2,600여 톤을 매립한 사실을 추가로 확인하여 ㄱ씨 등 6명*과 ㄱ사 등 법인 2곳**을 ‘폐기물관리법’ 위반 혐의로 11월 27일자로 수원지방공소청에 송치했다고 밝혔다.",
+          "* 실운영자 ㄱ, 명의상대표 ㄴ, 전무 ㄷ, 현장관리자 ㅂ, 부지알선 및 운반업자 ㅅ, 매립업자 ㅇ",
+          "기후부 특사경은 앞서 폐기물 종합재활용업체 ㄱ사가 2025년 5월부터 12월까지 경기 화성시 농지에 사업장폐기물 2만 4,000여 톤을 불법 매립한 사건을 수사하여 올해 7월 초 실운영자 ㄱ씨와 현장관리이사 ㄷ씨를 구속 송치했으며, 이번 연천 사건은 그 수사 과정에서 추가로 확인되었다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "ed6c51d78391fd",
       "date": "2026-12-04",
@@ -933,12 +984,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Building materials used indoors can emit toxic airborne chemicals. European countries have different regulations on acceptable levels, however, and researchers argue that these should be harmonised.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-06",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Noting that IAQ regulation across EU Member States is fragmented and offers unequal health protection, Spanish researchers set out to compare IAQ policies and regulations in different European countries (Germany, France, Finland, Italy, Belgium and Spain) using a series of case studies. They selected the case studies based on regulatory relevance, ",
+          "The team analysed information on national legislation and technical standards, European directives and regulation, and technical documents and databases from relevant institutions. They focused on primary VOC emissions, but acknowledged that oxidising gases such as nitrogen dioxide and ozone can react with other chemicals to produce secondary aeros",
+          "France and Germany stood out as all-round leaders in addressing IAQ related to building materials and were the only countries with mandatory product emission labelling. The researchers highlighted France’s label of ‘ Émissions dans l'air intérieur’ , which covers a wide range of products – from interior finishes to upholstery – in evaluating the re"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Noting that IAQ regulation across EU Member States is fragmented and offers unequal health protection, Spanish researchers set out to compare IAQ policies and regulations in different European countries (Germany, France, Finland, Italy, Belgium and Spain) using a series of case studies. They selected the case studies based on regulatory relevance, ",
+          "The team analysed information on national legislation and technical standards, European directives and regulation, and technical documents and databases from relevant institutions. They focused on primary VOC emissions, but acknowledged that oxidising gases such as nitrogen dioxide and ozone can react with other chemicals to produce secondary aeros",
+          "France and Germany stood out as all-round leaders in addressing IAQ related to building materials and were the only countries with mandatory product emission labelling. The researchers highlighted France’s label of ‘ Émissions dans l'air intérieur’ , which covers a wide range of products – from interior finishes to upholstery – in evaluating the re",
+          "Germany has mandatory emission requirements for construction products used indoors that are not covered by harmonised European standards, including some floor coverings, flooring adhesives, primers and levelling compounds, coatings for wood flooring, and wall and ceiling coverings. These products are assessed under the AgBB evaluation scheme and en",
+          "The researchers found that although relevant regulations exist in Italy and Spain, there were no labelling systems to inform consumers of a product's potential emissions. For example, paints and adhesives cause a significant share of VOCs in new buildings, yet in Spain the study found that only around one-third of such products made emissions infor"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "78555f2467ae94",
@@ -1165,12 +1249,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Environmental persistence is an important factor in assessing the risk posed by potentially hazardous chemicals – but all environmental conditions are not equal. Levels of bacteria and oxygen should be taken into account, say researchers.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-06",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "One of the main mechanisms by which organic pollutants in particular break down in the environment is biodegradation . This is where microorganisms such as bacteria and fungi, which are naturally present, facilitate reactions that break down a chemical into other substances (known as transformation products). Biodegradability screening is therefore",
+          "However, biodegradation rates are not constant across all environments. One significant factor that can affect them is the community of microorganisms present in the environment. Since different microorganisms process chemicals in different ways, the range of bacteria present can affect biodegradation efficiency. Physical conditions also have an im",
+          "Soil health is an issue of priority in the EU, with 60–70% of soils degraded. Degraded soils have a diminished ability to degrade organic pollutants, with knock-on risks for human health. The opposite is also true – that healthy soils have an improved capacity – highlighting the importance of restoring soil health to support both environmental and "
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "One of the main mechanisms by which organic pollutants in particular break down in the environment is biodegradation . This is where microorganisms such as bacteria and fungi, which are naturally present, facilitate reactions that break down a chemical into other substances (known as transformation products). Biodegradability screening is therefore",
+          "However, biodegradation rates are not constant across all environments. One significant factor that can affect them is the community of microorganisms present in the environment. Since different microorganisms process chemicals in different ways, the range of bacteria present can affect biodegradation efficiency. Physical conditions also have an im",
+          "Soil health is an issue of priority in the EU, with 60–70% of soils degraded. Degraded soils have a diminished ability to degrade organic pollutants, with knock-on risks for human health. The opposite is also true – that healthy soils have an improved capacity – highlighting the importance of restoring soil health to support both environmental and ",
+          "The researchers left these samples for 62–66 days to allow the microorganisms in them to reproduce to a natural level of abundance. They then treated each with a solution containing 20 different organic micropollutants – chemicals often found in the environment at low levels. These included various pharmaceuticals and herbicides, as well as insecti",
+          "The pollutants broke down much more efficiently under aerobic conditions, according to the researchers. In the high diversity treatments, 15 of the chemicals were significantly degraded in the presence of oxygen compared to only eight in the anaerobic treatments. The rate at which the pollutants degraded was also faster in most cases in the aerobic"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "4e38429d475c46",
@@ -2405,12 +2514,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Research on global building emissions, construction materials and evidence for whole life carbon reductions across world regions.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-06",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Research on global building emissions, construction materials and evidence for whole life carbon reductions across world regions.",
+          "This file may not be suitable for users of assistive technology.",
+          "If you need a version of this document in a more accessible format, please email EnergyResearch@energysecurity.gov.uk ."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Research on global building emissions, construction materials and evidence for whole life carbon reductions across world regions.",
+          "This file may not be suitable for users of assistive technology.",
+          "If you need a version of this document in a more accessible format, please email EnergyResearch@energysecurity.gov.uk .",
+          "The Global Whole Life Carbon Tracker develops an approach for estimating and comparing annual whole life carbon emissions from buildings globally. It focuses particularly on embodied emissions from new construction and renovation, including emissions associated with producing and using construction materials.",
+          "The research combines multiple data sources and modelling approaches to identify regional emissions patterns, material hotspots and gaps in the available evidence. It estimates that new building construction is responsible for approximately 2.5 to 4.5 billion tonnes of carbon dioxide equivalent each year, with concrete, masonry and steel accounting"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "02681070a4602e",
