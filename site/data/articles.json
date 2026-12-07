@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T07:21:13+00:00",
+  "updated_at": "2026-12-07T07:56:06+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 1,
+  "new_items": 2,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -36,6 +36,114 @@
     ]
   },
   "articles": [
+    {
+      "id": "4ea9935a055fdd",
+      "date": "2026-12-07",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "내년부터 유럽연합 탄소국경조정제도 비용 부담… 정부, 기업지원 위해 제14차 합동 설명회 개최",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1913600",
+      "doi": "",
+      "tags": [
+        "CBAM",
+        "탄소국경조정제도"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 20,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "CBAM"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-07",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 내년부터 유럽연합 탄소국경조정제도 비용 부담…정부 기업지원 위해 제14차 합동 설명회 개최(보도자료)(기후경제 12.7).hwpx(282.4 KB) 내년부터 유럽연합 탄소국경조정제도 비용 부담…정부 기업지원 위해 제14차 합동 설명회 개최(보도자료)(기후경제 12.7).pdf(368.9 KB)",
+          "▷ 올해부터 본격 시행된 유럽연합 탄소국경조정제도 최신 동향과 기업의 배출량 산정 및 검증 대응 방안 안내",
+          "정부는 12월 7일 오후 2시 서울 강남구 포스코타워 역삼 이벤트홀에서 관계부처(기후에너지환경부, 산업통상부, 중소벤처기업부, 관세청) 및 유관기관 합동으로 유럽연합(EU) 탄소국경조정제도(CBAM)* 대응을 위한 2026년도 제14차 정부 합동 설명회**를 개최한다."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 내년부터 유럽연합 탄소국경조정제도 비용 부담…정부 기업지원 위해 제14차 합동 설명회 개최(보도자료)(기후경제 12.7).hwpx(282.4 KB) 내년부터 유럽연합 탄소국경조정제도 비용 부담…정부 기업지원 위해 제14차 합동 설명회 개최(보도자료)(기후경제 12.7).pdf(368.9 KB)",
+          "▷ 올해부터 본격 시행된 유럽연합 탄소국경조정제도 최신 동향과 기업의 배출량 산정 및 검증 대응 방안 안내",
+          "정부는 12월 7일 오후 2시 서울 강남구 포스코타워 역삼 이벤트홀에서 관계부처(기후에너지환경부, 산업통상부, 중소벤처기업부, 관세청) 및 유관기관 합동으로 유럽연합(EU) 탄소국경조정제도(CBAM)* 대응을 위한 2026년도 제14차 정부 합동 설명회**를 개최한다.",
+          "유럽연합 탄소국경조정제도는 올해(2026년)부터 본격 시행되었으며, 유럽연합에 수출하는 우리 기업의 수출분에 대한 첫 연간 신고 기한*이 다가오고 있다. 국내 수출기업이 실제 배출량을 보고하지 못하면 실제 배출량보다 통상적으로 높게 설정된 기본값이 적용되어 비용 부담이 커질 수 있으므로 기한에 맞추어 철저한 준비가 필요하다.",
+          "아울러 영국도 내년(2027년)부터 탄소국경조정제도를 시행할 예정이어서 국내 수출기업의 탄소국경조정제도 최신 동향에 대한 이해가 중요하다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "42f2b187c90236",
+      "date": "2026-12-07",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; On-Highway Motorcycle Certification and Compliance Program (Renewal)",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24721/agency-information-collection-activities-proposed-information-collection-request-comment-request",
+      "doi": "",
+      "tags": [],
+      "document_type": "정부 공고",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Environmental Protection Agency (EPA) is planning to submit an information collection request (ICR), On-Highway Motorcycle Certification and Compliance Program (Renewal) (EPA ICR Number 2535.04, OMB Control Number 2060-0710) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act. Before doing so, EPA is soliciting public comments on specific aspects of the proposed information collection as described below. This is a proposed extension of the ICR, which is currently approved throu",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Notice",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-07",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "f27cf74abcce3e",
       "date": "2026-12-06",
@@ -1692,13 +1800,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-04"
+      "source_last_attempt": "2026-12-07",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 유엔환경계획과 손잡고 환경문제 인공지능 해법 찾는다(보도자료)(국제협력 12.1).hwpx(1,017.4 KB) 유엔환경계획과 손잡고 환경문제 인공지능 해법 찾는다(보도자료)(국제협력 12.1).pdf(242.9 KB)",
+          "▷ 유엔환경계획(UNEP)의 글로벌 데이터와 우리나라의 환경정책· 기술을 결합한 인공지능(AI) 활용 협력방안 논의",
+          "기후에너지환경부(장관 김성환)는 12월 1일 오후 대한상공회의소(서울 중구 소재)에서 민관 전문가와 함께 ‘글로벌 에이아이(AI) 환경 허브* 전문가 간담회’를 개최한다고 밝혔다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 유엔환경계획과 손잡고 환경문제 인공지능 해법 찾는다(보도자료)(국제협력 12.1).hwpx(1,017.4 KB) 유엔환경계획과 손잡고 환경문제 인공지능 해법 찾는다(보도자료)(국제협력 12.1).pdf(242.9 KB)",
+          "▷ 유엔환경계획(UNEP)의 글로벌 데이터와 우리나라의 환경정책· 기술을 결합한 인공지능(AI) 활용 협력방안 논의",
+          "기후에너지환경부(장관 김성환)는 12월 1일 오후 대한상공회의소(서울 중구 소재)에서 민관 전문가와 함께 ‘글로벌 에이아이(AI) 환경 허브* 전문가 간담회’를 개최한다고 밝혔다.",
+          "* 글로벌 AI 허브: 유엔환경계획(UNEP), 세계보건기구(WHO) 등 유엔 산하 9개 국제기구 및 다자개발은행과 함께 AI를 활용한 글로벌 난제 해결, AI 정책·표준 개발, AI 역량 강화 등을 추진하는 국제협력으로 ‘27년 우리나라에 사무실 개소 추진 중",
+          "이날 간담회에는 국립환경과학원, 한국수자원공사, 한국환경공단, 한국환경산업기술원, 국립생태원 등 기후에너지환경부 소속·산하기관을 비롯해 인공지능(AI) 및 환경 분야에 종사하는 전문가들이 참여한다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "99432d6c1d8e8c",
