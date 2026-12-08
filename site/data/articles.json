@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T07:56:06+00:00",
+  "updated_at": "2026-12-08T10:51:50+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 2,
+  "new_items": 6,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -36,6 +36,196 @@
     ]
   },
   "articles": [
+    {
+      "id": "be67d22fbf52da",
+      "date": "2026-12-08",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Guidance: UK ETS: Activity level report template",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG",
+        "ETS"
+      ],
+      "document_type": "연구보고서",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "For operators to use to submit activity level reports to their regulator.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "For operators to use to submit activity level reports to their regulator.",
+          "UK ETS: Activity level report template (updated 20 February 2026)",
+          "Please do not use this template for 2027 activity level data. The template for the 2027 activity level report will be released in due course."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "For operators to use to submit activity level reports to their regulator.",
+          "UK ETS: Activity level report template (updated 20 February 2026)",
+          "Please do not use this template for 2027 activity level data. The template for the 2027 activity level report will be released in due course.",
+          "Added a note confirming that the template for the 2027 activity level report will be released in due course.",
+          "We've updated the activity level report template due to an error in a formula present in Sheet H."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "da31d1d07fa4ff",
+      "date": "2026-12-07",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "EU makes progress towards 2030 zero-pollution targets",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Commission published its third Zero Pollution Monitoring and Outlook report, providing an overview of how to meet its objectives.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "The Commission published its third Zero Pollution Monitoring and Outlook report, providing an overview of how to meet its objectives."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The Commission published its third Zero Pollution Monitoring and Outlook report, providing an overview of how to meet its objectives."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a23bdf032470b3",
+      "date": "2026-12-07",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Policy paper: Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/interministerial-group-for-net-zero-energy-and-climate-change-communique-26-november-2026",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change.",
+          "Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
+          "The Net Zero, Energy and Climate Change Interministerial Group met virtually on 26 November 2026."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "A summary of the meeting held by the Interministerial Group for Net Zero, Energy and Climate Change.",
+          "Interministerial Group for Net Zero, Energy and Climate Change Communiqué: 26 November 2026",
+          "The Net Zero, Energy and Climate Change Interministerial Group met virtually on 26 November 2026.",
+          "The meeting was jointly chaired by the Minister of Agriculture, Environment and Rural Affairs, Andrew Muir MLA, and Minister for the Economy, Dr Caoimhe Archibald MLA (both Northern Ireland Executive)."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "8dfad8e46891eb",
+      "date": "2026-12-07",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "EU air pollution continues to fall, but further action needed",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The 2030 targets for reducing air pollution health impacts are on track, but more must be done to ensure cleaner air for all Europeans.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The EU is on track to exceed its 2030 target, set out in the Zero Pollution Action Plan, for reducing the health impacts of air pollution (expressed as premature deaths) by more than 55%, provided existing legislation is fully implemented. However, further efforts are needed to protect ecosystems and ensure cleaner air for all Europeans.",
+          "Ammonia, the fifth pollutant (NH₃), remains a particular challenge, with five Member States still failing to meet their commitments. Further emission reductions are needed, particularly in agriculture - the main source of ammonia emissions. The implementation of the Livestock Strategy , measures promoting environmental sustainability and climate ac",
+          "The more ambitious national emission reduction commitments for 2030 pose further challenges for ammonia, but additional action would be needed to mitigate NO x , PM 2.5 and NMVOC emissions as well. Delivering on the EU's climate, energy and water objectives will also play an important role in meeting these challenges."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The EU is on track to exceed its 2030 target, set out in the Zero Pollution Action Plan, for reducing the health impacts of air pollution (expressed as premature deaths) by more than 55%, provided existing legislation is fully implemented. However, further efforts are needed to protect ecosystems and ensure cleaner air for all Europeans.",
+          "Ammonia, the fifth pollutant (NH₃), remains a particular challenge, with five Member States still failing to meet their commitments. Further emission reductions are needed, particularly in agriculture - the main source of ammonia emissions. The implementation of the Livestock Strategy , measures promoting environmental sustainability and climate ac",
+          "The more ambitious national emission reduction commitments for 2030 pose further challenges for ammonia, but additional action would be needed to mitigate NO x , PM 2.5 and NMVOC emissions as well. Delivering on the EU's climate, energy and water objectives will also play an important role in meeting these challenges.",
+          "Additional action to reduce air pollution would bring further benefits for public health, nature and the wider economy: it reduces crop damage, healthcare costs and lost workdays.",
+          "In line with the Zero Pollution Action Plan, the EU’s clean air policy aims to reduce air pollution by 2050 to levels no longer considered harmful to human health and natural ecosystems, and that respect planetary boundaries."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "4ea9935a055fdd",
       "date": "2026-12-07",
@@ -136,6 +326,61 @@
           "An official website of the United States government.",
           "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
           "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "09feedfe346899",
+      "date": "2026-12-07",
+      "category": "국제 정책",
+      "region": "UN",
+      "title": "Diego López / Pexels UN Climate Change tool helps El Salvador link emissions data to mitigation plans Article",
+      "source": "UNFCCC",
+      "url": "https://unfccc.int/news/un-climate-change-tool-helps-el-salvador-link-emissions-data-to-mitigation-plans",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "UNFCCC 공식 뉴스",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UN Climate Change News, 7 December 2026 - Thirty-five national specialists in El Salvador have learned to use a UN Climate Change-supported tool that links greenhouse gas ( GHG ) inventories, emissions projections and mitigation measures, giving the country a shared method for its Nationally Determined Contributions (NDC 3.0) and its transparency r",
+          "Over four technical sessions held on July 2026, participants worked with the Mitigation-Inventory Tool for Integrated Climate Action ( MITICA ) on El Salvador's official data, strengthening their practical ability to develop and interpret mitigation scenarios.",
+          "The stakes reach beyond one country. Under the Paris Agreement, Parties are expected to report where their emissions stand, where they are heading and which measures will change that path, and those three pieces of information need to line up. In practice, inventories, projections and mitigation planning are often handled by different teams working"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UN Climate Change News, 7 December 2026 - Thirty-five national specialists in El Salvador have learned to use a UN Climate Change-supported tool that links greenhouse gas ( GHG ) inventories, emissions projections and mitigation measures, giving the country a shared method for its Nationally Determined Contributions (NDC 3.0) and its transparency r",
+          "Over four technical sessions held on July 2026, participants worked with the Mitigation-Inventory Tool for Integrated Climate Action ( MITICA ) on El Salvador's official data, strengthening their practical ability to develop and interpret mitigation scenarios.",
+          "The stakes reach beyond one country. Under the Paris Agreement, Parties are expected to report where their emissions stand, where they are heading and which measures will change that path, and those three pieces of information need to line up. In practice, inventories, projections and mitigation planning are often handled by different teams working",
+          "El Salvador's Ministry of Environment and Natural Resources ( MARN ) worked with the UN Climate Change secretariat, through the Regional Collaboration Centre (RCC) Latin America . They brought together the specialists responsible for inventories, projections and mitigation planning, and technical experts helped tailor the content so that participan",
+          "For MARN, having regional support close to home made the difference. \"Having a regional centre like RCC Latin America close to home makes a world of difference. It allows for a much more tailored and precise response to our country's specific needs, especially in complex, highly mathematical areas like greenhouse gas mitigation modeling and scenari"
         ],
         "conclusion": "",
         "korea_implications": "",
@@ -457,6 +702,47 @@
           "into or on the ground, such as spreading waste sheep dip, or discharging treated sewage effluent to ground through an infiltration system – known as ‘groundwater activities’",
           "If your water discharge or groundwater discharge is part of a waste operation, installation or mining waste operation, you can make the discharge part of your installation permit or waste or mining waste permit .",
           "For discharges of uncontaminated water (such as rainwater) from excavations, you do not currently need an environmental permit if you meet the requirements of the temporary dewatering from excavations to surface water regulatory position statement."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "454c3868e79a52",
+      "date": "2026-12-04",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "EU and Mercosur hold meetings to boost sustainability and trade cooperation",
+      "source": "EU 집행위원회 통상총국",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Representatives from the EU and Mercosur regions met this week to strengthen cooperation across a range of areas, aiming to maximising mutual benefits under their groundbreaking trade agreement.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-08",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "Representatives from the EU and Mercosur regions met this week to strengthen cooperation across a range of areas, aiming to maximising mutual benefits under their groundbreaking trade agreement."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Representatives from the EU and Mercosur regions met this week to strengthen cooperation across a range of areas, aiming to maximising mutual benefits under their groundbreaking trade agreement."
         ],
         "conclusion": "",
         "korea_implications": "",
@@ -3819,7 +4105,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-05"
+      "source_last_attempt": "2026-12-08"
     },
     {
       "id": "d776660b1627c6",
