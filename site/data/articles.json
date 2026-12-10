@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-09T11:08:52+00:00",
+  "updated_at": "2026-12-10T14:19:35+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 5,
+  "new_items": 7,
   "source_health": {
     "ok": [
       "기후에너지환경부",
       "UNFCCC",
       "영국 에너지안보·넷제로부 (DESNZ)",
       "영국 환경식품농촌부 (Defra)",
+      "EU 집행위원회 환경총국",
       "EU 집행위원회 통상총국",
       "미국 Federal Register · waste recycling",
       "미국 Federal Register · vehicle emissions",
@@ -31,11 +32,305 @@
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "EU 집행위원회 환경총국",
       "EU 집행위원회 역내시장·산업총국"
     ]
   },
   "articles": [
+    {
+      "id": "c7436931a03337",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Government to cut councils' bills for clearing illegal waste sites",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Environment Secretary tackles the blight of waste crime by slashing Landfill Tax for local authorities to clean up even more communities",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 10,
+      "priority": "참고",
+      "priority_reasons": [
+        "폐기물관리·처리"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Councils will get financial help to clear up more illegal waste sites, Environment Secretary Dame Angela Eagle has announced today (Thursday 10 December 2026), helping end the misery faced by communities across England.",
+          "Under a new, targeted scheme, councils will get a rebate from paying these bills, allowing them to get more diggers on the ground and clean up more waste sites.",
+          "Too many communities have been left to foot the bill of clearing up waste crime. That is changing under this government."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Councils will get financial help to clear up more illegal waste sites, Environment Secretary Dame Angela Eagle has announced today (Thursday 10 December 2026), helping end the misery faced by communities across England.",
+          "Under a new, targeted scheme, councils will get a rebate from paying these bills, allowing them to get more diggers on the ground and clean up more waste sites.",
+          "Too many communities have been left to foot the bill of clearing up waste crime. That is changing under this government.",
+          "This scheme will save councils money, clear more illegal waste dumps and give communities back the places they are proud of.",
+          "The Landfill Tax Rebate Scheme is designed to make it easier for local authorities to clear more illegal waste sites. Giving councils back money they pay in Landfill Tax will make it possible for them to clear sites with an otherwise uncertain future."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "63958c517afb85",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "How a disused car dealership became a new model for the circular economy",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/how-disused-car-dealership-became-new-model-circular-economy-2026-12-10_en",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "A former car showroom in Brussels now hosts dozens of start-ups and puts hundreds of tonnes of reclaimed materials back into use, showing how a disused industrial site can be given a new lease of life.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Circularium in Brussels shows how these two problems can be solved together – by repurposing a former industrial site into a thriving circular economy hub.",
+          "The company, makettt , has turned the former garage into a circular “factory” for the city – with a minimum of construction. Paint booths became woodworking shops, car showrooms became second-hand stores, and maintenance halls became fablabs.",
+          "Low-cost shops make circularity affordable, such as KiloMet , which sells second-hand clothes at €4/kg and has sold over 220 tonnes of second-hand goods. Circularium also hosts repair cafés, community gardens, a youth outreach centre and a logistics training centre."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Circularium in Brussels shows how these two problems can be solved together – by repurposing a former industrial site into a thriving circular economy hub.",
+          "The company, makettt , has turned the former garage into a circular “factory” for the city – with a minimum of construction. Paint booths became woodworking shops, car showrooms became second-hand stores, and maintenance halls became fablabs.",
+          "Low-cost shops make circularity affordable, such as KiloMet , which sells second-hand clothes at €4/kg and has sold over 220 tonnes of second-hand goods. Circularium also hosts repair cafés, community gardens, a youth outreach centre and a logistics training centre.",
+          "Over almost six years since it started, Circularium has hosted dozens of organisations, and occupancy has been over 90% since year two. A 4 000 m² neighbouring garage is now following its example.",
+          "Even so, Circularium became profitable for its owner within two years, in the middle of the COVID-19 pandemic. It shows how a committed owner, an active manager, and a strong identity can work together to attract tenants and provide space for them to grow, while also turning a profit."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "129caf21f21d83",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff",
+      "doi": "",
+      "tags": [
+        "할당·시스템경계"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "In the document, the Federal Communications Commission (Commission or we) proposes and seeks comment on ways to free up 1,450 megahertz of spectrum in the Ku- and Ka- bands, along with 138.25 gigahertz in the D-band, for more intensive satellite communications. We also seek comment on adopting new allocations and technical rules for the inter-satellite service across several bands. In Commission also seeks comment on three new bands spanning thousands of megahertz that might be able to be used to control spacecraft: 2360-2395 MHz; 13.25-13.4 GH",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "할당·시스템경계"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "09709c7017e534",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Accredited official statistics: Emissions of Air Pollutants",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/statistics/announcements/emissions-of-air-pollutants--6",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "An annual publication covering the emissions of some important air pollutants.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10"
+    },
+    {
+      "id": "d99ac404221657",
+      "date": "2026-12-09",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Energiewende braucht privates Kapital: Praxisbeirat Sustainable Finance liefert Impulse zur stärkeren Finanzierung der Energieinfrastruktur",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/energiewende-braucht-privates-kapital-praxisbeirat-sustainable-finance-liefert-impulse-zur-staerkeren-finanzierung-der-energieinfrastruktur",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Jeanette Schwamberger und Dr. Heike Henn begrüßten heute den Praxisbeirat Sustainable Finance zum ersten Themensprint der 21. Legislaturperiode. Thema: privates Kapital für den Infrastrukturausbau von Energieversorgern.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Erster Themensprint des Praxisbeirats Sustainable Finance in der 21. Legislaturperiode",
+          "Die Staatssekretärin im Bundesministerium der Finanzen, Jeanette Schwamberger, und die Staatssekretärin im Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit, Dr. Heike Henn, haben heute die Mitglieder des Praxisbeirats für Sustainable Finance zum ersten \"Themensprint\" der 21. Legislaturperiode im Bundesfinanzministerium",
+          "BMF-Staatssekretärin Jeanette Schwamberger: \"Deutschland und Europa müssen resilienter und technologisch unabhängiger werden. Sustainable Finance ist hierfür ein wichtiger Hebel. Entscheidend ist, dass privates Kapital und Investitionsprojekte zusammenfinden. Deshalb wollen wir genau hinhören: Was brauchen Investoren, um sich in diesem Bereich zu e"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Erster Themensprint des Praxisbeirats Sustainable Finance in der 21. Legislaturperiode",
+          "Die Staatssekretärin im Bundesministerium der Finanzen, Jeanette Schwamberger, und die Staatssekretärin im Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit, Dr. Heike Henn, haben heute die Mitglieder des Praxisbeirats für Sustainable Finance zum ersten \"Themensprint\" der 21. Legislaturperiode im Bundesfinanzministerium",
+          "BMF-Staatssekretärin Jeanette Schwamberger: \"Deutschland und Europa müssen resilienter und technologisch unabhängiger werden. Sustainable Finance ist hierfür ein wichtiger Hebel. Entscheidend ist, dass privates Kapital und Investitionsprojekte zusammenfinden. Deshalb wollen wir genau hinhören: Was brauchen Investoren, um sich in diesem Bereich zu e",
+          "Neben den Beiratsmitgliedern nahmen Vertreterinnen und Vertreter von Beobachterorganisationen teil, darunter Verbände und Aufsichtsbehörden, ebenso wie Vertreterinnen und Vertreter der Bundesministerien. Der Austausch diente zugleich als Marktsounding: Wo stehen Investoren, Versorger und Industrie, und was braucht es, damit privates Kapital künftig",
+          "Der Praxisbeirat vereint 20 Expertinnen und Experten aus Realwirtschaft, Finanzwirtschaft, Wissenschaft und Zivilgesellschaft. Diese Bandbreite ist gewollt, denn die Finanzierung der Energieinfrastruktur lässt sich nur gemeinsam lösen, wenn die relevanten Akteure ihre Sichtweisen zusammenbringen. So liefert der Beirat praxisnahe Impulse für die Arb"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a6f628af088459",
+      "date": "2026-12-09",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "U1: use of wastes to construct and maintain surfaces and barriers (new rules from January 2028)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/u1-use-of-wastes-to-construct-and-maintain-surfaces-and-barriers-new-rules-from-january-2028",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The use of clean hard-core, waste minerals, road planings and other wastes to construct and maintain surfaces and barriers.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The use of clean hard-core, waste minerals, road planings and other wastes to construct and maintain surfaces and barriers.",
+          "The rules in this guide will apply from 6 January 2028",
+          "Use up to 500 cubic metres of the following wastes."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The use of clean hard-core, waste minerals, road planings and other wastes to construct and maintain surfaces and barriers.",
+          "The rules in this guide will apply from 6 January 2028",
+          "Use up to 500 cubic metres of the following wastes.",
+          "If you plan to accept wastes 01 04 08, 17 01 01, 17 01 02, 17 01 03, 17 01 07, 17 03 02, 17 05 04, 17 05 06 and 19 12 07 a hazardous waste assessment is required.",
+          "Use up to of 5 cubic metres of the following wastes, and no more than 0.5 metres in depth."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "a4efe1ba67384d",
       "date": "2026-12-09",
@@ -182,6 +477,63 @@
           "You’ll need to implement a management system if you are applying for an environmental permit for:",
           "If you have a waste permit issued before 6 April 2008, it may not include a specific condition requiring a management system. Amendments to the Environmental Permitting (England and Wales) Regulations 2016 require all permitted waste sites to have a management system, unless your permit contains a working plan condition. Your working plan could for",
           "See separate guidance for developing a management system for permits for flood risk activity and for nuclear activities ."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "595f8100ad2f1b",
+      "date": "2026-12-09",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "EU bans battery black mass exports to non-OECD countries",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en",
+      "doi": "",
+      "tags": [
+        "OECD"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The measure follows an update to the EU List of Waste on 5 March 2025, which classified black mass as hazardous waste.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-10",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "From 9 December 2026, the export of battery recycling waste known as 'black mass' from the EU to non-OECD countries is prohibited, keeping critical raw materials in Europe's economy.",
+          "Under the Basel Convention and the EU’s Waste Shipment Regulation , this classification triggers stricter controls on shipments of black mass. Its export from the EU to non-OECD countries is now prohibited, while exports to OECD countries remain permitted, but subject to greater scrutiny under the prior written notification and consent procedure.",
+          "“By keeping battery black mass in Europe, we are taking an important step to close the loop on critical raw materials, treat waste as a valuable resource, strengthen our recycling industry and reduce our dependencies. This is what the circular economy is about: turning waste into opportunity.”"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "From 9 December 2026, the export of battery recycling waste known as 'black mass' from the EU to non-OECD countries is prohibited, keeping critical raw materials in Europe's economy.",
+          "Under the Basel Convention and the EU’s Waste Shipment Regulation , this classification triggers stricter controls on shipments of black mass. Its export from the EU to non-OECD countries is now prohibited, while exports to OECD countries remain permitted, but subject to greater scrutiny under the prior written notification and consent procedure.",
+          "“By keeping battery black mass in Europe, we are taking an important step to close the loop on critical raw materials, treat waste as a valuable resource, strengthen our recycling industry and reduce our dependencies. This is what the circular economy is about: turning waste into opportunity.”",
+          "Black mass is an intermediate material generated during battery recycling, which contains valuable raw materials, including CRMs. Its classification as hazardous waste reflects the need to ensure that battery-related waste is safely and sustainably managed.",
+          "Commission Decision (EU) 2025/934 of 5 March 2025 updated the EU List of Waste by adding new battery-related waste codes. Lithium-, nickel-, and zinc-based waste batteries, sodium-sulphur and alkaline waste batteries, as well as intermediate fractions from battery recycling (known as “black mass”) and manufacturing, were categorised as hazardous."
         ],
         "conclusion": "",
         "korea_implications": "",
