@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T14:19:35+00:00",
+  "updated_at": "2026-12-11T14:56:34+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 7,
+  "new_items": 9,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -21,21 +21,460 @@
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
-      "Crossref: extended producer responsibility life cycle",
-      "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
       "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "EU 집행위원회 역내시장·산업총국"
+      "EU 집행위원회 역내시장·산업총국",
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: recycling recycled plastics product carbon footprint",
+      "Crossref: hydrogen life cycle assessment"
     ]
   },
   "articles": [
+    {
+      "id": "cceb8199546c9d",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
+      "doi": "",
+      "tags": [
+        "PM2"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The U.S. Environmental Protection Agency (EPA or the Agency) is approving an August 20, 2024 request by the Oregon Department of Environmental Quality (ODEQ) to revise the attainment plan for the Klamath Falls, Oregon, nonattainment area; redesignate the Klamath Falls nonattainment area to attainment for the 2006 24-hour fine particulate matter less than 2.5 [micro]m in diameter (PM 2.5 ) National Ambient Air Quality Standard (NAAQS); and approve into the Oregon state implementation plan (SIP) a maintenance plan for the area that demonstrates c",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "cb355fcdcdfc35",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Guidance: Summary log templates for UK packaging waste",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/summary-log-templates-for-uk-packaging-waste",
+      "doi": "",
+      "tags": [
+        "EPR",
+        "PPWR·포장재"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Templates for the summary logs that reprocessors and exporters need to produce under extended producer responsibility (EPR) for packaging.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 32,
+      "priority": "필독",
+      "priority_reasons": [
+        "PPWR·포장재",
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Templates for the summary logs that reprocessors and exporters need to produce under extended producer responsibility (EPR) for packaging.",
+          "Recording UK packaging waste in summary logs: supplementary guidance",
+          "2026 accredited reprocessors issuing on packaging waste received: summary log template"
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Templates for the summary logs that reprocessors and exporters need to produce under extended producer responsibility (EPR) for packaging.",
+          "Recording UK packaging waste in summary logs: supplementary guidance",
+          "2026 accredited reprocessors issuing on packaging waste received: summary log template",
+          "2027 accredited reprocessors issuing on packaging waste received: summary log template",
+          "Reprocessors and exporters need to use summary logs to record data about UK packaging waste received or exported for recycling. Summary logs are spreadsheets that you need to complete for each registration or accreditation that you hold and a new summary log must be completed each compliance year."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "94b06f286bf3e8",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Summary logs for UK packaging waste: an overview",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/summary-logs-for-uk-packaging-waste-an-overview",
+      "doi": "",
+      "tags": [
+        "EPR",
+        "PPWR·포장재"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "An introduction to the summary logs that reprocessors and exporters need to use to record UK packaging waste activity under extended producer responsibility for packaging requirements.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 32,
+      "priority": "필독",
+      "priority_reasons": [
+        "PPWR·포장재",
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "An introduction to the summary logs that reprocessors and exporters need to use to record UK packaging waste activity under extended producer responsibility for packaging requirements.",
+          "Reprocessors and exporters need to use summary logs to record data about UK packaging waste received or exported for recycling. Summary logs are spreadsheets that you need to complete for each registration or accreditation that you hold.",
+          "Summary logs help you capture some of the data required under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024. It is a condition of registration and accreditation to update these. Read more about the reporting requirements ."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "An introduction to the summary logs that reprocessors and exporters need to use to record UK packaging waste activity under extended producer responsibility for packaging requirements.",
+          "Reprocessors and exporters need to use summary logs to record data about UK packaging waste received or exported for recycling. Summary logs are spreadsheets that you need to complete for each registration or accreditation that you hold.",
+          "Summary logs help you capture some of the data required under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024. It is a condition of registration and accreditation to update these. Read more about the reporting requirements .",
+          "For operators with accredited materials, summary logs are the method by which you upload this data to the ‘Record reprocessed or exported packaging waste’ service. Once uploaded, the data you provide in your summary log will be used to calculate your waste balance. You will use the waste balance to issue packaging recycling notes ( PRNs ) and packa",
+          "The 2026 summary log must not include information about events that take place in 2027. You should use the ‘Previous Year Row ID’ in column C of your 2027 summary log file to enter the row ID from your 2026 summary log where receiving and exporting the waste is recorded. The ‘Record reprocessed or exported packaging waste’ service will then link th"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "8e5238eece4685",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "2030 environmental goals remain a work in progress",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The European Environment Agency released its annual assessment of progress towards the objectives of the 8th Environment Action Programme.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The European Environment Agency (EEA) today (11 Dec) published its latest annual assessment of progress towards the objectives of the 8th Environment Action Programme (8th EAP), the EU’s overarching framework for environment and climate policy to 2030.",
+          "This fourth annual assessment shows significant progress in several areas, including reductions in greenhouse gas emissions, improved air quality, greening finance, and the overall green economy .",
+          "More effort is needed, in particular to boost the circular economy and improve climate change adaptation. However, as much of the key European Green Deal legislation has only recently been adopted and is now being implemented by Member States, its effects are not yet visible in the environmental indicators, and it remains too early to assess its fu"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The European Environment Agency (EEA) today (11 Dec) published its latest annual assessment of progress towards the objectives of the 8th Environment Action Programme (8th EAP), the EU’s overarching framework for environment and climate policy to 2030.",
+          "This fourth annual assessment shows significant progress in several areas, including reductions in greenhouse gas emissions, improved air quality, greening finance, and the overall green economy .",
+          "More effort is needed, in particular to boost the circular economy and improve climate change adaptation. However, as much of the key European Green Deal legislation has only recently been adopted and is now being implemented by Member States, its effects are not yet visible in the environmental indicators, and it remains too early to assess its fu",
+          "The assessment covers 28 headline indicators and corresponding targets , spanning climate mitigation and adaptation, circular economy, zero pollution, biodiversity and ecosystems, environmental and climate-related pressures from production and consumption, enabling conditions for the green transition, and the longer-term objective of living well wi",
+          "The current assessments, coupled with modest policy implementation to date, underline the need for decisive implementation efforts as well as sufficient financing to achieve the 8th EAP targets by 2030, especially as there are only a few years remaining to 2030."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "6a91d5a9537f9c",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "How to register for EPR for packaging as a large producer",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/how-to-register-for-epr-for-packaging-as-a-large-producer--2",
+      "doi": "",
+      "tags": [
+        "EPR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "If your organisation has obligations under extended producer responsibility (EPR) for packaging, you must register with your environmental regulator and pay a registration fee.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "If your organisation has obligations under extended producer responsibility (EPR) for packaging, you must register with your environmental regulator and pay a registration fee.",
+          "Organisations that have obligations under EPR for packaging (this is called being an ‘obligated producer’) must register with their environmental regulator.",
+          "If you’re a small producer, read the guide on how to comply with EPR for packaging as a small producer ."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "If your organisation has obligations under extended producer responsibility (EPR) for packaging, you must register with your environmental regulator and pay a registration fee.",
+          "Organisations that have obligations under EPR for packaging (this is called being an ‘obligated producer’) must register with their environmental regulator.",
+          "If you’re a small producer, read the guide on how to comply with EPR for packaging as a small producer .",
+          "buy packaging waste recycling notes (PRNs) or packaging waste export recycling notes (PERNs) to meet your recycling obligations – only large producers do this",
+          "If your only packaging activity is selling filled packaging directly to an end user of that packaging, you do not have to submit your application to register for 2027 until 1 April 2027."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "58cefb3fef5cd3",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Stricter EU air quality rules take effect to cut pollution",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The revised Ambient Air Quality Directive has entered into application, setting tougher pollutant limits and expanding citizens' rights to clean air.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Stronger European air quality rules take effect today, setting stricter limits on major pollutants and expanding citizens' rights to clean air.",
+          "Most notably, it more than halves the annual limit value for fine particulate matter (PM2.5) — one of the deadliest air pollutants — while tightening limits across several other harmful substances. To keep pace with the latest science, the rules also mandate regular reviews on the path toward the EU's 2050 zero-pollution goal.",
+          "Under the updated framework, authorities must take early, preventive action to stop pollution breaches before they occur, backed by improved monitoring, modelling, and local air quality plans."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Stronger European air quality rules take effect today, setting stricter limits on major pollutants and expanding citizens' rights to clean air.",
+          "Most notably, it more than halves the annual limit value for fine particulate matter (PM2.5) — one of the deadliest air pollutants — while tightening limits across several other harmful substances. To keep pace with the latest science, the rules also mandate regular reviews on the path toward the EU's 2050 zero-pollution goal.",
+          "Under the updated framework, authorities must take early, preventive action to stop pollution breaches before they occur, backed by improved monitoring, modelling, and local air quality plans.",
+          "Mandatory roadmaps for 2030 targets: Member States whose pollution levels currently exceed the 2030 standards must adopt air quality roadmaps by the end of 2028, outlining concrete measures to achieve compliance on time.",
+          "Stronger access to justice: Citizens and NGOs now have the legal right to challenge the action — or inaction — of national authorities regarding air quality monitoring networks and pollution-reduction measures, including air quality plans, roadmaps, and short-term action plans."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "57672f39a4b22d",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Register for EPR for packaging: create your registration file",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/register-for-epr-for-packaging-create-your-registration-file",
+      "doi": "",
+      "tags": [
+        "EPR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "How to submit registration details to your environmental regulator if you have obligations under extended producer responsibility (EPR) for packaging – use the templates to help you create your file.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "How to submit registration details to your environmental regulator if you have obligations under extended producer responsibility (EPR) for packaging – use the templates to help you create your file.",
+          "how to register for EPR for packaging as a large producer",
+          "To register directly with your environmental regulator, you must submit details about your organisation through the ‘Report packaging data’ (RPD) service."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "How to submit registration details to your environmental regulator if you have obligations under extended producer responsibility (EPR) for packaging – use the templates to help you create your file.",
+          "how to register for EPR for packaging as a large producer",
+          "To register directly with your environmental regulator, you must submit details about your organisation through the ‘Report packaging data’ (RPD) service.",
+          "If you’re registering to report closed loop packaging waste data , enter ‘Yes’ in column ‘CA’ (closed_loop_registration) in your organisation details file. Column ‘CA’ is shown in the organisation details template provided in this guide.",
+          "Brand details template ( CSV , 59 Bytes ) – you need this if you enter a packaging activity as ‘supplied under your brand’ in your registration file"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "e86afbe7c66c0d",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Bundesumweltminister Carsten Schneider zum Energie-Paket",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltminister-carsten-schneider-zum-energie-paket",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Der Bundestag hat das Energiepaket beschlossen. Bundesumweltminister Carsten Schneider begrüßt die Entscheidung, denn der Beschluss ist eine gute Nachricht für Klima, Wirtschaft und heimische Arbeitsplätze.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Heute hat der Bundestag das Energiepaket beschlossen. Dazu erklärt Bundesumweltminister Carsten Schneider:",
+          "\"Das Energiepaket gehört zu den wichtigsten Gesetzesprojekten dieser Legislatur. Der heutige Beschluss ist eine gute Nachricht für Klima, Wirtschaft und heimische Arbeitsplätze. Denn dieses Gesetz ist ein echter Energiewende-Booster. Die zweite Halbzeit der Energiewende wird schneller, günstiger und gerechter. Deutschland nimmt zusätzliches Tempo a",
+          "Das Energiepaket führt dazu, dass der Netzausbau deutlich günstiger wird, weil es kluge Anreize dafür setzt, Windräder und Solarparks da zu bauen, wo der Strom am meisten gebraucht wird. Zugleich bleibt die nötige Planungssicherheit für Investoren erhalten, weil wir gute Alternativen zum Redispatch-Vorbehalt gefunden haben. Außerdem wird die Energi"
+        ],
+        "research_ideas": [
+          {
+            "title": "자동차 공급망 제품단위 탄소발자국의 데이터 품질과 배분규칙 연구",
+            "research_question": "품목별 원재료 구성과 공정 할당·데이터 품질 차이가 자동차부품 PCF 불확실성을 얼마나 설명하는가?",
+            "methodology": "Catena-X·ISO 14067·DQR 요구사항 및 할당법 비교·민감도 분석",
+            "novelty": "제품 PCF의 데이터 출처·검증체계와 방법론의 연결을 탐색하는 가설",
+            "data": "공개 IMDS 예시, 소재별 LCI, 공급망 양식, 국가별 전력배출계수"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Heute hat der Bundestag das Energiepaket beschlossen. Dazu erklärt Bundesumweltminister Carsten Schneider:",
+          "\"Das Energiepaket gehört zu den wichtigsten Gesetzesprojekten dieser Legislatur. Der heutige Beschluss ist eine gute Nachricht für Klima, Wirtschaft und heimische Arbeitsplätze. Denn dieses Gesetz ist ein echter Energiewende-Booster. Die zweite Halbzeit der Energiewende wird schneller, günstiger und gerechter. Deutschland nimmt zusätzliches Tempo a",
+          "Das Energiepaket führt dazu, dass der Netzausbau deutlich günstiger wird, weil es kluge Anreize dafür setzt, Windräder und Solarparks da zu bauen, wo der Strom am meisten gebraucht wird. Zugleich bleibt die nötige Planungssicherheit für Investoren erhalten, weil wir gute Alternativen zum Redispatch-Vorbehalt gefunden haben. Außerdem wird die Energi",
+          "Meldung 04.12.2026 Carsten Schneider zum Energiepaket und zur Jahresbilanz des UBA",
+          "Carsten Schneider zum Energiepaket und zur Jahresbilanz des UBA"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "c7436931a03337",
       "date": "2026-12-10",
@@ -87,6 +526,63 @@
           "Too many communities have been left to foot the bill of clearing up waste crime. That is changing under this government.",
           "This scheme will save councils money, clear more illegal waste dumps and give communities back the places they are proud of.",
           "The Landfill Tax Rebate Scheme is designed to make it easier for local authorities to clear more illegal waste sites. Giving councils back money they pay in Landfill Tax will make it possible for them to clear sites with an otherwise uncertain future."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "72ff708452aaac",
+      "date": "2026-12-10",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Bundeshaushalt 2027: Anpassungen am Förderangebot der NKI",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/bundeshaushalt-2027-anpassungen-am-foerderangebot-der-nki",
+      "doi": "",
+      "tags": [
+        "NKI"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Nach Konsolidierung des Bundeshaushalts stehen der Nationalen Klimaschutzinitiative 2027 Mittel in Höhe von 389 Millionen Euro zur Verfügung. Mit Wirkung zum 16. Januar 2027 sind daher Anpassungen am Angebot der NKI notwendig.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-11",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Nach Konsolidierung des Bundeshaushalts stehen der Nationalen Klimaschutzinitiative (NKI) 2027 Mittel in Höhe von 389 Millionen Euro zur Verfügung. Mit Wirkung zum 16. Januar 2027 sind daher Anpassungen am Angebot der NKI notwendig.",
+          "Mit Blick auf die Konsolidierung des Bundeshaushaltes stehen der NKI für das Jahr 2027 rund 389 Millionen Euro für Klimaschutzprojekte in Kommunen zur Verfügung. Die Vorhaben leisten einen wichtigen Beitrag dazu, dass Deutschland seine Klimaschutzziele erreicht.",
+          "Auf Grundlage der zur Verfügung stehenden Haushaltsmittel sind mit Wirkung zum 16. Januar 2027 folgende Anpassungen am Förderangebot der NKI notwendig:"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Nach Konsolidierung des Bundeshaushalts stehen der Nationalen Klimaschutzinitiative (NKI) 2027 Mittel in Höhe von 389 Millionen Euro zur Verfügung. Mit Wirkung zum 16. Januar 2027 sind daher Anpassungen am Angebot der NKI notwendig.",
+          "Mit Blick auf die Konsolidierung des Bundeshaushaltes stehen der NKI für das Jahr 2027 rund 389 Millionen Euro für Klimaschutzprojekte in Kommunen zur Verfügung. Die Vorhaben leisten einen wichtigen Beitrag dazu, dass Deutschland seine Klimaschutzziele erreicht.",
+          "Auf Grundlage der zur Verfügung stehenden Haushaltsmittel sind mit Wirkung zum 16. Januar 2027 folgende Anpassungen am Förderangebot der NKI notwendig:",
+          "Die E-Lastenfahrrad-Richtlinie wird vorzeitig eingestellt. Ursprünglich sollte sie bis zum 30. Juni 2027 laufen.",
+          "Im Rahmen der Kommunalrichtlinie (KRL) werden im Förderschwerpunkt 4.2.1 Sanierung von Außen- und Straßenbeleuchtung keine neuen Förderanträge mehr angenommen. Ausgenommen ist die Beleuchtung für Sportanlagen."
         ],
         "conclusion": "",
         "korea_implications": "",
@@ -4729,7 +5225,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-08"
+      "source_last_attempt": "2026-12-11"
     },
     {
       "id": "d776660b1627c6",
