@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T14:56:34+00:00",
+  "updated_at": "2026-12-12T14:42:32+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 9,
+  "new_items": 1,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -20,19 +20,19 @@
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
-      "Crossref: waste management life cycle assessment",
+      "Crossref: extended producer responsibility life cycle",
       "Crossref: end of life vehicles environmental impact",
-      "Crossref: automotive parts product carbon footprint",
-      "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: bioenergy avoided emissions carbon removals",
-      "Crossref: product environmental footprint ecodesign regulation",
-      "Crossref: mass balance recycling chain of custody"
+      "Crossref: bioenergy avoided emissions carbon removals"
     ],
     "errors": [
       "EU 집행위원회 역내시장·산업총국",
-      "Crossref: extended producer responsibility life cycle",
+      "Crossref: waste management life cycle assessment",
       "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: hydrogen life cycle assessment"
+      "Crossref: automotive parts product carbon footprint",
+      "Crossref: hydrogen well to wheel life cycle assessment",
+      "Crossref: hydrogen life cycle assessment",
+      "Crossref: product environmental footprint ecodesign regulation",
+      "Crossref: mass balance recycling chain of custody"
     ]
   },
   "articles": [
@@ -200,6 +200,53 @@
           "Summary logs help you capture some of the data required under the Producer Responsibility Obligations (Packaging and Packaging Waste) Regulations 2024. It is a condition of registration and accreditation to update these. Read more about the reporting requirements .",
           "For operators with accredited materials, summary logs are the method by which you upload this data to the ‘Record reprocessed or exported packaging waste’ service. Once uploaded, the data you provide in your summary log will be used to calculate your waste balance. You will use the waste balance to issue packaging recycling notes ( PRNs ) and packa",
           "The 2026 summary log must not include information about events that take place in 2027. You should use the ‘Previous Year Row ID’ in column C of your 2027 summary log file to enter the row ID from your 2026 summary log where receiving and exporting the waste is recorded. The ‘Record reprocessed or exported packaging waste’ service will then link th"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "8f15f9dccbff38",
+      "date": "2026-12-11",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Nearly £400 million paid to future-proof farms, nature and food security",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/news/nearly-400-million-paid-to-future-proof-farms-nature-and-food-security",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-12",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December",
+          "Farmers have received £392.7 million through environmental funds in just one week, helping them to future-proof their businesses and protect profits, national food security and nature.",
+          "The Rural Payments Agency (RPA) confirmed today (11 December) that 21,965 eligible farmers and land managers have received £295.9 million in Countryside Stewardship payments and 4,778 have received Environmental Stewardship payments totalling £96.8 million since 1 December."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "£392.7 million has been paid out through popular environmental schemes to protect national food security and nature since the payment window opened on 1 December",
+          "Farmers have received £392.7 million through environmental funds in just one week, helping them to future-proof their businesses and protect profits, national food security and nature.",
+          "The Rural Payments Agency (RPA) confirmed today (11 December) that 21,965 eligible farmers and land managers have received £295.9 million in Countryside Stewardship payments and 4,778 have received Environmental Stewardship payments totalling £96.8 million since 1 December.",
+          "In total, up to £605.3 million will be paid out through these popular environmental schemes over the next few months, giving farmers the funding and tools to adapt and upgrade, protect their businesses, and stay productive in the face of an increasingly unpredictable climate.",
+          "British farmers are the backbone of our national food security and guardians of our natural environment, day in, day out."
         ],
         "conclusion": "",
         "korea_implications": "",
