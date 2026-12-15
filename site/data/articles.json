@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T13:55:01+00:00",
+  "updated_at": "2026-12-15T19:28:15+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 8,
+  "new_items": 19,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -18,13 +18,8 @@
       "독일 연방환경부",
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
-      "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
-      "Crossref: extended producer responsibility life cycle",
-      "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: end of life vehicles environmental impact",
-      "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
@@ -32,10 +27,767 @@
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "EU 집행위원회 역내시장·산업총국"
+      "EU 집행위원회 역내시장·산업총국",
+      "Crossref: prospective life cycle assessment",
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: recycling recycled plastics product carbon footprint",
+      "Crossref: end of life vehicles environmental impact",
+      "Crossref: automotive parts product carbon footprint"
     ]
   },
   "articles": [
+    {
+      "id": "fe1eca7df9c8d9",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Recycling in der Golfregion: Schneider eröffnet erstes RETech-Forum zur Kreislaufwirtschaft",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/recycling-in-der-golfregion-schneider-eroeffnet-erstes-retech-forum-zur-kreislaufwirtschaft",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리",
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Bundesumweltminister Carsten Schneider hat in Berlin das erste deutsch-arabische Forum zur Kreislauf- und Abfallwirtschaft eröffnet. Zu den Gästen zählt unter anderem die irakische Umweltministerin Sarwah Abdulwahid Qadir.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 26,
+      "priority": "필독",
+      "priority_reasons": [
+        "순환경제·재활용",
+        "폐기물관리·처리"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Heute findet in Berlin das erste deutsch-arabische Forum zur Kreislauf- und Abfallwirtschaft statt. Im Mittelpunkt stehen unter anderem innovative Technologien für Recyclingverfahren, erfolgreiche politische Rahmenbedingungen für die Kreislaufwirtschaft sowie konkrete Projekte und Investitionen in den Golfstaaten. Bundesumweltminister Carsten Schne",
+          "Hochrangige Vertreterinnen und Vertreter aus Politik, Wirtschaft, Industrie und Finanzinstitutionen aus Deutschland und den Staaten des Golfkooperationsrates (GCC) sowie weiteren arabischen Staaten kommen seit heute (am 15. Dezember 2026) erstmals zum RETech Circular Economy GCC Forum 2026 im VKU Forum in Berlin zusammen. Unter dem Leitthema “How t",
+          "Bundesumweltminister Carsten Schneider hat das Forum heute Vormittag eröffnet. Zu den angekündigten internationalen Gästen zählen unter anderem die irakische Umweltministerin Sarwah Abdulwahid Qadir sowie hochrangige Vertreter aus den VAE, Saudi-Arabien, Oman und Kuwait."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Heute findet in Berlin das erste deutsch-arabische Forum zur Kreislauf- und Abfallwirtschaft statt. Im Mittelpunkt stehen unter anderem innovative Technologien für Recyclingverfahren, erfolgreiche politische Rahmenbedingungen für die Kreislaufwirtschaft sowie konkrete Projekte und Investitionen in den Golfstaaten. Bundesumweltminister Carsten Schne",
+          "Hochrangige Vertreterinnen und Vertreter aus Politik, Wirtschaft, Industrie und Finanzinstitutionen aus Deutschland und den Staaten des Golfkooperationsrates (GCC) sowie weiteren arabischen Staaten kommen seit heute (am 15. Dezember 2026) erstmals zum RETech Circular Economy GCC Forum 2026 im VKU Forum in Berlin zusammen. Unter dem Leitthema “How t",
+          "Bundesumweltminister Carsten Schneider hat das Forum heute Vormittag eröffnet. Zu den angekündigten internationalen Gästen zählen unter anderem die irakische Umweltministerin Sarwah Abdulwahid Qadir sowie hochrangige Vertreter aus den VAE, Saudi-Arabien, Oman und Kuwait.",
+          "Bundesumweltminister Carsten Schneider: “ Das erste RETech GCC Forum in Berlin stellt Kreislaufwirtschaft als Baustein für ressourcenschonenden Umwelt- und Klimaschutz in den Vordergrund. Deutsche GreenTech Technologie ist Spitzentechnologie – wir sind führend entlang der gesamten Wertschöpfungskette, von Regulierung, Planung über Sammlung und Sort",
+          "Die GCC-Staaten treiben den Ausbau einer modernen Abfallwirtschaft und Kreislaufwirtschaft voran. Beim Forum wurde zwischen BMUKN und dem Irak eine Gemeinsame Absichtserklärung zu verstärkter Zusammenarbeit vereinbart. Neben Kreislaufwirtschaft umfasst diese die Bekämpfung von Umweltverschmutzung, die Wiederherstellung von Ökosystemen, Klimaschutz "
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "e75ed9476aa33a",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Statutory guidance: Climate adaptation reporting – fifth round guidance",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/climate-adaptation-reporting-fifth-round-guidance",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Guidance for organisations reporting on their climate risk management in round 5 of the Adaptation Reporting Power.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Guidance for organisations reporting on their climate risk management in round 5 of the Adaptation Reporting Power.",
+          "Climate adaptation reporting – fifth round guidance",
+          "This guidance should be used by organisations taking part in the fifth round of reporting under the Adaptation Reporting Power, which ends in December 2029. We also encourage other organisations to use this guidance to help with their climate risk management. They may also submit reports to government if they wish to. Send reports to climate.adapta"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Guidance for organisations reporting on their climate risk management in round 5 of the Adaptation Reporting Power.",
+          "Climate adaptation reporting – fifth round guidance",
+          "This guidance should be used by organisations taking part in the fifth round of reporting under the Adaptation Reporting Power, which ends in December 2029. We also encourage other organisations to use this guidance to help with their climate risk management. They may also submit reports to government if they wish to. Send reports to climate.adapta"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "cb59a1f11aaaac",
+      "date": "2026-12-15",
+      "category": "저탄소 기술",
+      "region": "영국",
+      "title": "Policy paper: Hydrogen policy update: December 2026",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026",
+      "doi": "",
+      "tags": [],
+      "document_type": "기술",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The government's near-term view for hydrogen, setting out priority end uses.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The government's near-term view for hydrogen, setting out priority end uses.",
+          "Backing UK industry: a focused approach to hydrogen",
+          "This document presents the government’s updated near-term policy for hydrogen. This includes our view on priority end-uses for subsidised hydrogen in industry, power and transport."
+        ],
+        "research_ideas": [
+          {
+            "title": "수소 공급경로의 시간적 대표성과 시스템경계가 PCF에 미치는 영향",
+            "research_question": "동일 수소 공급경로의 월별·시간별 전력 계수 적용이 탄소강도 및 인증경계의 일관성을 어떻게 바꾸는가?",
+            "methodology": "시간별 전력믹스·전력 매칭·WTW/WtG 경계 및 DQR 비교",
+            "novelty": "시간해상도와 인증경계의 결합 효과 검증 가설. 선행연구·제도 정합성 추가 확인",
+            "data": "KPX 전력믹스, 수전해 LCI, 공개 연료전지·수소기술 기술문헌"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The government's near-term view for hydrogen, setting out priority end uses.",
+          "Backing UK industry: a focused approach to hydrogen",
+          "This document presents the government’s updated near-term policy for hydrogen. This includes our view on priority end-uses for subsidised hydrogen in industry, power and transport.",
+          "It also provides status updates on the government’s hydrogen programme, including:"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c8d7fae8924243",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Evaluation of the UK Emissions Trading Scheme: Phase 2",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/evaluation-of-the-uk-emissions-trading-scheme-phase-2",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
+          "Evaluation of the UK ETS: Phase 2 - qualitative research (annex 2)",
+          "Evaluation of the UK ETS: Phase 2 - carbon cost pass-through analysis (annex 6)"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Findings from the independent Phase 2 evaluation of the UK Emissions Trading Scheme, covering the industry, aviation and power sectors.",
+          "Evaluation of the UK ETS: Phase 2 - qualitative research (annex 2)",
+          "Evaluation of the UK ETS: Phase 2 - carbon cost pass-through analysis (annex 6)",
+          "If you need a version of these documents in a more accessible format, please email emissions.trading@energysecurity.gov.uk .",
+          "The UK Emissions Trading Scheme (UK ETS ) was established in 2021. It is a cap-and-trade scheme: it sets an overall limit on the amount of specified greenhouse gases that covered sectors can emit and places a price on those emissions to incentivise emissions reductions. The scheme is administered by the UK ETS Authority, made up of the UK governmen"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c37cd0d55addec",
+      "date": "2026-12-15",
+      "category": "저탄소 기술",
+      "region": "영국",
+      "title": "Government sets out new clear vision for UK's hydrogen industry",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
+      "doi": "",
+      "tags": [],
+      "document_type": "기술",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+          "Government sets out a new approach to hydrogen, focusing support where it can deliver the greatest benefits for British industry, jobs and growth",
+          "Industry invited to shape a potential third Hydrogen Allocation Round (HAR3), including seeking views on how government could improve the pace of delivery of new hydrogen projects across the country"
+        ],
+        "research_ideas": [
+          {
+            "title": "수소 공급경로의 시간적 대표성과 시스템경계가 PCF에 미치는 영향",
+            "research_question": "동일 수소 공급경로의 월별·시간별 전력 계수 적용이 탄소강도 및 인증경계의 일관성을 어떻게 바꾸는가?",
+            "methodology": "시간별 전력믹스·전력 매칭·WTW/WtG 경계 및 DQR 비교",
+            "novelty": "시간해상도와 인증경계의 결합 효과 검증 가설. 선행연구·제도 정합성 추가 확인",
+            "data": "KPX 전력믹스, 수전해 LCI, 공개 연료전지·수소기술 기술문헌"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The new, clear vision for the UK's hydrogen industry is aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+          "Government sets out a new approach to hydrogen, focusing support where it can deliver the greatest benefits for British industry, jobs and growth",
+          "Industry invited to shape a potential third Hydrogen Allocation Round (HAR3), including seeking views on how government could improve the pace of delivery of new hydrogen projects across the country",
+          "Britain’s industrial heartlands are set to benefit from a new, clear vision for the UK’s hydrogen industry, aimed at supporting reindustrialisation, cutting emissions and securing jobs for communities.",
+          "The new vision pivots the trajectory of the UK’s hydrogen industry from a production-led approach to a demand-led approach. This means government intends to support hydrogen projects that provide the greatest value for money for taxpayers and the greatest emissions savings where alternative technologies are not feasible, as opposed to the previous "
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c022a7351cc121",
+      "date": "2026-12-15",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "배움에서 실천으로… 기후·환경교육 성과를 나누다",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1915760",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "b94a3ae44d577f",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission adopts Circular Economy Act proposal",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Commission adopted a package of measures that aim to turn Europe's circular economy ambitions into tangible economic opportunities.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "The Commission adopted a package of measures that aim to turn Europe's circular economy ambitions into tangible economic opportunities."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The Commission adopted a package of measures that aim to turn Europe's circular economy ambitions into tangible economic opportunities."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "b64f62721b9ae3",
+      "date": "2026-12-15",
+      "category": "저탄소 기술",
+      "region": "영국",
+      "title": "Hydrogen Allocation Round 3: market engagement",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/consultations/hydrogen-allocation-round-3-market-engagement",
+      "doi": "",
+      "tags": [
+        "할당·시스템경계",
+        "수소 생산·공급"
+      ],
+      "document_type": "기술",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 32,
+      "priority": "필독",
+      "priority_reasons": [
+        "할당·시스템경계",
+        "수소 생산·공급"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
+          "We’re seeking views on the proposed design of a potential third Hydrogen Allocation Round ( HAR3 ) to support new low carbon hydrogen production projects. Feedback will inform the design of HAR3 , with a view to launching the round following Spending Review 2027, subject to securing funding.",
+          "HAR3 would deliver the strategic approach set out in the Hydrogen Policy Update , including targeting production where it is needed most and supporting reindustrialisation, place-based economic growth and energy security whilst delivering value for money."
+        ],
+        "research_ideas": [
+          {
+            "title": "수소 공급경로의 시간적 대표성과 시스템경계가 PCF에 미치는 영향",
+            "research_question": "동일 수소 공급경로의 월별·시간별 전력 계수 적용이 탄소강도 및 인증경계의 일관성을 어떻게 바꾸는가?",
+            "methodology": "시간별 전력믹스·전력 매칭·WTW/WtG 경계 및 DQR 비교",
+            "novelty": "시간해상도와 인증경계의 결합 효과 검증 가설. 선행연구·제도 정합성 추가 확인",
+            "data": "KPX 전력믹스, 수전해 LCI, 공개 연료전지·수소기술 기술문헌"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "We're seeking views on our proposed approach to a potential third Hydrogen Allocation Round (HAR3) to support new low carbon hydrogen production projects.",
+          "We’re seeking views on the proposed design of a potential third Hydrogen Allocation Round ( HAR3 ) to support new low carbon hydrogen production projects. Feedback will inform the design of HAR3 , with a view to launching the round following Spending Review 2027, subject to securing funding.",
+          "HAR3 would deliver the strategic approach set out in the Hydrogen Policy Update , including targeting production where it is needed most and supporting reindustrialisation, place-based economic growth and energy security whilst delivering value for money.",
+          "strengthen support for hydrogen supply chains, jobs and skills; and",
+          "limit eligibility to electrolytic hydrogen production projects."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "aba5bd3188886c",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission to add two ship recycling facilities in India to European List",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The decision will allow EU-flagged ships that reach the end of their commercial life outside EU waters to be recycled in these installations.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "The decision will allow EU-flagged ships that reach the end of their commercial life outside EU waters to be recycled in these installations."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The decision will allow EU-flagged ships that reach the end of their commercial life outside EU waters to be recycled in these installations."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a57f9cbd57404f",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Climate adaptation reporting: plans for the fifth round",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/consultations/climate-adaptation-reporting-plans-for-the-fifth-round",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Seeking views on our proposed approach to the fifth round of reporting under the Adaptation Reporting Power.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "81117b5281db08",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Official Statistics: Agri-environment scheme uptake in protected landscapes 2025",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/statistics/agri-environment-scheme-uptake-in-protected-landscapes-2025",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Agri-Environment Scheme uptake in Protected Landscapes for the Sustainable Farming Incentive, Countryside Stewardship and Environmental Stewardship.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "56edc9f4e705f8",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission adopts EU end-of-waste criteria for plastic waste",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/commission-adopts-eu-end-waste-criteria-plastic-waste-2026-12-15_en",
+      "doi": "",
+      "tags": [
+        "플라스틱·재생원료"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The new rules create legal certainty and provide a harmonised framework for determining when certain plastic waste ceases to be waste.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 20,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "플라스틱·재생원료"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The European Commission today (15 Dec) adopted an Implementing Regulation laying down Union-wide end-of-waste criteria for plastic waste , in accordance with the Waste Framework Directive .",
+          "The new rules provide a harmonised EU framework for determining when certain plastic waste ceases to be waste, creating legal certainty, reducing administrative burden for recyclers and Member States, and supporting the development of a competitive market for secondary raw materials.",
+          "The Commission Implementing Regulation lays down common criteria that recycled plastics must meet to achieve the end-of-waste status. These include requirements relating to:"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The European Commission today (15 Dec) adopted an Implementing Regulation laying down Union-wide end-of-waste criteria for plastic waste , in accordance with the Waste Framework Directive .",
+          "The new rules provide a harmonised EU framework for determining when certain plastic waste ceases to be waste, creating legal certainty, reducing administrative burden for recyclers and Member States, and supporting the development of a competitive market for secondary raw materials.",
+          "The Commission Implementing Regulation lays down common criteria that recycled plastics must meet to achieve the end-of-waste status. These include requirements relating to:",
+          "Plastic waste to be used as input plastic for recycling",
+          "Recycled plastics meeting the requirements set out in the Implementing Act will cease to be waste and can be placed on the EU market as products."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "55854f50912308",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Amending the hydrofluorocarbon phasedown schedule",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/consultations/amending-the-hydrofluorocarbon-phasedown-schedule",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Seeking views on a proposal to amend the phasedown schedule for hydrofluorocarbons (HFCs) in Great Britain to support the UK’s climate goals.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "413521a4398b78",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Transparency data: Environmental Impact Assessment Regulations: public register",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/environmental-impact-assessment-regulations-public-register",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Live consent consultations, notices of consent decisions and screening and consent decisions made under the Environmental Impact Assessment (EIA) (Agriculture) Regulations.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "2b2038a8b4b92b",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission issues guidance on Single-Use Plastics rules",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용",
+        "플라스틱·재생원료"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Commission has published a manual for the practical implementation of the recycled content rules under the Single-Use Plastics Directive.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 28,
+      "priority": "필독",
+      "priority_reasons": [
+        "플라스틱·재생원료",
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The European Commission has published a manual for the practical implementation of the recycled content rules under the Single-Use Plastics Directive .",
+          "Addressed to all concerned stakeholders, including mechanical and chemical recyclers, bottle producers, fillers and brands, national authorities, and verification bodies , it supports the harmonised implementation of the new rules across Member States.",
+          "The practical guidance supports the objectives of the Circular Economy Act adopted today , which aims to strengthen resource efficiency, reduce waste and promote a more sustainable use of materials across the EU."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The European Commission has published a manual for the practical implementation of the recycled content rules under the Single-Use Plastics Directive .",
+          "Addressed to all concerned stakeholders, including mechanical and chemical recyclers, bottle producers, fillers and brands, national authorities, and verification bodies , it supports the harmonised implementation of the new rules across Member States.",
+          "The practical guidance supports the objectives of the Circular Economy Act adopted today , which aims to strengthen resource efficiency, reduce waste and promote a more sustainable use of materials across the EU.",
+          "The Commission adopted the Implementing Decision 2026/1425 on the calculation, verification and reporting of recycled content in single-use plastic beverage bottles that are made from PET as the major component on 30 June 2026.",
+          "It entered into force on 23 July 2026, for the first time laying down mass balance accounting rules for chemically recycled plastic content."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "28cdd35a03b752",
+      "date": "2026-12-15",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "탈탄소·에너지 대전환으로 지속가능한 녹색국가 실현한다",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1915780",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "0e3a615ac0a85e",
+      "date": "2026-12-15",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission seeks input to build more circular textile sector",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/commission-seeks-input-build-more-circular-textile-sector-2026-12-15_en",
+      "doi": "",
+      "tags": [
+        "ESPR·DPP"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The initiative is an important step in establishing sustainability requirements for textiles under the Ecodesign for Sustainable Products Regulation.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "ESPR·DPP"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Establishing sustainability requirements for textiles will help tackle their growing environmental impact and unlock the potential of a circular textile sector.",
+          "The proposed measures aim to reduce textiles' environmental and climate footprint throughout their lifecycle , while fostering a circular economy and ensuring long-lasting products for consumers.",
+          "Stakeholders are encouraged to share their expertise, concerns and suggestions via the online survey to help shape a more sustainable and circular future for the textile sector."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Establishing sustainability requirements for textiles will help tackle their growing environmental impact and unlock the potential of a circular textile sector.",
+          "The proposed measures aim to reduce textiles' environmental and climate footprint throughout their lifecycle , while fostering a circular economy and ensuring long-lasting products for consumers.",
+          "Stakeholders are encouraged to share their expertise, concerns and suggestions via the online survey to help shape a more sustainable and circular future for the textile sector.",
+          "This initiative also supports the objectives of the Circular Economy Act adopted today , which aims to strengthen resource efficiency, reduce waste and promote more sustainable material use across the EU.",
+          "The Commission is now implementing the 2025-30 ESPR working plan , preparing delegated acts for priority product groups such as iron and steel, textiles, aluminium, furniture, and tyres, as well as horizontal measures on reparability and recycled content."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "e722a59f622293",
       "date": "2026-12-14",
@@ -184,6 +936,87 @@
           "An official website of the United States government.",
           "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
           "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a3c77abe2f4807",
+      "date": "2026-12-14",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Cotton to wood pulp – how policy and market logistics are unlocking Europe’s circular clothing economy",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/cotton-wood-pulp-how-policy-and-market-logistics-are-unlocking-europes-circular-clothing-economy-2026-12-14_en",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "A Swedish company shows how a proven technology can grow when collection, sorting, demand and policy work together.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "92bcb86ce7943d",
+      "date": "2026-12-14",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Social ReUse scheme puts 82% of the electronic devices it collects back into action",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/social-reuse-scheme-puts-82-electronic-devices-it-collects-back-action-2026-12-14_en",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Luxembourg-based project shows how existing collection networks can become the foundation of a circular economy by preparing electronic devices for reuse.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 8,
+      "priority": "참고",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-15",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Under the EU’s Directive on waste electrical and electronic equipment , Extended Producer Responsibility rules mean electrical device firms should bear the cost of managing the resulting waste.",
+          "In Luxembourg, this issue is being solved by a project called Social ReUse, which has put device collection stations in 18 collection points. [CE1] [BD2]",
+          "Known as Diagnostic Points, the stations allow citizens to come and hand over electrical or electronic equipment that is still working, or potentially repairable. Each device undergoes an initial assessment on site to work out its potential for reuse."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Under the EU’s Directive on waste electrical and electronic equipment , Extended Producer Responsibility rules mean electrical device firms should bear the cost of managing the resulting waste.",
+          "In Luxembourg, this issue is being solved by a project called Social ReUse, which has put device collection stations in 18 collection points. [CE1] [BD2]",
+          "Known as Diagnostic Points, the stations allow citizens to come and hand over electrical or electronic equipment that is still working, or potentially repairable. Each device undergoes an initial assessment on site to work out its potential for reuse.",
+          "Once prepared for reuse, the devices are either sold at affordable prices or distributed to people in need, giving them a second life.",
+          "The scheme was set up by Ecotrel , a not-for-profit association whose members are companies that place electronic and electrical equipment onto the market."
         ],
         "conclusion": "",
         "korea_implications": "",
