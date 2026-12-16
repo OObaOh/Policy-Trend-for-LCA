@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T19:28:15+00:00",
+  "updated_at": "2026-12-16T11:43:18+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 19,
+  "new_items": 4,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -16,10 +16,14 @@
       "미국 Federal Register · carbon footprint",
       "일본 환경성",
       "독일 연방환경부",
-      "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
+      "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: recycling recycled plastics product carbon footprint",
+      "Crossref: end of life vehicles environmental impact",
+      "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
@@ -28,14 +32,226 @@
     ],
     "errors": [
       "EU 집행위원회 역내시장·산업총국",
-      "Crossref: prospective life cycle assessment",
-      "Crossref: extended producer responsibility life cycle",
-      "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: end of life vehicles environmental impact",
-      "Crossref: automotive parts product carbon footprint"
+      "France"
     ]
   },
   "articles": [
+    {
+      "id": "efa08318c9cd96",
+      "date": "2026-12-16",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission adopts first non-OECD non-hazardous waste list",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리",
+        "EU 폐기물법·지침",
+        "OECD"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Under the Waste Shipment Regulation, exports of non-hazardous waste from the EU to non-OECD countries will be prohibited after May 2027.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 20,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "폐기물관리·처리",
+        "EU 폐기물법·지침"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "기관 공개 미리보기 발췌",
+        "key_takeaways": [
+          "Under the Waste Shipment Regulation, exports of non-hazardous waste from the EU to non-OECD countries will be prohibited after May 2027."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Under the Waste Shipment Regulation, exports of non-hazardous waste from the EU to non-OECD countries will be prohibited after May 2027."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c04d1903f2b58d",
+      "date": "2026-12-16",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion",
+      "doi": "",
+      "tags": [
+        "NAAQS"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The U.S. Environmental Protection Agency (EPA) is proposing to approve a State Implementation Plan (SIP) revision submitted by the Commonwealth of Kentucky, through the Kentucky Energy and Environment Cabinet (Cabinet), on July 3, 2025. The revision contains a second maintenance plan for the Kentucky portion of the tri-State Cincinnati- Hamilton, Ohio-Kentucky-Indiana 2008 8-hour ozone maintenance area (hereinafter referred to as the tri-State Cincinnati-Hamilton Area). The Kentucky portion of the tri-State Cincinnati-Hamilton Area is composed",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "9a27d146b7f55b",
+      "date": "2026-12-16",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Commission seeks input on Environmental Footprint methods",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/commission-seeks-input-environmental-footprint-methods-2026-12-16_en",
+      "doi": "",
+      "tags": [
+        "LCI·EF·PCR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Two parallel consultations invite experts, businesses and organisations to share their views on the methods.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "LCI·EF·PCR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The European Commission has launched a targeted stakeholder consultation and a call for evidence on the review of Environmental Footprint (EF) methods . This initiative aims to enhance their robustness and applicability.",
+          "The current EF methods are set out in Recommendation (EU) 2021/2279 . The revision will focus mainly on the technical annexes covering the Product Environmental Footprint (PEF) and Organisation Environmental Footprint (OEF) methods, while maintaining the recommendation’s main principles and scope.",
+          "The targeted stakeholder consultation seeks more technical input from the stakeholders, including industry representatives, with experience using the EF methods. It is open until 12 February 2027 ."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The European Commission has launched a targeted stakeholder consultation and a call for evidence on the review of Environmental Footprint (EF) methods . This initiative aims to enhance their robustness and applicability.",
+          "The current EF methods are set out in Recommendation (EU) 2021/2279 . The revision will focus mainly on the technical annexes covering the Product Environmental Footprint (PEF) and Organisation Environmental Footprint (OEF) methods, while maintaining the recommendation’s main principles and scope.",
+          "The targeted stakeholder consultation seeks more technical input from the stakeholders, including industry representatives, with experience using the EF methods. It is open until 12 February 2027 .",
+          "Environmental Footprint Methods – 2026 update | Have your say",
+          "Targeted consultation on the Environmental Footprint Methods | EUSurvey"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "308e49242a83d4",
+      "date": "2026-12-16",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1916110",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립 이행과 정의로운 전환 첫 이정표(보도자료)(청정전력 12.16).hwpx(8.1 MB) 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립 이행과 정의로운 전환 첫 이정표(보도자료)(청정전력 12.16).pdf(894.5 KB) 석탄발전 폐지 및 지원 로드맵.pdf(2.5 MB)",
+          "기후에너지환경부(장관 김성환)는 12월 16일 오후 한국중부발전 서울발전본부(서울 마포구 소재, 옛 당인리 발전소)에서 고용노동부·산업통상부 등 관계부처를 비롯해 석탄발전 소재 지방정부 및 노동계 등이 참석한 가운데 ‘석탄발전 폐지 지원 임시위원회*’를 열고 관계부처 합동으로 ‘석탄발전 폐지 및 지원 로드맵(이하 이행안)’을 공개한다고 밝혔다.",
+          "* '27년 9월 석탄발전 폐지 지원법 시행 후 법정 지원위원회 출범 전까지 주요 현안 및 지원 대책을 사전 논의하는 협의기구"
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립 이행과 정의로운 전환 첫 이정표(보도자료)(청정전력 12.16).hwpx(8.1 MB) 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립 이행과 정의로운 전환 첫 이정표(보도자료)(청정전력 12.16).pdf(894.5 KB) 석탄발전 폐지 및 지원 로드맵.pdf(2.5 MB)",
+          "기후에너지환경부(장관 김성환)는 12월 16일 오후 한국중부발전 서울발전본부(서울 마포구 소재, 옛 당인리 발전소)에서 고용노동부·산업통상부 등 관계부처를 비롯해 석탄발전 소재 지방정부 및 노동계 등이 참석한 가운데 ‘석탄발전 폐지 지원 임시위원회*’를 열고 관계부처 합동으로 ‘석탄발전 폐지 및 지원 로드맵(이하 이행안)’을 공개한다고 밝혔다.",
+          "* '27년 9월 석탄발전 폐지 지원법 시행 후 법정 지원위원회 출범 전까지 주요 현안 및 지원 대책을 사전 논의하는 협의기구",
+          "이번 이행안은 국정과제인 ‘2040년 석탄발전 폐지’의 구체적 이행방향과 정의로운 전환 지원방안을 담았다.",
+          "정부는 기존 제11차 전력수급기본계획에 따라 2038년까지 상업운전 30년이 도래하는 석탄발전 39기를 폐지하기로 했던 계획에서 나아가, 2040년까지 현재 운영 중인 석탄발전 60기를 폐지할 계획이다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "fe1eca7df9c8d9",
       "date": "2026-12-15",
@@ -325,12 +541,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 배움에서 실천으로… 기후·환경교육 성과를 나누다(보도자료)(환경교육 12.15).hwpx(861.4 KB) 배움에서 실천으로… 기후·환경교육 성과를 나누다(보도자료)(환경교육 12.15).pdf(484.3 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 16일 오후 엘7광명바이롯데호텔(경기 광명시 소재)에서 교육부, 기상청과 함께 ‘2026년 기후·환경교육 성과공유회(이하 성과공유회)’를 개최한다.",
+          "이번 성과공유회는 한 해 동안 학교환경교육 지원으로 추진된 다양한 기후·환경교육 활동을 △학생(환경일기장, 환경방학 탐구생활, 환경동아리), △교사(환경교육 학습공동체)로 구분하여 시상 및 활동내용을 전시·발표하고, 지역 환경교육 활성화를 위해 노력한 환경교육 도시 10곳*에 대한 지정서 수여와 기후환경교육 우수도서관 5곳**에 대한 시상도 병행한다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 배움에서 실천으로… 기후·환경교육 성과를 나누다(보도자료)(환경교육 12.15).hwpx(861.4 KB) 배움에서 실천으로… 기후·환경교육 성과를 나누다(보도자료)(환경교육 12.15).pdf(484.3 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 16일 오후 엘7광명바이롯데호텔(경기 광명시 소재)에서 교육부, 기상청과 함께 ‘2026년 기후·환경교육 성과공유회(이하 성과공유회)’를 개최한다.",
+          "이번 성과공유회는 한 해 동안 학교환경교육 지원으로 추진된 다양한 기후·환경교육 활동을 △학생(환경일기장, 환경방학 탐구생활, 환경동아리), △교사(환경교육 학습공동체)로 구분하여 시상 및 활동내용을 전시·발표하고, 지역 환경교육 활성화를 위해 노력한 환경교육 도시 10곳*에 대한 지정서 수여와 기후환경교육 우수도서관 5곳**에 대한 시상도 병행한다.",
+          "** 지역·학교 구성원에게 기후환경분야 지식정보 보급과 교육을 우수하게 제공하는 도서관",
+          "이날 기후에너지환경부는 교육부, 기상청과 함께 올해 국가환경교육통합플랫폼( keep.go.kr )을 통해 지원한 △환경일기장, △환경방학 탐구생활, △환경동아리, △교사 환경교육 연구모임 이상 4개 부문과 △탄소중립 생활실천 환경동아리(약칭 탄생히어로즈) 이상 1개 부문에서 총 80팀을 시상한다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "b94a3ae44d577f",
@@ -514,12 +755,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Seeking views on our proposed approach to the fifth round of reporting under the Adaptation Reporting Power.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Consultation response summary and strategy for round 5",
+          "introduce targeted mandatory reporting to address gaps in coverage",
+          "include strategic authorities in England in the fifth round of adaptation reporting"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Consultation response summary and strategy for round 5",
+          "introduce targeted mandatory reporting to address gaps in coverage",
+          "include strategic authorities in England in the fifth round of adaptation reporting",
+          "Seeking views on our proposed approach to the fifth round of reporting under the Adaptation Reporting Power. This consultation was held on another website .",
+          "We are seeking your views on our proposed approach for the next round of reporting under the Adaptation Reporting Power (ARP5)."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "81117b5281db08",
@@ -536,12 +802,35 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Agri-Environment Scheme uptake in Protected Landscapes for the Sustainable Farming Incentive, Countryside Stewardship and Environmental Stewardship.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Agri-Environment Scheme uptake in Protected Landscapes for the Sustainable Farming Incentive, Countryside Stewardship and Environmental Stewardship.",
+          "Agri-environment scheme uptake in protected landscapes 2025",
+          "Agri-Environment Scheme (AES) uptake in Protected Landscapes for the Sustainable Farming Incentive (SFI), Countryside Stewardship (CS) and Environmental Stewardship (ES). The publication will include agreement area and payment totals annually per protected landscape area for 2023 to 2025, and area in protected landscapes per option as of 31st Decem"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Agri-Environment Scheme uptake in Protected Landscapes for the Sustainable Farming Incentive, Countryside Stewardship and Environmental Stewardship.",
+          "Agri-environment scheme uptake in protected landscapes 2025",
+          "Agri-Environment Scheme (AES) uptake in Protected Landscapes for the Sustainable Farming Incentive (SFI), Countryside Stewardship (CS) and Environmental Stewardship (ES). The publication will include agreement area and payment totals annually per protected landscape area for 2023 to 2025, and area in protected landscapes per option as of 31st Decem"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "56edc9f4e705f8",
@@ -617,12 +906,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Seeking views on a proposal to amend the phasedown schedule for hydrofluorocarbons (HFCs) in Great Britain to support the UK’s climate goals.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "In May 2026, we announced that, following consideration of the consultation responses, further work was required on changes to the hydrofluorocarbon ( HFC ) phasedown.",
+          "Since then, Defra has decided to implement reform to the HFC phasedown schedule from 1 January 2028. The end target is still a 98.6% cut in 2048, as was consulted on. As set out in the May 2026 statement, for 2027 the relevant HFC phasedown step in annex 5 of the F gas Regulation will continue to apply.",
+          "Seeking views on a proposal to amend the phasedown schedule for hydrofluorocarbons (HFCs) in Great Britain to support the UK’s climate goals. This consultation was held on another website ."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "In May 2026, we announced that, following consideration of the consultation responses, further work was required on changes to the hydrofluorocarbon ( HFC ) phasedown.",
+          "Since then, Defra has decided to implement reform to the HFC phasedown schedule from 1 January 2028. The end target is still a 98.6% cut in 2048, as was consulted on. As set out in the May 2026 statement, for 2027 the relevant HFC phasedown step in annex 5 of the F gas Regulation will continue to apply.",
+          "Seeking views on a proposal to amend the phasedown schedule for hydrofluorocarbons (HFCs) in Great Britain to support the UK’s climate goals. This consultation was held on another website .",
+          "Defra is seeking views on proposed changes to the current HFC phasedown schedule in Great Britain.",
+          "The proposed changes would reduce the amount of HFCs that can be placed on the market in Great Britain beyond current legislative limits. This aims to help the UK to meet carbon budget commitments and continue to implement international obligations under the Kigali Amendment to the Montreal Protocol."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "413521a4398b78",
@@ -639,12 +961,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Live consent consultations, notices of consent decisions and screening and consent decisions made under the Environmental Impact Assessment (EIA) (Agriculture) Regulations.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Live consent consultations, notices of consent decisions and screening and consent decisions made under the Environmental Impact Assessment (EIA) (Agriculture) Regulations.",
+          "Public register of Natural England’s screening and consent decisions",
+          "All screening and consent decisions will be added to the public register of Natural England’s decisions. It covers applications submitted since 2006 under the EIA (Agriculture) Regulations."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Live consent consultations, notices of consent decisions and screening and consent decisions made under the Environmental Impact Assessment (EIA) (Agriculture) Regulations.",
+          "Public register of Natural England’s screening and consent decisions",
+          "All screening and consent decisions will be added to the public register of Natural England’s decisions. It covers applications submitted since 2006 under the EIA (Agriculture) Regulations.",
+          "Environmental Impact Assessment ( EIA ) (Agriculture) Unit Natural England Horizon House Deanery Road Bristol BS1 5AH",
+          "We've replaced the decisions register with the updated version."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "2b2038a8b4b92b",
@@ -727,7 +1074,8 @@
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16"
     },
     {
       "id": "0e3a615ac0a85e",
@@ -959,12 +1307,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "A Swedish company shows how a proven technology can grow when collection, sorting, demand and policy work together.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-16",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Almost half of Europe’s textile waste was made of cotton-rich blends in 2022.",
+          "While cotton can be recycled, recycling firms have struggled to compete with virgin cotton.",
+          "However, Swedish textile-to-textile recycling company Circulose is seeking to turn that on its head, by bringing market principles to an established technology."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Almost half of Europe’s textile waste was made of cotton-rich blends in 2022.",
+          "While cotton can be recycled, recycling firms have struggled to compete with virgin cotton.",
+          "However, Swedish textile-to-textile recycling company Circulose is seeking to turn that on its head, by bringing market principles to an established technology.",
+          "The technology works by shredding and decolouring cotton-rich textiles into a cellulose slurry. Contaminants such as polyester are removed, cellulose properties are adjusted to meet customer requirements, and the resulting material is dried into sheets of pure dissolving pulp, marketed as CIRCULOSE.",
+          "One tonne of 100% cotton waste yields almost one tonne of pulp, compared with the 2.5 to 3 tonnes of wood typically required to produce the same amount."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "92bcb86ce7943d",
@@ -1997,7 +2378,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-13"
+      "source_last_attempt": "2026-12-16"
     },
     {
       "id": "d99ac404221657",
