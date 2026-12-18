@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T05:42:48+00:00",
+  "updated_at": "2026-12-18T05:09:20+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 10,
+  "new_items": 8,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -16,26 +16,73 @@
       "미국 Federal Register · carbon footprint",
       "일본 환경성",
       "독일 연방환경부",
-      "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
+      "Crossref: hydrogen life cycle assessment",
       "Crossref: bioenergy avoided emissions carbon removals",
-      "Crossref: product environmental footprint ecodesign regulation"
+      "Crossref: product environmental footprint ecodesign regulation",
+      "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
       "EU 집행위원회 역내시장·산업총국",
-      "Crossref: extended producer responsibility life cycle",
-      "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: hydrogen life cycle assessment",
-      "Crossref: mass balance recycling chain of custody"
+      "France"
     ]
   },
   "articles": [
+    {
+      "id": "11872192ab20f7",
+      "date": "2026-12-18",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "환경기술개발로 녹색대전환 이끈다… 2027년 환경기술개발사업 신규과제 공모",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1916570",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 환경기술개발로 녹색대전환 이끈다…2027년 환경기술개발사업 신규과제 공모(보도자료)(기술원 12.18).hwpx(332.7 KB) 환경기술개발로 녹색대전환 이끈다…2027년 환경기술개발사업 신규과제 공모(보도자료)(기술원 12.18).pdf(382.3 KB)",
+          "기후에너지환경부 산하 한국환경산업기술원(원장 남광우)은 ‘한국형 녹색대전환(K-GX)’을 뒷받침하고 기후위기와 환경 현안에 대응할 기술을 확보하기 위해 12월 18일부터 ‘2027년도 환경기술개발사업 신규과제’를 공모한다.",
+          "이번 공모에서는 18개 사업에서 신규과제 40개를 선정해 2027년에 총 442억 원을 지원할 계획이다. 지원 분야는 △탄소중립 이행기반 강화, △기후위기 대응 물관리, △순환경제 활성화, △환경보건·화학 안전망 구축 등 4개다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 환경기술개발로 녹색대전환 이끈다…2027년 환경기술개발사업 신규과제 공모(보도자료)(기술원 12.18).hwpx(332.7 KB) 환경기술개발로 녹색대전환 이끈다…2027년 환경기술개발사업 신규과제 공모(보도자료)(기술원 12.18).pdf(382.3 KB)",
+          "기후에너지환경부 산하 한국환경산업기술원(원장 남광우)은 ‘한국형 녹색대전환(K-GX)’을 뒷받침하고 기후위기와 환경 현안에 대응할 기술을 확보하기 위해 12월 18일부터 ‘2027년도 환경기술개발사업 신규과제’를 공모한다.",
+          "이번 공모에서는 18개 사업에서 신규과제 40개를 선정해 2027년에 총 442억 원을 지원할 계획이다. 지원 분야는 △탄소중립 이행기반 강화, △기후위기 대응 물관리, △순환경제 활성화, △환경보건·화학 안전망 구축 등 4개다.",
+          "탄소중립 이행기반 강화 분야에서는 18개 과제에 약 173억 원을 지원한다. 온실가스인 메테인(메탄) 배출량을 입체적으로 측정해 통합 감시체계를 구축하고, 반도체·디스플레이 산업에서 발생하는 불소계 온실가스(F-gas)를 줄이고 관리하는 기술을 고도화한다.",
+          "특히 2027년에는 환경기술 연구개발 성과의 사업화를 촉진하기 위해 6억 4천만 원을 지원한다. 연구개발을 마친 우수 기술을 산업 현장에서 실증하고 첫 구매와 조달 실적을 확보할 수 있도록 지원해 시장 진입을 돕는다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "fe27ae2f642645",
       "date": "2026-12-17",
@@ -62,6 +109,218 @@
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
       "source_last_attempt": "2026-12-17"
+    },
+    {
+      "id": "fe250da52915a0",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Industrial energy price indices",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistical-data-sets/industrial-energy-price-indices",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
+          "Fuel price indices for the industrial sector in current and real terms: excluding/including CCL (QEP 3.3.1 and 3.3.2)",
+          "This file may not be suitable for users of assistive technology."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Quarterly and annual price indices for industrial fuels, in real and current terms, including and excluding the Climate Change Levy (CCL).",
+          "Fuel price indices for the industrial sector in current and real terms: excluding/including CCL (QEP 3.3.1 and 3.3.2)",
+          "This file may not be suitable for users of assistive technology.",
+          "For enquiries concerning these tables contact: energyprices.stats@energysecurity.gov.uk",
+          "Replaced table 3.3.1 due to updates made to the deflator base year for the period 1970-1989 for all fuels other than gas, which was updated from 1970 to 1995. Gas figures in 3.3.1 (Annual) for 2010-2013 were also revised."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "fdf0811609950b",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "UN",
+      "title": "Nikola Johnny Mirkovic | Unsplash COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed Opinion",
+      "source": "UNFCCC",
+      "url": "https://unfccc.int/news/cop31-climate-summit-drove-forward-the-electric-era-and-delivery-of-climate-pledges-but-much-more-is",
+      "doi": "",
+      "tags": [
+        "COP31"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "UNFCCC 공식 뉴스",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "As climate disasters worsen everywhere, it's time for more climate cooperation – not less.",
+          "The following is an op-ed by UN Climate Change Executive Secretary Simon Stiell. It reflects on the outcomes of COP31 and makes the case for stronger climate cooperation. The op-ed is also available in Arabic , Hindi , Russian and Spanish . Let's start with the good news: in the world's climate fight, this year’s UN Climate Conference – COP31 – mou",
+          "Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "As climate disasters worsen everywhere, it's time for more climate cooperation – not less.",
+          "The following is an op-ed by UN Climate Change Executive Secretary Simon Stiell. It reflects on the outcomes of COP31 and makes the case for stronger climate cooperation. The op-ed is also available in Arabic , Hindi , Russian and Spanish . Let's start with the good news: in the world's climate fight, this year’s UN Climate Conference – COP31 – mou",
+          "Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary",
+          "COP31 delivers important progress across negotiations and Action Agenda, advancing implementation, but fails to agree Presidency-Led Decision",
+          "Transcript of COP31 President of Negotiations' interview with journalists today"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "d5ade76d2ff5a6",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "독일",
+      "title": "Gewerbliche Verpackungen aus Papier, Pappe und Karton werden fast vollständig recycelt – Branche erfüllt Selbstverpflichtung gegenüber Bundesumweltministerium",
+      "source": "독일 연방환경부(BMUKN)",
+      "url": "https://www.bundesumweltministerium.de/pressemitteilung/gewerbliche-verpackungen-aus-papier-pappe-und-karton-werden-fast-vollstaendig-recycelt-branche-erfuellt-selbstverpflichtung-gegenueber-bundesumweltministerium",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Gewerbliche Papierverpackungen erreichen eine Recyclingquote von 93 Prozent. Das BMUKN sieht darin ein starkes Signal für Klimaschutz und Kreislaufwirtschaft.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 8,
+      "priority": "참고",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Hohe Recyclingquote von 93 Prozent bei Papier, Pappe und Karton – Parlamentarische Staatssekretärin Hagedorn: \"Starkes Signal für leistungsfähige Kreislaufwirtschaft\"",
+          "Beim Papierrecycling kommt es zu einem neuen Rekordwert. Die stoffliche Verwertungsquote für gewerbliche Transport- und Umverpackungen aus Papier, Pappe und Karton (PPK) ist mit 93 Prozent auf einem sehr hohen Niveau. Das zeigt ein aktueller Bericht der Deutschen Verpackungsindustrie. Die Hersteller hatten sich 2025 gegenüber dem Bundesumweltminist",
+          "Parlamentarische Staatssekretärin Bettina Hagedorn: \"Alte Verpackungen aus Papier, Pappe und Karton sind kein Abfall, sondern ein wertvoller Rohstoff für unsere Papierindustrie und Ausgangsstoff für neue Verpackungsmaterialien. Werden sie konsequent im Kreislauf gehalten, schont das weltweit unsere Wälder, erhält sie als Naturreservat und unverzich"
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Hohe Recyclingquote von 93 Prozent bei Papier, Pappe und Karton – Parlamentarische Staatssekretärin Hagedorn: \"Starkes Signal für leistungsfähige Kreislaufwirtschaft\"",
+          "Beim Papierrecycling kommt es zu einem neuen Rekordwert. Die stoffliche Verwertungsquote für gewerbliche Transport- und Umverpackungen aus Papier, Pappe und Karton (PPK) ist mit 93 Prozent auf einem sehr hohen Niveau. Das zeigt ein aktueller Bericht der Deutschen Verpackungsindustrie. Die Hersteller hatten sich 2025 gegenüber dem Bundesumweltminist",
+          "Parlamentarische Staatssekretärin Bettina Hagedorn: \"Alte Verpackungen aus Papier, Pappe und Karton sind kein Abfall, sondern ein wertvoller Rohstoff für unsere Papierindustrie und Ausgangsstoff für neue Verpackungsmaterialien. Werden sie konsequent im Kreislauf gehalten, schont das weltweit unsere Wälder, erhält sie als Naturreservat und unverzich",
+          "Das Bundesumweltministerium (BMUKN) sieht in diesem Ergebnis ein deutliches Zeichen dafür, dass die bestehenden Erfassungs- und Verwertungsstrukturen im gewerblichen Verpackungsbereich funktionieren und das mit BMUKN vereinbarte freiwillige Monitoring sowie die transparente Berichterstattung erfolgreich sind. Das zentrale Anliegen dieser Garantieer",
+          "Gewerblich genutzte Verpackungen aus Papier, Pappe, Karton haben in den letzten Jahren an Bedeutung gewonnen, nicht zuletzt durch eine Ausweitung des Versandhandels. Die Garantieerklärung der Branche ergänzt auf freiwilliger Basis die geltenden gesetzlichen Regelungen wie etwa die neue EU-Verpackungsverordnung. Bis 2030 ist eine Verwertungsquote vo"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "d1fefe56e854bb",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Oil and gas: EEMS database",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/guidance/oil-and-gas-eems-database",
+      "doi": "",
+      "tags": [
+        "EEMS"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Access the Environmental and Emissions Monitoring System database to get data on oil rigs and other offshore installations around the UK.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Access the Environmental and Emissions Monitoring System database to get data on oil rigs and other offshore installations around the UK.",
+          "The Environmental and Emissions Monitoring System ( EEMS ) is the environmental database of the UK oil and gas industry. Its primary purpose is to record measured and calculated data relating to emissions and discharges from offshore installations.",
+          "The system is maintained by OPRED ( DESNZ ) and is accessible to offshore oil and gas operators and Offshore Energies UK (OEUK)."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Access the Environmental and Emissions Monitoring System database to get data on oil rigs and other offshore installations around the UK.",
+          "The Environmental and Emissions Monitoring System ( EEMS ) is the environmental database of the UK oil and gas industry. Its primary purpose is to record measured and calculated data relating to emissions and discharges from offshore installations.",
+          "The system is maintained by OPRED ( DESNZ ) and is accessible to offshore oil and gas operators and Offshore Energies UK (OEUK).",
+          "Access to EEMS is restricted to authorised users through controlled usernames and passwords.",
+          "Atmospherics Emissions Guidance ( PDF , 2 MB , 124 pages )"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "8bbe69d332c482",
@@ -112,6 +371,166 @@
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
       "source_last_attempt": "2026-12-17"
+    },
+    {
+      "id": "330f3a1b12bb97",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Gas and electricity prices in the non-domestic sector",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+          "Prices of fuels purchased by non-domestic consumers in the United Kingdom excluding/including CCL (QEP 3.4.1 and 3.4.2)",
+          "This file may not be suitable for users of assistive technology."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Quarterly and annual gas and electricity prices for the non-domestic sector, including and excluding the Climate Change Levy (CCL), split into consumption size bands.",
+          "Prices of fuels purchased by non-domestic consumers in the United Kingdom excluding/including CCL (QEP 3.4.1 and 3.4.2)",
+          "This file may not be suitable for users of assistive technology.",
+          "For enquiries concerning these tables contact: energyprices.stats@energysecurity.gov.uk",
+          "Gas and electricity prices in the non-domestic sector."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "27d561697a3571",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Reforming the packaging waste recycling note (PRN) system",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/consultations/reforming-the-packing-waste-recycling-note-prn-system",
+      "doi": "",
+      "tags": [
+        "PPWR·포장재",
+        "순환경제·재활용",
+        "PRN"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Tell us what you think about possible reforms to the PRN system, which is used by producers to comply with their recycling obligations.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 36,
+      "priority": "필독",
+      "priority_reasons": [
+        "PPWR·포장재",
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Crynodeb o ymatebion i'r ymgynghoriad ac ymateb y llywodraeth",
+          "We received 80 responses to the consultation on packaging waste recycling note reform that ended on 5 May 2026. We would like to thank all stakeholders for participating.",
+          "The 4 UK governments have responded to the views received during the consultation."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Crynodeb o ymatebion i'r ymgynghoriad ac ymateb y llywodraeth",
+          "We received 80 responses to the consultation on packaging waste recycling note reform that ended on 5 May 2026. We would like to thank all stakeholders for participating.",
+          "The 4 UK governments have responded to the views received during the consultation.",
+          "Tell us what you think about possible reforms to the PRN system, which is used by producers to comply with their recycling obligations. This consultation was held on another website .",
+          "We want to know what you think about possible reforms to the packaging waste recycling note ( PRN ) and packaging export recycling note ( PERN ) system."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "11ac04b3f19995",
+      "date": "2026-12-17",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Accredited official statistics: Energy Trends and Prices statistical release: 17 December 2026",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/statistics/energy-trends-and-prices-statistical-release-17-december-2026",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 6,
+      "priority": "참고",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-18",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+          "Energy Trends and Prices statistical release: 17 December 2026",
+          "Energy production, trade, electricity generation and consumption statistics are provided in total and by fuel (coal, oil, gas and electricity). Energy price statistics cover domestic price indices, prices of road fuels and petroleum products and comparisons of international road fuel prices."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The latest provisional monthly energy production, trade, electricity generation, consumption and prices statistics produced by the Department for Energy Security and Net Zero.",
+          "Energy Trends and Prices statistical release: 17 December 2026",
+          "Energy production, trade, electricity generation and consumption statistics are provided in total and by fuel (coal, oil, gas and electricity). Energy price statistics cover domestic price indices, prices of road fuels and petroleum products and comparisons of international road fuel prices.",
+          "For enquiries about these statistics, contact:",
+          "energy production, trade, electricity generation and consumption - energy.stats@energysecurity.gov.uk"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "04644bc7e8fd1b",
