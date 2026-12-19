@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T05:09:20+00:00",
+  "updated_at": "2026-12-19T04:59:35+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 8,
+  "new_items": 14,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -18,7 +18,11 @@
       "독일 연방환경부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
-      "Crossref: consequential life cycle assessment allocation",
+      "Crossref: consequential life cycle assessment allocation"
+    ],
+    "errors": [
+      "EU 집행위원회 역내시장·산업총국",
+      "France",
       "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
@@ -29,13 +33,654 @@
       "Crossref: bioenergy avoided emissions carbon removals",
       "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
-    ],
-    "errors": [
-      "EU 집행위원회 역내시장·산업총국",
-      "France"
     ]
   },
   "articles": [
+    {
+      "id": "d43f89d9aea107",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste",
+      "doi": "",
+      "tags": [
+        "폐기물관리·처리"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Environmental Protection Agency (EPA) is granting a petition submitted by WRB Refining in Borger, Texas to exclude (or \"delist\") up to 700 cubic yards of F037 (petroleum refinery sludge) solids to be removed from their stormwater storage tanks annually for a continuous delisting. This determination is based on information the petitioner provided to the Agency, completion of sampling, and risk assessment using the Delisting Risk Assessment Software (DRAS). After careful analysis of the petition and evaluation of comments submitted by the pub",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 20,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "폐기물관리·처리"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "c28b5f3d5dd53b",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs",
+      "doi": "",
+      "tags": [
+        "NAAQS"
+      ],
+      "document_type": "법령·규제",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions regarding interstate transport for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS) from Alabama, Arizona, Kentucky, Minnesota, Mississippi, Nevada, New Mexico, and Tennessee. This action also withdraws previously proposed error-correction actions related to interstate transport obligations for Iowa and Kansas and SIP disapproval actions for Tennessee, New Mexico, and Arizona. The \"good",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "bca200e43d8eda",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Guidance: Extended producer responsibility for packaging: local authority payment calculations 2027 to 2028",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/extended-producer-responsibility-for-packaging-local-authority-payment-calculations-2027-to-2028",
+      "doi": "",
+      "tags": [
+        "EPR"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Find out the methodology and procedure used to calculate extended producer responsibility (EPR) payments to local authorities for 2027 to 2028 (year 3).",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 24,
+      "priority": "필독",
+      "priority_reasons": [
+        "EPR"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Find out the methodology and procedure used to calculate extended producer responsibility (EPR) payments to local authorities for 2027 to 2028 (year 3).",
+          "Applies to Northern Ireland, Scotland and Wales",
+          "Methodology and procedure for calculating 2027 to 2028 (year 3) payments"
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Find out the methodology and procedure used to calculate extended producer responsibility (EPR) payments to local authorities for 2027 to 2028 (year 3).",
+          "Applies to Northern Ireland, Scotland and Wales",
+          "Methodology and procedure for calculating 2027 to 2028 (year 3) payments",
+          "This guidance explains how extended producer responsibility (EPR) for packaging payments to local authorities in Northern Ireland, Scotland and Wales have been calculated for 2027 to 2028 (year 3)."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "ab25527fea09ef",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Environmental Indicator Framework Theme H (Biosecurity, Chemical and Noise)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-h-biosecurity-chemical-and-noise",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "This release contains all indicators which fall under Theme H (Biosecurity, Chemical & Noise) of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "This release contains all indicators which fall under Theme H (Biosecurity, Chemical & Noise) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme H (Biosecurity, Chemical and Noise)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme H (Biosecurity, Chemical & Noise). Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "This release contains all indicators which fall under Theme H (Biosecurity, Chemical & Noise) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme H (Biosecurity, Chemical and Noise)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme H (Biosecurity, Chemical & Noise). Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a9e120eeb22af0",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Environmental Indicator Framework Theme D (Wildlife)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-d-wildlife",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "This release contains all indicators which fall under Theme D (Wildlife) of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "This release contains all indicators which fall under Theme D (Wildlife) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme D (Wildlife)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme D: Wildlife. Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "This release contains all indicators which fall under Theme D (Wildlife) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme D (Wildlife)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme D: Wildlife. Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "92b9322a5f54a0",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Data for Theme D: Wildlife",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/data-for-theme-d-wildlife",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Data for 'Theme D: Wildlife' indicators of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Data for 'Theme D: Wildlife' indicators of the Environmental Indicator Framework.",
+          "D1: Percentage land cover in England by broad habitat types, 2023",
+          "D2a: Extent of protected sites in England, 2005 to 2025"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Data for 'Theme D: Wildlife' indicators of the Environmental Indicator Framework.",
+          "D1: Percentage land cover in England by broad habitat types, 2023",
+          "D2a: Extent of protected sites in England, 2005 to 2025",
+          "D2b: Condition of Sites of Special Scientific Interest in England, 2016 to 2026",
+          "D4i: Relative abundance of species in England, 1970 to 2024"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "5b56185b6d7b5d",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Environmental Indicator Framework Theme B (Water)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-b-water",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "This release contains all indicators which fall under Theme B (Water) of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "This release contains all indicators which fall under Theme B (Water) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme B (Water)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme B: Water. Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "This release contains all indicators which fall under Theme B (Water) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme B (Water)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme B: Water. Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "598387b3ca955e",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "UN",
+      "title": "UN Climate Change UN Climate Change launches new Arabic-language website to connect more people to climate action Article",
+      "source": "UNFCCC",
+      "url": "https://unfccc.int/news/un-climate-change-launches-new-arabic-language-website-to-connect-more-people-to-climate-action",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "UNFCCC 공식 뉴스",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "UN Climate Change News, 18 December 2026 – UN Climate Change has launched the first phase of its new Arabic-language website, bringing critical climate information to more than 500 million Arabic-speaking people around the world. The website marks a major step towards strengthening Arabic-language access to the latest developments, decisions, initi",
+          "COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed",
+          "Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "UN Climate Change News, 18 December 2026 – UN Climate Change has launched the first phase of its new Arabic-language website, bringing critical climate information to more than 500 million Arabic-speaking people around the world. The website marks a major step towards strengthening Arabic-language access to the latest developments, decisions, initi",
+          "COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed",
+          "Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary",
+          "COP31 delivers important progress across negotiations and Action Agenda, advancing implementation, but fails to agree Presidency-Led Decision",
+          "Transcript of COP31 President of Negotiations' interview with journalists today"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "58f6ab4b0469ae",
+      "date": "2026-12-18",
+      "category": "저탄소 기술",
+      "region": "영국",
+      "title": "Guidance: Carbon Capture, Usage, and Storage decommissioning fund guidance",
+      "source": "영국 에너지안보·넷제로부 (DESNZ)",
+      "url": "https://www.gov.uk/government/publications/carbon-capture-usage-and-storage-decommissioning-fund-guidance",
+      "doi": "",
+      "tags": [
+        "CCUS"
+      ],
+      "document_type": "기술",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Guidance for Carbon Capture, Usage, and Storage (CCUS) Transport and Storage companies on establishing a Decommissioning Fund.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "CCUS"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Guidance for Carbon Capture, Usage, and Storage (CCUS) Transport and Storage companies on establishing a Decommissioning Fund.",
+          "Carbon Capture, Usage, and Storage decommissioning fund guidance",
+          "This guidance is intended for Transport and Storage Companies to help them comply with the Carbon Dioxide Transport and Storage (Financing of Costs of Offshore Decommissioning) Regulations 2026 in setting up a decommissioning fund."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Guidance for Carbon Capture, Usage, and Storage (CCUS) Transport and Storage companies on establishing a Decommissioning Fund.",
+          "Carbon Capture, Usage, and Storage decommissioning fund guidance",
+          "This guidance is intended for Transport and Storage Companies to help them comply with the Carbon Dioxide Transport and Storage (Financing of Costs of Offshore Decommissioning) Regulations 2026 in setting up a decommissioning fund."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "45425245315d21",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Data for Theme B: Water",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/data-for-theme-b-water",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Data for 'Theme B: Water' indicators of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Data for 'Theme B: Water' indicators of the Environmental Indicator Framework.",
+          "B1a: Riverine inputs of selected metals into English tidal waters, 2008 to 2019",
+          "B1b: Riverine inputs of selected nutrients into English tidal waters, 2008 to 2019"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Data for 'Theme B: Water' indicators of the Environmental Indicator Framework.",
+          "B1a: Riverine inputs of selected metals into English tidal waters, 2008 to 2019",
+          "B1b: Riverine inputs of selected nutrients into English tidal waters, 2008 to 2019",
+          "B1c: Loads discharged to rivers from water company sewage treatment works in England, 1995 to 2024",
+          "B2: Serious pollution incidents to water in England, 2001 to 2024"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "3a9dc219442dfc",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Data for Theme H: Biosecurity, Chemical and Noise",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/data-for-theme-h-biosecurity-chemical-noise",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 링크 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Data for 'Theme H: Biosecurity, Chemical & Noise' indicators of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Data for 'Theme H: Biosecurity, Chemical & Noise' indicators of the Environmental Indicator Framework.",
+          "H4: Exposure of wildlife to chemicals in the environment in England and, for some marine components the UK; up to 2022 where available",
+          "H5ai: Percentage of the population exposed to road transport noise across day, evening and night (Lden) in England, 2022"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Data for 'Theme H: Biosecurity, Chemical & Noise' indicators of the Environmental Indicator Framework.",
+          "H4: Exposure of wildlife to chemicals in the environment in England and, for some marine components the UK; up to 2022 where available",
+          "H5ai: Percentage of the population exposed to road transport noise across day, evening and night (Lden) in England, 2022",
+          "H5aii: Percentage of the population exposed to road transport noise at night (Lnight) in England, 2022",
+          "H5bi: Percentage of the population exposed to rail transport noise across day, evening and night (Lden) in England, 2022"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "282b0191db6c2d",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Environmental Indicator Framework Theme J (Resource Use and Waste)",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/environmental-indicator-framework-theme-j-resource-use-and-waste",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "This release contains all indicators which fall under Theme J (Resource Use and Waste) of the Environmental Indicator Framework.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-19",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "This release contains all indicators which fall under Theme J (Resource Use and Waste) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme J (Resource Use and Waste)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme J (Resource Use and Waste). Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "This release contains all indicators which fall under Theme J (Resource Use and Waste) of the Environmental Indicator Framework.",
+          "Environmental Indicator Framework Theme J (Resource Use and Waste)",
+          "This document contains the Environmental Indicator Framework indicators falling under Theme J (Resource Use and Waste). Each indicator includes a short description, readiness and links to data, notes on figures, and insights, visualisations, and trend descriptions for each component, as well as associated assessment results."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "26cdfadb8ccaa8",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Wastewater treatment in England: data for 2024",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/wastewater-treatment-in-england-data-for-2024",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
+    {
+      "id": "11dbb93fb6ce1a",
+      "date": "2026-12-18",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Research: Data for Theme J: Resource Use and Waste",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/data-for-theme-j-resource-use-and-waste",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Data for 'Theme J: Resource Use and Waste' indicators of the Environmental Indicator Framework.",
+      "review_status": "원문 검토 필요",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+    },
     {
       "id": "11872192ab20f7",
       "date": "2026-12-18",
