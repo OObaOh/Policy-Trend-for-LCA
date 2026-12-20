@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T04:59:35+00:00",
+  "updated_at": "2026-12-20T04:50:19+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 14,
+  "new_items": 1,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -16,26 +16,73 @@
       "미국 Federal Register · carbon footprint",
       "일본 환경성",
       "독일 연방환경부",
+      "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
-      "Crossref: prospective life cycle assessment",
-      "Crossref: consequential life cycle assessment allocation"
-    ],
-    "errors": [
-      "EU 집행위원회 역내시장·산업총국",
-      "France",
-      "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
       "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
+      "Crossref: bioenergy avoided emissions carbon removals"
+    ],
+    "errors": [
+      "EU 집행위원회 역내시장·산업총국",
+      "Crossref: prospective life cycle assessment",
+      "Crossref: consequential life cycle assessment allocation",
+      "Crossref: waste management life cycle assessment",
       "Crossref: hydrogen life cycle assessment",
-      "Crossref: bioenergy avoided emissions carbon removals",
       "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
     ]
   },
   "articles": [
+    {
+      "id": "60c60bfe2ff6f9",
+      "date": "2026-12-20",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "규제 넘어 지원으로 냉매 전환 문턱 낮춘다… 친환경 냉매사용기기 교체 지원사업 본격 추진",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1916950",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 규제 넘어 지원으로 냉매 전환 문턱 낮춘다... 친환경 냉매사용기기 교체 지원사업 본격 추진(보도자료)(대기환경 12.20).hwpx(240.8 KB) 규제 넘어 지원으로 냉매 전환 문턱 낮춘다... 친환경 냉매사용기기 교체 지원사업 본격 추진(보도자료)(대기환경 12.20).pdf(341.6 KB)",
+          "기후에너지환경부(장관 김성환)와 한국환경공단은 내년(2027년)부터 새롭게 추진하는 ‘친환경 냉매사용기기 교체 지원사업’의 지원대상을 선정하기 위해 12월 21일부터 사업 공고 및 신청 접수를 실시한다고 밝혔다.",
+          "이번 사업은 2027년도 예산 200억 원이 반영된 국고보조사업으로, 지구온난화지수*(GWP)가 낮은 냉매로 전환을 앞당기고 산업 현장의 냉매 전환 부담을 덜어주기 위해 마련됐다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 규제 넘어 지원으로 냉매 전환 문턱 낮춘다... 친환경 냉매사용기기 교체 지원사업 본격 추진(보도자료)(대기환경 12.20).hwpx(240.8 KB) 규제 넘어 지원으로 냉매 전환 문턱 낮춘다... 친환경 냉매사용기기 교체 지원사업 본격 추진(보도자료)(대기환경 12.20).pdf(341.6 KB)",
+          "기후에너지환경부(장관 김성환)와 한국환경공단은 내년(2027년)부터 새롭게 추진하는 ‘친환경 냉매사용기기 교체 지원사업’의 지원대상을 선정하기 위해 12월 21일부터 사업 공고 및 신청 접수를 실시한다고 밝혔다.",
+          "이번 사업은 2027년도 예산 200억 원이 반영된 국고보조사업으로, 지구온난화지수*(GWP)가 낮은 냉매로 전환을 앞당기고 산업 현장의 냉매 전환 부담을 덜어주기 위해 마련됐다.",
+          "냉매로 많이 쓰이는 수소불화탄소(HFCs)는 지구온난화지수(GWP)가 이산화탄소보다 수백에서 수만 배 높아 온실가스 감축을 위한 핵심 전환 대상으로 꼽힌다. 그러나 지구온난화지수(GWP)가 낮은 친환경 냉매사용기기는 초기 설치 투자비가 높아 중소·영세 사업장 등 산업계에서는 자발적인 교체에 큰 부담을 느껴왔다.",
+          "이에 정부는 교체 비용의 일부를 지원함으로써 노후 냉매사용기기 교체 시 지구온난화지수(GWP)가 높은 수소불화탄소(HFCs) 대신 친환경 냉매사용기기를 적극 도입하도록 하여 산업계의 녹색전환을 이끌 계획이다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "d43f89d9aea107",
       "date": "2026-12-18",
@@ -652,12 +699,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994.",
+          "Wastewater treatment in England: data for 2024",
+          "The Urban Waste Water Treatment (England and Wales) Regulations 1994 require Defra to:"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Implementation of the Urban Waste Water Treatment (England and Wales) Regulations 1994.",
+          "Wastewater treatment in England: data for 2024",
+          "The Urban Waste Water Treatment (England and Wales) Regulations 1994 require Defra to:",
+          "publish a situation report on the disposal of urban wastewater and sludge",
+          "Wastewater treatment in England: data for 2022"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "11dbb93fb6ce1a",
@@ -674,12 +754,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "Data for 'Theme J: Resource Use and Waste' indicators of the Environmental Indicator Framework.",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "기관 공식 피드",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
-      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치"
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Data for 'Theme J: Resource Use and Waste' indicators of the Environmental Indicator Framework.",
+          "J3: ‘Household waste’ and ‘waste from households’ recycling rates in England, 2000/2001 to 2024/2025",
+          "J4i: Residual waste (excluding major mineral wastes) per capita in England, 2010 to 2024"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Data for 'Theme J: Resource Use and Waste' indicators of the Environmental Indicator Framework.",
+          "J3: ‘Household waste’ and ‘waste from households’ recycling rates in England, 2000/2001 to 2024/2025",
+          "J4i: Residual waste (excluding major mineral wastes) per capita in England, 2010 to 2024",
+          "J4ii: Residual waste (excluding major mineral wastes) in England, 2010 to 2024",
+          "J5bi: The proportion of persistent organic pollutant hexabromocyclododecane (HBCDD) sent for destruction (incinerated) versus other waste treatment and disposal options, UK, 2000 to 2023"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "11872192ab20f7",
@@ -745,7 +858,7 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 16,
       "priority": "우선 검토",
@@ -753,7 +866,31 @@
         "순환경제·재활용"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-17"
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 순환경제를 향한 한국 대표 청년의 목소리 기후부 장관이 듣는다(보도자료)(환경교육 12.17).hwpx(402.1 KB) 순환경제를 향한 한국 대표 청년의 목소리 기후부 장관이 듣는다(보도자료)(환경교육 12.17).pdf(385.5 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 19일 오후 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 ‘제27차 한중일 환경장관회의 청년 토론회(포럼, TEMM*27 YF)’에 참여하는 한국 청년대표단과 김성환 장관이 간담회를 갖고, 기후위기 대응을 위한 청년세대의 적극적인 역할을 주제로 청년 정책 참여 확대를 논의할 예정이라고 밝혔다.",
+          "* TEMM: Tripartite Environment Ministers Meeting among Korea, China and Japan"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 순환경제를 향한 한국 대표 청년의 목소리 기후부 장관이 듣는다(보도자료)(환경교육 12.17).hwpx(402.1 KB) 순환경제를 향한 한국 대표 청년의 목소리 기후부 장관이 듣는다(보도자료)(환경교육 12.17).pdf(385.5 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 19일 오후 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 ‘제27차 한중일 환경장관회의 청년 토론회(포럼, TEMM*27 YF)’에 참여하는 한국 청년대표단과 김성환 장관이 간담회를 갖고, 기후위기 대응을 위한 청년세대의 적극적인 역할을 주제로 청년 정책 참여 확대를 논의할 예정이라고 밝혔다.",
+          "* TEMM: Tripartite Environment Ministers Meeting among Korea, China and Japan",
+          "특히 이날 간담회에서는 우리나라를 대표하여 ‘제27차 한중일 환경장관회의 청년 토론회(포럼)’에 참가하는 청년대표 5인*이 그간의 학습과 토론을 바탕으로 마련한 정책 제안을 담은 ‘녹색제안서(그린레터, Green Letter)’를 김성환 장관에게 전달할 예정이다.",
+          "* △김미성(이화여자대학교), △나성빈(서울대학교 국제대학원), △박예찬(고려대학교), △신윤주(숙명여자대학교), △장서영(광운대학교)"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "fe250da52915a0",
@@ -984,7 +1121,7 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 19,
       "priority": "우선 검토",
@@ -992,7 +1129,39 @@
         "순환경제·재활용"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-17"
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고(보도자료)(폐자원 12.17).hwpx(1,015 KB) 건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고(보도자료)(폐자원 12.17).pdf(242.2 KB)",
+          "기후에너지환경부(장관 김성환)는 건설폐기물의 고부가가치 재활용을 확대하고 현장의 제도운영 미비점을 개선하기 위해 ‘건설폐기물의 재활용촉진에 관한 법률(이하 건설폐기물법)’ 하위법령 일부개정안을 올해(2026년) 12월 18일부터 내년(2027년) 1월 29일까지 입법예고한다고 밝혔다.",
+          "순환아스팔트콘크리트 제품 제조 시 아스팔트콘크리트 제조용 순환골재 사용비율을 현행 25%에서 30%로 확대하여 폐아스팔트콘크리트의 고부가가치 재활용을 활성화한다. 절삭폐아스팔트콘크리트*의 경우 순환아스팔트콘크리트 제조용으로 사용하도록 의무화하고, 효율적인 관리를 위하여 폐기물 분류코드를 신설한다."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고(보도자료)(폐자원 12.17).hwpx(1,015 KB) 건설폐기물 재활용 확대… 건설폐기물법 하위법령 개정안 입법예고(보도자료)(폐자원 12.17).pdf(242.2 KB)",
+          "기후에너지환경부(장관 김성환)는 건설폐기물의 고부가가치 재활용을 확대하고 현장의 제도운영 미비점을 개선하기 위해 ‘건설폐기물의 재활용촉진에 관한 법률(이하 건설폐기물법)’ 하위법령 일부개정안을 올해(2026년) 12월 18일부터 내년(2027년) 1월 29일까지 입법예고한다고 밝혔다.",
+          "순환아스팔트콘크리트 제품 제조 시 아스팔트콘크리트 제조용 순환골재 사용비율을 현행 25%에서 30%로 확대하여 폐아스팔트콘크리트의 고부가가치 재활용을 활성화한다. 절삭폐아스팔트콘크리트*의 경우 순환아스팔트콘크리트 제조용으로 사용하도록 의무화하고, 효율적인 관리를 위하여 폐기물 분류코드를 신설한다.",
+          "* (절삭폐아스팔트콘크리트) 도로의 유지?보수 과정에서 도로의 표층부인 아스팔트콘크리트만 절삭하여 발생한 것으로 발생단계부터 다른 건설폐기물이 섞이지 않아 순환아스팔트콘크리트 제조에 유리함",
+          "품질기준에 적합한 순환골재의 사업장 외부 보관 근거를 기존 예규에서 시행령으로 상향하여 법적 안정성을 확보한다. 또한 건설폐기물과 사업장폐기물과의 형평성을 고려하여, 중간처리업자의 사업장 내 폐기물 보관표지판 설치의무를 삭제한다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "6df7fff6016eb3",
@@ -1015,7 +1184,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-17"
+      "source_last_attempt": "2026-12-20"
     },
     {
       "id": "330f3a1b12bb97",
@@ -2607,13 +2776,45 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-16"
+      "source_last_attempt": "2026-12-20",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 (별첨) 제5차 국가환경종합계획 수정계획 주요내용.pdf(1.1 MB) 탈탄소·에너지 대전환으로 지속가능한 녹색국가 실현한다(보도자료)(환경정책 12.15).hwpx(1.8 MB) 탈탄소·에너지 대전환으로 지속가능한 녹색국가 실현한다(보도자료)(환경정책 12.15).pdf(482.6 KB)",
+          "▷ 기후위기 대응, 탄소중립, 한국형 녹색대전환(K-GX) 등 정책여건 변화를 반영하여 국가 환경정책의 중장기 방향과 전략 제시",
+          "국가환경종합계획은 ‘환경정책기본법’에 따라 20년마다 수립하는 환경 분야 최상위 법정계획으로, 환경적·사회적 여건 변화 등을 고려하여 5년마다 계획의 타당성을 재검토하고 필요시 정비한다. 이번 수정계획은 ‘제5차 국가환경종합계획(2020~2040)’ 수립 이후 기후위기 대응, 탄소중립, 한국형 녹색대전환(K-GX) 등 정책여건 변화를 반영하여 국가 환경정책의 중장기 방향과 전략을 재정립하기 위해 마련되었다."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 (별첨) 제5차 국가환경종합계획 수정계획 주요내용.pdf(1.1 MB) 탈탄소·에너지 대전환으로 지속가능한 녹색국가 실현한다(보도자료)(환경정책 12.15).hwpx(1.8 MB) 탈탄소·에너지 대전환으로 지속가능한 녹색국가 실현한다(보도자료)(환경정책 12.15).pdf(482.6 KB)",
+          "▷ 기후위기 대응, 탄소중립, 한국형 녹색대전환(K-GX) 등 정책여건 변화를 반영하여 국가 환경정책의 중장기 방향과 전략 제시",
+          "국가환경종합계획은 ‘환경정책기본법’에 따라 20년마다 수립하는 환경 분야 최상위 법정계획으로, 환경적·사회적 여건 변화 등을 고려하여 5년마다 계획의 타당성을 재검토하고 필요시 정비한다. 이번 수정계획은 ‘제5차 국가환경종합계획(2020~2040)’ 수립 이후 기후위기 대응, 탄소중립, 한국형 녹색대전환(K-GX) 등 정책여건 변화를 반영하여 국가 환경정책의 중장기 방향과 전략을 재정립하기 위해 마련되었다.",
+          "이번 수정계획(2026~2040)은 ‘탈탄소·에너지 대전환을 통한 지속가능한 녹색국가 실현’을 비전으로 △안전한 미래를 준비하는 기후회복, △환경과 경제가 공생하는 녹색경제, △환경정의로 실현하는 포용사회를 3대 목표로 정하고, 7대 핵심전략*과 2대 정책기반**을 제시했다.",
+          "2040년까지 국가 온실가스 배출량을 2018년 대비 69~80% 감축하는 것을 목표로 한다. 이를 위해 중장기 부문별 감축경로를 마련하고 탄소 데이터 기반 이행관리를 고도화한다. 또한 재생에너지 중심의 청정전력 공급, 수송 부문의 전동화·연료전환 촉진, 제로에너지 건축물 확대 등을 통해 탈탄소 전기국가 전환을 가속화하고, 기후시민 참여 확대와 국가·지방정부 적응대책 정합성 강화 등 기후위기 대응과 협력의 역량도 높인다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "0e3a615ac0a85e",
@@ -3916,7 +4117,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-16"
+      "source_last_attempt": "2026-12-20"
     },
     {
       "id": "d99ac404221657",
@@ -8418,7 +8619,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-17"
+      "source_last_attempt": "2026-12-20"
     },
     {
       "id": "d776660b1627c6",
