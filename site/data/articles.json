@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T04:50:19+00:00",
+  "updated_at": "2026-12-21T05:23:42+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 1,
+  "new_items": 3,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -18,24 +18,183 @@
       "독일 연방환경부",
       "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
-      "Crossref: extended producer responsibility life cycle",
+      "Crossref: prospective life cycle assessment",
+      "Crossref: consequential life cycle assessment allocation",
       "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
-      "Crossref: hydrogen well to wheel life cycle assessment",
-      "Crossref: bioenergy avoided emissions carbon removals"
+      "Crossref: hydrogen life cycle assessment",
+      "Crossref: bioenergy avoided emissions carbon removals",
+      "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
       "EU 집행위원회 역내시장·산업총국",
-      "Crossref: prospective life cycle assessment",
-      "Crossref: consequential life cycle assessment allocation",
       "Crossref: waste management life cycle assessment",
-      "Crossref: hydrogen life cycle assessment",
-      "Crossref: product environmental footprint ecodesign regulation",
-      "Crossref: mass balance recycling chain of custody"
+      "Crossref: extended producer responsibility life cycle",
+      "Crossref: end of life vehicles environmental impact",
+      "Crossref: hydrogen well to wheel life cycle assessment",
+      "Crossref: product environmental footprint ecodesign regulation"
     ]
   },
   "articles": [
+    {
+      "id": "d2d095ca20ef4e",
+      "date": "2026-12-21",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1916990",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용",
+        "플라스틱·재생원료"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 36,
+      "priority": "필독",
+      "priority_reasons": [
+        "플라스틱·재생원료",
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-21",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 버려지는 플라스틱을 고품질 원료로…순환경제 규제특례 참여기업 모집(보도자료)(자원순환 12.21).hwpx(296.5 KB) 버려지는 플라스틱을 고품질 원료로…순환경제 규제특례 참여기업 모집(보도자료)(자원순환 12.21).pdf(470.1 KB)",
+          "▷ 폐플라스틱을 활용한 고품질 열분해유 제조, 폐섬유류 순환자원 관리방안 마련 등을 위한 규제특례(샌드박스) 추진",
+          "기후에너지환경부(장관 김성환)는 순환경제 분야 ‘기획형 규제특례(샌드박스)’ 2건의 과제를 추진할 사업자를 올해(2026년) 12월 21일부터 내년(2027년) 1월 31일까지 모집한다고 밝혔다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 버려지는 플라스틱을 고품질 원료로…순환경제 규제특례 참여기업 모집(보도자료)(자원순환 12.21).hwpx(296.5 KB) 버려지는 플라스틱을 고품질 원료로…순환경제 규제특례 참여기업 모집(보도자료)(자원순환 12.21).pdf(470.1 KB)",
+          "▷ 폐플라스틱을 활용한 고품질 열분해유 제조, 폐섬유류 순환자원 관리방안 마련 등을 위한 규제특례(샌드박스) 추진",
+          "기후에너지환경부(장관 김성환)는 순환경제 분야 ‘기획형 규제특례(샌드박스)’ 2건의 과제를 추진할 사업자를 올해(2026년) 12월 21일부터 내년(2027년) 1월 31일까지 모집한다고 밝혔다.",
+          "2건의 ‘순환경제 분야 규제특례’ 과제는 ‘폐플라스틱을 활용한 고품질 열분해유 제조’와 ‘폐섬유류 순환자원 관리방안 마련’이다.",
+          "‘순환경제 분야 규제특례’ 제도는 기업의 새로운 기술과 서비스를 한정된 기간, 장소, 규모에서 실증할 수 있도록 허용하고, 실증 기간 안전성과 유효성이 입증되면 관련 규제를 개선하거나 보완하는 제도로 2024년 1월에 도입됐다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "0eefa260b04da8",
+      "date": "2026-12-21",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "탄소중립·환경관리 우수 지방정부 6곳 시상",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1917160",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 12,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-21",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 탄소중립·환경관리 우수 지방정부 6곳 시상(보도자료)(녹색전환 12.21).hwpx(233.8 KB) 탄소중립·환경관리 우수 지방정부 6곳 시상(보도자료)(녹색전환 12.21).pdf(386.8 KB)",
+          "기후에너지환경부(장관 김성환)는 탄소중립과 환경관리에 모범을 보인 기초 지방정부를 선정하여 시상하는 ‘제12회 환경관리 우수 지방정부(이하 그린시티)’ 시상식을 12월 22일 오후 경북 예천군청(예천군 예천읍 소재)에서 개최한다고 밝혔다.",
+          "그린시티 시상식은 탄소중립·환경관리 등에서 우수한 성과를 보인 기초 지방정부를 선정하여 상을 수여함으로써 친환경 지방행정을 활성화하기 위한 행사로, 2004년부터 2년마다 실시해 왔다."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 탄소중립·환경관리 우수 지방정부 6곳 시상(보도자료)(녹색전환 12.21).hwpx(233.8 KB) 탄소중립·환경관리 우수 지방정부 6곳 시상(보도자료)(녹색전환 12.21).pdf(386.8 KB)",
+          "기후에너지환경부(장관 김성환)는 탄소중립과 환경관리에 모범을 보인 기초 지방정부를 선정하여 시상하는 ‘제12회 환경관리 우수 지방정부(이하 그린시티)’ 시상식을 12월 22일 오후 경북 예천군청(예천군 예천읍 소재)에서 개최한다고 밝혔다.",
+          "그린시티 시상식은 탄소중립·환경관리 등에서 우수한 성과를 보인 기초 지방정부를 선정하여 상을 수여함으로써 친환경 지방행정을 활성화하기 위한 행사로, 2004년부터 2년마다 실시해 왔다.",
+          "올해는 지난 4월부터 7월까지 28개 기초 지방정부의 공모 신청을 받아 11월까지 △기후변화 완화, △기후위기 적응, △흡수원 조성, △자원순환, △물순환, △녹지확충, △대기질 개선, △환경교육, △ 기타 대표 환경시책 등을 종합적으로 평가했으며, 성과가 우수한 6개 지방정부가 선정됐다.",
+          "이번 그린시티에 선정되지는 않았으나 △창원시의 탄소중립포인트제와 연계한 공영 전기자전거 운영, △세종특별자치시의 매월 시민이 참여하는 소등행사 등 다른 지방정부로 확산할 만한 우수한 환경 정책 사례도 다수 발굴되었다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a0285d2be5b5f5",
+      "date": "2026-12-20",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "제27차 3국 환경장관회의 폐막, 실질적 협력으로 동북아 환경현안 공동대응",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1917040",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-21",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).hwpx(227.3 KB) 제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).pdf(249.2 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 19일부터 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 열린 ‘제27차 3국 환경장관회의(TEMM*27)’가 12월 20일 오후 폐막했으며, 이날 3국의 기후·환경 협력성과를 점검하고 향후 협력방향과 공동의 의지를 담은 공동합의문이 채택됐다고 밝혔다.",
+          "* TEMM: Tripartite Environment Ministers Meeting among Korea, China and Japan"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).hwpx(227.3 KB) 제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).pdf(249.2 KB)",
+          "기후에너지환경부(장관 김성환)는 12월 19일부터 일본 요코하마 티케이피(TKP) 미나토미라이 컨퍼런스센터에서 열린 ‘제27차 3국 환경장관회의(TEMM*27)’가 12월 20일 오후 폐막했으며, 이날 3국의 기후·환경 협력성과를 점검하고 향후 협력방향과 공동의 의지를 담은 공동합의문이 채택됐다고 밝혔다.",
+          "* TEMM: Tripartite Environment Ministers Meeting among Korea, China and Japan",
+          "이번 회의에는 김성환 기후에너지환경부 장관, 사사가와 히로요시 일본 환경성 장관, 리융훙 중국 생태환경부 국제협력국장이 참석했으며, 회의 주요 내용은 다음과 같다.",
+          "본회의 전날인 19일 김성환 장관은 사사가와 히로요시 일본 환경성 장관과 양자면담을 가졌다. 양 장관은 제31차 유엔기후변화협약 당사국총회(COP31) 결과와 플라스틱 협약 성안을 위한 제5차 정부간 협상위원회 속개회의(INC-5.4) 등 주요 국제 기후·환경 현안에 대해 의견을 교환하고, 국제사회에서 양국 간 공조를 지속하기로 뜻을 모았다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "60c60bfe2ff6f9",
       "date": "2026-12-20",
