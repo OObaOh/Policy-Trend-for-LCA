@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T05:53:11+00:00",
+  "updated_at": "2026-12-24T05:57:03+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 7,
+  "new_items": 4,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -36,6 +36,65 @@
     ]
   },
   "articles": [
+    {
+      "id": "b2d383fca8ac1c",
+      "date": "2026-12-23",
+      "category": "국제 정책",
+      "region": "EU",
+      "title": "Suspension of authorised representative requirement under packaging rules published in the Official Journal",
+      "source": "EU 집행위원회 환경총국",
+      "url": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en",
+      "doi": "",
+      "tags": [
+        "PPWR·포장재"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 10,
+      "priority": "참고",
+      "priority_reasons": [
+        "PPWR·포장재"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-24",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today in the Official Journal of the European Union .",
+          "Under the new rules, EU businesses placing less than one tonne of packaging on the market annually in another Member State are no longer required to appoint an authorised representative there. Member States may also extend this exemption to all micro-enterprises. The measure reduces administrative burdens and compliance costs, particularly for smal",
+          "The targeted suspension of Article 45(3) of the PPWR will come into immediate effect three days after its publication in the Official Journal of the European Union."
+        ],
+        "research_ideas": [
+          {
+            "title": "포장재 재생원료 의무와 Circular Footprint Formula 간 정합성",
+            "research_question": "의무 재생함량과 회수·재활용 편익의 귀속을 동시에 적용할 때 이중계상을 피할 수 있는가?",
+            "methodology": "PEF/CFF·재생함량법·시스템 확장 비교와 재활용률·품질손실 민감도 평가",
+            "novelty": "포장재 적합성 지표와 PCF 결과가 충돌하는 조건 검증 가설. 중복 문헌 확인 필요",
+            "data": "PPWR 원문, 소재별 공개 LCI, 포장재 폐기물 및 재활용 통계"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today in the Official Journal of the European Union .",
+          "Under the new rules, EU businesses placing less than one tonne of packaging on the market annually in another Member State are no longer required to appoint an authorised representative there. Member States may also extend this exemption to all micro-enterprises. The measure reduces administrative burdens and compliance costs, particularly for smal",
+          "The targeted suspension of Article 45(3) of the PPWR will come into immediate effect three days after its publication in the Official Journal of the European Union.",
+          "The Packaging and Packaging Waste Regulation will ensure harmonised rules to support the Single Market for packaging and contribute to a more sustainable, circular and competitive packaging sector across the EU. It will help further tackle the environmental challenges caused by packaging and make Europe less dependent on imported fossil fuels. Redu",
+          "In light of the Commission's overall efforts to simplify legislation and reduce administrative burden , the Commission proposed in December 2025 to the European Parliament and the Member States to suspend the requirement to appoint an authorised representative under the new packaging rules, as part of a package of measures to simplify environmental"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "9b97ae7da3dbaf",
       "date": "2026-12-23",
@@ -198,6 +257,156 @@
           "Environment Secretary, Dame Angela Eagle, said:",
           "Along with parsnips and mince pies, the nation clearly loves it’s Christmas turkey – and these encouraging results could mean more protection for birds and businesses.",
           "The trial, which started in March, is part of ongoing work to test how vaccination could work alongside other disease prevention measures including housing restrictions to further protect susceptible species, including turkeys, ducks, geese. It also provided valuable insight into how vaccines perform in commercial settings, how vaccines can help in"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "25db3f41bed0bd",
+      "date": "2026-12-23",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Guidance: Assess air quality impacts",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/publications/assess-air-quality-impacts",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Techniques that analysts, consultants and academics can use to assess the effect of air pollution on human health and the environment.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-24",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "This guidance details the process for assessing the impact on air quality of a policy. You should consider the impact of air pollution in policy making and appraisal where there is potential for air quality impacts, including where polices indirectly result in changes in emissions.",
+          "Concentrations of a range of pollutants in ambient air are regulated by the Air Quality Standards Regulations (AQSR) (2010) . The AQSR (2010) set ‘limit values’, ‘target values’, ‘long-term objectives’ and ‘critical levels’ for ambient concentrations of pollutants. For more information go to Air pollution in the UK 2024: compliance assessment summa",
+          "Consider whether your policies are likely to result in a breach of any regulations. If they are, take mitigating action to prevent a breach and also assess the impact of the breach using this guidance."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "This guidance details the process for assessing the impact on air quality of a policy. You should consider the impact of air pollution in policy making and appraisal where there is potential for air quality impacts, including where polices indirectly result in changes in emissions.",
+          "Concentrations of a range of pollutants in ambient air are regulated by the Air Quality Standards Regulations (AQSR) (2010) . The AQSR (2010) set ‘limit values’, ‘target values’, ‘long-term objectives’ and ‘critical levels’ for ambient concentrations of pollutants. For more information go to Air pollution in the UK 2024: compliance assessment summa",
+          "Consider whether your policies are likely to result in a breach of any regulations. If they are, take mitigating action to prevent a breach and also assess the impact of the breach using this guidance.",
+          "Corrected the figure for the high value for PM2.5 for rail transport inner London on table 10 of \"Air quality appraisal: damage cost guidance\". This value is £1,109,872.",
+          "Updates made to the information and data on 'Air quality appraisal: damage cost guidance' and 'Air quality appraisal: impact pathways approach' and uploaded an updated version of 'Air quality appraisal: damage costs toolkit'. The format of some of the tables have also been changed to make them easier to read."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "1d119f7afa2ec9",
+      "date": "2026-12-23",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Man arrested for waste dumping at Knowsley site",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-knowsley-site",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Arrest made as part of Environment Agency investigation, supported by Lancashire Police",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-24",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "One man has been arrested as part of an ongoing investigation into the large-scale, illegal dumping of waste at a site in Knowsley, the Environment Agency has announced today (Wednesday 23 December 2026).",
+          "A 41-year-old male from Chorley in Lancashire was arrested on suspicion of money laundering offences as well as for allowing waste to be illegally dumped.",
+          "The dumping of waste at Knowsley is abhorrent, and I share the community’s disgust at this horrific crime."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "One man has been arrested as part of an ongoing investigation into the large-scale, illegal dumping of waste at a site in Knowsley, the Environment Agency has announced today (Wednesday 23 December 2026).",
+          "A 41-year-old male from Chorley in Lancashire was arrested on suspicion of money laundering offences as well as for allowing waste to be illegally dumped.",
+          "The dumping of waste at Knowsley is abhorrent, and I share the community’s disgust at this horrific crime.",
+          "We’re taking on waste criminals, and this arrest shows we’re hunting them down.",
+          "This is a vital step in delivering justice for the people of Knowsley. With more officers on the frontline, this government is putting waste gangs on alert so that they have nowhere to hide."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "04577f4c833137",
+      "date": "2026-12-23",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Designation of Areas for Air Quality Planning Purposes; California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Under the Clean Air Act (CAA or \"Act\"), the U.S. Environmental Protection Agency (EPA or \"Agency\") is proposing to approve a request from the State of California to reclassify the Sacramento Metro, California ozone nonattainment area from \"Serious\" to \"Severe\" for the 2015 ozone national ambient air quality standards (NAAQS or \"standards\"). We are also proposing to reclassify, in the same manner as State land, reservations and other area of Indian country located within the Sacramento Metro nonattainment area where the EPA or a Tribe has demons",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Proposed Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-24",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
         ],
         "conclusion": "",
         "korea_implications": "",
