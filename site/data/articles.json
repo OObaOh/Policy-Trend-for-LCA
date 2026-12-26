@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:50:59+00:00",
+  "updated_at": "2026-12-26T05:44:17+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
   "new_items": 0,
@@ -5228,7 +5228,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-23"
+      "source_last_attempt": "2026-12-26"
     },
     {
       "id": "d99ac404221657",
@@ -9730,7 +9730,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-23"
+      "source_last_attempt": "2026-12-26"
     },
     {
       "id": "d776660b1627c6",
