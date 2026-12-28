@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:33:40+00:00",
+  "updated_at": "2026-12-28T06:08:46+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
   "new_items": 2,
@@ -36,6 +36,110 @@
     ]
   },
   "articles": [
+    {
+      "id": "5c37fdc62cba16",
+      "date": "2026-12-28",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Alabama: Approval of State Coal Combustion Residuals Permit Program",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26323/alabama-approval-of-state-coal-combustion-residuals-permit-program",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "The Environmental Protection Agency (EPA or the Agency) is approving the Alabama coal combustion residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Alabama Department of Environmental Management (ADEM), EPA has determined that Alabama's partial CCR permit program meets the standard for approval under RCRA. Alabama's CCR permit program will operate in lieu of the Federal CCR program with the exception of the specific provisions noted below.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-28",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [
+          {
+            "title": "폐자동차 규제의 재생원료 인정방식과 자동차부품 PCF 간 정합성",
+            "research_question": "재생원료 함량·CoC 증빙 방식이 다른 경우 자동차부품의 환경부하를 어떤 규칙으로 귀속해야 하는가?",
+            "methodology": "재생함량법과 cut-off·시스템 확장에 따른 할당 규칙 및 이중계상 위험 검토",
+            "novelty": "규제 목표와 제품단위 PCF 산정기준의 연결이라는 방법론적 연구 가설. 선행연구 검증 필요",
+            "data": "ELV 규정·PCR·재생원료 공개 통계와 소재별 LCI. 실제 공급망 물량 자료는 제약"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "49d65595d644b1",
+      "date": "2026-12-28",
+      "category": "국제 정책",
+      "region": "미국",
+      "title": "Approval and Promulgation of Air Quality Implementation Plans; Oklahoma; Regional Haze State Implementation Plan for the Second Implementation Period",
+      "source": "미국 Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26288/approval-and-promulgation-of-air-quality-implementation-plans-oklahoma-regional-haze-state",
+      "doi": "",
+      "tags": [],
+      "document_type": "법령·규제",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the regional haze State implementation plan (SIP) revision submitted by the State of Oklahoma on August 9, 2022 (Oklahoma's 2022 SIP submission), to satisfy applicable requirements under the CAA and the EPA's Regional Haze Rule (RHR) for the program's second implementation (planning) period. Oklahoma's SIP submission addresses the requirement that States must periodically revise their long-term strategies for making reasonable progress",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "미국 연방 관보 공식 기록",
+      "regulatory_status": "Rule",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-28",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API.",
+          "Your request has been flagged as potentially automated. If you are human user receiving this message, please complete the CAPTCHA (bot test) below and click \"Request Access\". You may occassionally be asked to complete the CAPTCHA again, this is normal and part of our security measures.",
+          "An official website of the United States government.",
+          "If you experiencing issues with the CAPTCHA or want to request a wider IP range, you can use the \"Site Help\" button found in the lower, right of this page to make a request.",
+          "This contact form is only for IP Access help. Please do not provide confidential information or personal data."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "4f13cb05534e06",
       "date": "2026-12-27",
