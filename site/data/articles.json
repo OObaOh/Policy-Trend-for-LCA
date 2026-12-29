@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T06:08:46+00:00",
+  "updated_at": "2026-12-29T06:59:27+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 2,
+  "new_items": 4,
   "source_health": {
     "ok": [
       "기후에너지환경부",
@@ -36,6 +36,162 @@
     ]
   },
   "articles": [
+    {
+      "id": "fce98c4b863bd8",
+      "date": "2026-12-29",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "2027년 미래환경기업 육성지원 참여기업을 모집합니다",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1918560",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-29"
+    },
+    {
+      "id": "b111358a9ae92e",
+      "date": "2026-12-29",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1918570",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 19,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-29",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 (혁신행정 12.29) 메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결(보도자료).pdf(300.7 KB)",
+          "기후에너지환경부(장관 김성환)와 행정안전부(장관 한준호)는 △메가프로젝트에 필요한 전력의 적기 공급 지원을 위한 ‘첨단산업전력공급과’ 신설, △태양광 보급 확대를 위한 국장급 조직 ‘태양광보급추진단’ 신설, △순환경제 사회 전환과 환경정책을 총괄하는 실장급 조직 ‘순환경제정책실’ 신설, △기후정책의 과학적 연구를 위한 ‘국립기후과학원’ 신설 등을 주요 내용으로 하는 ‘기후에너지환경부와 그 소속기관 직제 일부 개정령안’이 12월 29일 국무회의에서 의결돼, 12월 31일부터 시행될 예정이라고 밝혔다.",
+          "이번 직제 개정은 메가프로젝트 지원 등 새로 늘어난 정책 수요에 제때 대응하고, ‘순환경제 생태계 조성’ 등 핵심 국정과제를 신속하게 이행하기 위해 마련됐다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 (혁신행정 12.29) 메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결(보도자료).pdf(300.7 KB)",
+          "기후에너지환경부(장관 김성환)와 행정안전부(장관 한준호)는 △메가프로젝트에 필요한 전력의 적기 공급 지원을 위한 ‘첨단산업전력공급과’ 신설, △태양광 보급 확대를 위한 국장급 조직 ‘태양광보급추진단’ 신설, △순환경제 사회 전환과 환경정책을 총괄하는 실장급 조직 ‘순환경제정책실’ 신설, △기후정책의 과학적 연구를 위한 ‘국립기후과학원’ 신설 등을 주요 내용으로 하는 ‘기후에너지환경부와 그 소속기관 직제 일부 개정령안’이 12월 29일 국무회의에서 의결돼, 12월 31일부터 시행될 예정이라고 밝혔다.",
+          "이번 직제 개정은 메가프로젝트 지원 등 새로 늘어난 정책 수요에 제때 대응하고, ‘순환경제 생태계 조성’ 등 핵심 국정과제를 신속하게 이행하기 위해 마련됐다.",
+          "이번 조직 개편으로 기후에너지환경부는 1실 2국 4과를 신설하고 총 56명을 증원한다. 다만, 효율적인 인력 운영을 위해 메가프로젝트 전력·용수 공급 분야 증원 인력 50명 중 9명과 국립기후과학원 신설 관련 증원 인력 5명은 기후에너지환경부 내 업무가 감소한 분야의 정원을 감축해 배정한다. 조직 개편의 세부 내용은 다음과 같다.",
+          "기후에너지환경부는 메가프로젝트에 필요한 전력과 용수를 제때 공급하고, 재생에너지 중심의 에너지 전환을 가속화해 미래 첨단산업의 경쟁력을 뒷받침할 조직과 인력을 보강한다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "a485219a7ae2dd",
+      "date": "2026-12-29",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "도암호 상류 고랭지밭을 계단식밭으로… 흙탕물 줄이고 환경,농업 상생발전",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1918520",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "원문 검토 필요",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-29"
+    },
+    {
+      "id": "dc709ddd9bc99f",
+      "date": "2026-12-28",
+      "category": "국내 정책",
+      "region": "한국",
+      "title": "온실가스 배출권 가격 급등락 막는 ‘한국형 시장 안정화 제도’ 내년 본격 시행",
+      "source": "기후에너지환경부",
+      "url": "https://mcee.go.kr/m/mob/board/read.do?pagerOffset=0&maxPageItems=10&maxIndexPages=5&searchKey=&searchValue=&menuId=156&orgCd=&boardMasterId=939&boardId=1918460",
+      "doi": "",
+      "tags": [
+        "탄소배출권·GHG"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 URL 제공 · 접근 여부 미검증",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "정부 공식 보도자료",
+      "priority_score": 15,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "탄소배출권·GHG"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2026-12-29",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 (부처합동 12.28) 온실가스 배출권 가격 급등락 막는 한국형 시장 안정화 제도 내년 본격 시행(보도자료).pdf(205.3 KB)",
+          "▷ 사전 공고된 가격 기준에 따라 경매 물량을 자동 조절하는한국형 시장 안정화 제도(K-MSR) 운영방안 확정",
+          "기획예산처는 12월 28일(월) 14시 50분, 무역보험공사에서 박홍근 기획예산처 장관 주재로 제22차 배출권 할당위원회를 개최하고, [한국형 시장안정화예비분(K-Market Stability Reserve) 제도 운영방안]과 [제3차 계획기간 배출권 잔여량 처리방안]을 심의·의결하였다."
+        ],
+        "research_ideas": [
+          {
+            "title": "온실가스 감축정책 지표와 LCA 환경편익 산정의 경계 정합성",
+            "research_question": "정책상 감축실적의 기준선과 제품 전과정 산정의 기준선 차이는 어떻게 비교가능성을 제한하는가?",
+            "methodology": "시스템경계·기준선·할당 및 불확실성에 관한 방법론 대조",
+            "novelty": "정책 지표와 제품 지표의 목적·범위 차이를 규명하는 연구 가설",
+            "data": "공개 규정·배출계수·LCI DB 및 제도 운영 자료"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 (부처합동 12.28) 온실가스 배출권 가격 급등락 막는 한국형 시장 안정화 제도 내년 본격 시행(보도자료).pdf(205.3 KB)",
+          "▷ 사전 공고된 가격 기준에 따라 경매 물량을 자동 조절하는한국형 시장 안정화 제도(K-MSR) 운영방안 확정",
+          "기획예산처는 12월 28일(월) 14시 50분, 무역보험공사에서 박홍근 기획예산처 장관 주재로 제22차 배출권 할당위원회를 개최하고, [한국형 시장안정화예비분(K-Market Stability Reserve) 제도 운영방안]과 [제3차 계획기간 배출권 잔여량 처리방안]을 심의·의결하였다.",
+          "박홍근 장관은 회의 모두말씀을 통해 “올해는 제4차 계획기간('26~'30년)이 시작된 첫해로서, 배출허용총량 축소와 유상할당 비율 확대 등 시장 구조의 근본적 변화가 본격화되고 있다”며, “적정 수준의 탄소가격 형성은 기업의 자발적 감축 투자를 이끄는 필수 신호이지만, 과도한 가격 변동성은 기업 경영의 불확실성을 키울 수 있다”고 강조하였다. 아울러 국가 중장기 전략과 재정 운용의 기반 위에서 배출권거래제가 시장 원리에 따라 안정적으로 작동하고 기업의 저탄소 전환 투자를 실질적으로 뒷받침할 수 있도록 위원들의 전문성을 바탕으로 한 적극적인 의견 제시를 당부하였다.",
+          "한편, 위원회는 제3차 계획기간 배출권거래제 운영 결과를 보고받았다. 3기에는 참여기업의 온실가스 배출량이 감소 추세를 이어가 '25년에 제도 시행('15년) 이후 최저치(5억 3,955만톤)를 기록하였다. 배출권 가격은 경기 둔화에 따른 배출량 감소 등으로 하락세가 지속되어 역대 최저가('23년 7월, 7,020원)를 기록하기도 하였으나, 4기 할당계획 발표('25년 11월) 이후 가격 반등 추세가 형성되어 최근 3만원대를 회복하였고, 유상할당 경매 수입도 2기(4,852억원)에 비해 대폭 확대되어 1조 3,322억원을 달성하였다. 아울러, 위원회는 3차 계획기간 종료 후 남은 경매 미공급량과 기타용도 예비분을 4기 "
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "5c37fdc62cba16",
       "date": "2026-12-28",
@@ -5438,7 +5594,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-26"
+      "source_last_attempt": "2026-12-29"
     },
     {
       "id": "d99ac404221657",
@@ -9940,7 +10096,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-26"
+      "source_last_attempt": "2026-12-29"
     },
     {
       "id": "d776660b1627c6",
