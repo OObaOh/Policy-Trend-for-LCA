@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-30T06:06:59+00:00",
+  "updated_at": "2026-12-31T06:06:59+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 2,
+  "new_items": 0,
   "source_health": {
     "ok": [
-      "기후에너지환경부",
       "UNFCCC",
       "영국 에너지안보·넷제로부 (DESNZ)",
       "영국 환경식품농촌부 (Defra)",
@@ -16,7 +15,6 @@
       "미국 Federal Register · carbon footprint",
       "일본 환경성",
       "독일 연방환경부",
-      "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
@@ -32,7 +30,9 @@
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "EU 집행위원회 역내시장·산업총국"
+      "MCEE",
+      "EU 집행위원회 역내시장·산업총국",
+      "France"
     ]
   },
   "articles": [
