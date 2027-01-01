@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-31T06:06:59+00:00",
+  "updated_at": "2027-01-01T06:40:00+00:00",
   "collector": "GitHub Actions / official government sources + Crossref",
   "profile_version": "2026-10-10",
-  "new_items": 0,
+  "new_items": 3,
   "source_health": {
     "ok": [
+      "기후에너지환경부",
       "UNFCCC",
       "영국 에너지안보·넷제로부 (DESNZ)",
       "영국 환경식품농촌부 (Defra)",
@@ -15,27 +16,195 @@
       "미국 Federal Register · carbon footprint",
       "일본 환경성",
       "독일 연방환경부",
+      "프랑스 생태전환부",
       "Crossref: dynamic life cycle assessment",
       "Crossref: prospective life cycle assessment",
       "Crossref: consequential life cycle assessment allocation",
-      "Crossref: waste management life cycle assessment",
       "Crossref: extended producer responsibility life cycle",
       "Crossref: recycling recycled plastics product carbon footprint",
-      "Crossref: end of life vehicles environmental impact",
       "Crossref: automotive parts product carbon footprint",
       "Crossref: hydrogen well to wheel life cycle assessment",
       "Crossref: hydrogen life cycle assessment",
-      "Crossref: bioenergy avoided emissions carbon removals",
       "Crossref: product environmental footprint ecodesign regulation",
       "Crossref: mass balance recycling chain of custody"
     ],
     "errors": [
-      "MCEE",
       "EU 집행위원회 역내시장·산업총국",
-      "France"
+      "Crossref: waste management life cycle assessment",
+      "Crossref: end of life vehicles environmental impact",
+      "Crossref: bioenergy avoided emissions carbon removals"
     ]
   },
   "articles": [
+    {
+      "id": "5ada404e9a8ea7",
+      "date": "2026-12-31",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Ensuring good waste collection services for households",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/ensuring-good-waste-collection-services-for-households",
+      "doi": "",
+      "tags": [],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Guidance from 31 March 2026 for waste collection authorities in England on ensuring good waste collection services for households.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2027-01-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Guidance from 31 March 2026 for waste collection authorities in England on ensuring good waste collection services for households.",
+          "Waste collection authorities are legally required to make sure that waste is collected from households in their area. From 31 March 2026, waste collection authorities must provide weekly food waste collections from all households, to allow people to dispose of odorous organic waste frequently. If you have been granted a longer transitional arrangem",
+          "As is currently the case, waste collection authorities should continue to decide collection frequency and methodology for collecting the residual (non-recyclable waste) and dry recyclable waste streams, and do so in a way that meets local needs and provides value for money for the taxpayer."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Guidance from 31 March 2026 for waste collection authorities in England on ensuring good waste collection services for households.",
+          "Waste collection authorities are legally required to make sure that waste is collected from households in their area. From 31 March 2026, waste collection authorities must provide weekly food waste collections from all households, to allow people to dispose of odorous organic waste frequently. If you have been granted a longer transitional arrangem",
+          "As is currently the case, waste collection authorities should continue to decide collection frequency and methodology for collecting the residual (non-recyclable waste) and dry recyclable waste streams, and do so in a way that meets local needs and provides value for money for the taxpayer.",
+          "When waste collection authorities are planning and delivering waste collection services from households, they should make sure that:",
+          "all households have reasonable residual and recyclable waste collections"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "36dc54f83ccf5f",
+      "date": "2026-12-31",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Collecting paper and card with other dry recyclable materials: written assessments",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/collecting-paper-and-card-with-other-dry-recyclable-materials-written-assessments",
+      "doi": "",
+      "tags": [],
+      "document_type": "연구보고서",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Find out how to prepare written assessments to collect paper and card with other dry recyclables. Assessments will be required from March 2025 or March 2026, depending where you collect from.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 0,
+      "priority": "참고",
+      "priority_reasons": [],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2027-01-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Find out how to prepare written assessments to collect paper and card with other dry recyclables. Assessments will be required from March 2025 or March 2026, depending where you collect from.",
+          "You should collect paper and card separately from other dry recyclable waste (plastic, metal and glass), unless it:",
+          "other dry recyclable waste you will collect with paper and card"
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Find out how to prepare written assessments to collect paper and card with other dry recyclables. Assessments will be required from March 2025 or March 2026, depending where you collect from.",
+          "You should collect paper and card separately from other dry recyclable waste (plastic, metal and glass), unless it:",
+          "other dry recyclable waste you will collect with paper and card",
+          "You should retain a record of your written assessment and any evidence. The Environment Agency can ask to see a written assessment to understand your reasons for collecting paper and card with other dry recyclables. Citizens may also ask to view this information for waste collection authorities and other public bodies under the Environmental Inform",
+          "To make the case that separate collection is not ‘technically practicable’, you should show that your local circumstances justify collecting paper and card with other dry recyclable materials. This could mean there are technical barriers or there is not a system for collecting paper and card separately that works in practice."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
+    {
+      "id": "2619672ad7e30a",
+      "date": "2026-12-31",
+      "category": "국제 정책",
+      "region": "영국",
+      "title": "Simpler recycling: household recycling in England",
+      "source": "영국 환경식품농촌부 (Defra)",
+      "url": "https://www.gov.uk/guidance/simpler-recycling-household-recycling-in-england",
+      "doi": "",
+      "tags": [
+        "순환경제·재활용"
+      ],
+      "document_type": "정책·발표",
+      "link_status": "원문 연결 확인",
+      "summary": "",
+      "insight": "",
+      "source_excerpt": "Guidance for waste collectors on household recycling requirements in England, which change on 31 March 2026.",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
+      "verification": "기관 공식 피드",
+      "priority_score": 16,
+      "priority": "우선 검토",
+      "priority_reasons": [
+        "순환경제·재활용"
+      ],
+      "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
+      "source_last_attempt": "2027-01-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "Guidance for waste collectors on household recycling requirements in England, which change on 31 March 2026.",
+          "This guidance is to help waste collection authorities, and waste collectors acting on their behalf, meet the new Simpler Recycling requirements.",
+          "Waste collection authorities are any local authority responsible for collecting household waste. They must collect the recyclable household waste streams for recycling or composting, or arrange for a private waste collector to do so."
+        ],
+        "research_ideas": [
+          {
+            "title": "재자원화 환경편익 산정에서 폐기물 지위와 환경부하 귀속의 영향",
+            "research_question": "폐기물의 원료 전환과 대체편익 반영 범위가 정책단위 감축실적과 제품단위 PCF 간 결과를 어떻게 변화시키는가?",
+            "methodology": "Attributional/Consequential LCA, cut-off·할당·회피배출 규칙을 결합한 시나리오",
+            "novelty": "정책 효과와 제품 탄소발자국의 산정목적·경계 차이에서 발생하는 연구 가설",
+            "data": "공식 정책 문서, 공개 재활용 통계와 공정 LCI. 민간 현장 수율은 확인 필요"
+          }
+        ],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "Guidance for waste collectors on household recycling requirements in England, which change on 31 March 2026.",
+          "This guidance is to help waste collection authorities, and waste collectors acting on their behalf, meet the new Simpler Recycling requirements.",
+          "Waste collection authorities are any local authority responsible for collecting household waste. They must collect the recyclable household waste streams for recycling or composting, or arrange for a private waste collector to do so.",
+          "You should collect recycling directly from the premises, wherever there is a duty to collect household waste. This applies for both dry recyclable and organic recyclable waste streams, even where a garden waste collection service has been requested.",
+          "You cannot provide comparable alternative arrangements. For example, operating a ‘bring bank’ recycling service, where the local authority provides a public container that households would need to bring their recycling to, would not fulfil the duty to collect household waste. These services should only be provided to supplement collections from hou"
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
+    },
     {
       "id": "d130b318f3c157",
       "date": "2026-12-30",
@@ -98,13 +267,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-29"
+      "source_last_attempt": "2027-01-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 (탈탄소녹색 12.29) 2027년 미래환경기업 육성지원 참여기업을 모집합니다(보도자료).pdf(283.7 KB)",
+          "기후에너지환경부(장관 김성환)는 녹색산업 및 기후테크 혁신기업을 성장단계별로 지원하기 위해 ‘2027년 미래환경기업 육성 지원사업’의 참여기업을 12월 30일부터 한 달여간 모집한다고 밝혔다.",
+          "그간 기후에너지환경부는 예비창업자와 창업기업, 중소기업을 대상으로 각각 ‘청년그린창업 스프링캠프’, ‘에코스타트업 지원사업’, ‘중소환경기업 사업화 지원사업’을 운영했다. 그러나 사업별로 지원대상과 절차가 달라 기업은 적합한 지원사업을 찾기 어렵고, 성장단계에 맞춘 원활한 연계 지원에도 어려움이 있었다."
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 (탈탄소녹색 12.29) 2027년 미래환경기업 육성지원 참여기업을 모집합니다(보도자료).pdf(283.7 KB)",
+          "기후에너지환경부(장관 김성환)는 녹색산업 및 기후테크 혁신기업을 성장단계별로 지원하기 위해 ‘2027년 미래환경기업 육성 지원사업’의 참여기업을 12월 30일부터 한 달여간 모집한다고 밝혔다.",
+          "그간 기후에너지환경부는 예비창업자와 창업기업, 중소기업을 대상으로 각각 ‘청년그린창업 스프링캠프’, ‘에코스타트업 지원사업’, ‘중소환경기업 사업화 지원사업’을 운영했다. 그러나 사업별로 지원대상과 절차가 달라 기업은 적합한 지원사업을 찾기 어렵고, 성장단계에 맞춘 원활한 연계 지원에도 어려움이 있었다.",
+          "이에 기후에너지환경부는 내년(2027년)부터 이들 사업과 녹색융합클러스터 기술혁신 지원사업을 통합한 ‘미래환경기업 육성 지원사업’을 운영한다.",
+          "이번 육성 지원사업은 예비창업부터 확장(스케일업)까지 하나로 잇는 지원체계를 마련하고, 지원 대상도 중견기업까지 넓혔다. 지식재산처, 국가기후위기대응위원회, 서울경제진흥원과도 협력하여 기업의 다양한 지원수요에 대응할 예정이다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "b111358a9ae92e",
@@ -172,13 +365,37 @@
       "summary": "",
       "insight": "",
       "source_excerpt": "",
-      "review_status": "원문 검토 필요",
+      "review_status": "기관 공개 본문·초록 핵심 구절 자동 추출",
       "verification": "정부 공식 보도자료",
       "priority_score": 0,
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-29"
+      "source_last_attempt": "2027-01-01",
+      "analysis": {
+        "status": "source_extract",
+        "evidence_basis": "공식 기관 공개 웹페이지 본문 자동 발췌",
+        "key_takeaways": [
+          "첨부파일 (원주청 12.29) 도암호 상류 고랭지밭을 계단식밭으로… 흙탕물 줄이고 환경?농업 상생발전(보도자료).pdf(724.9 KB)",
+          "▷ 원주지방환경청, 도암호 상류 계단식밭 조성사업 예산 전년 25억 원에서 325억 원으로 13배 확대",
+          "▷ 같은 지역 비점오염저감 국고보조사업에도 188억 원 투입, 농경지에서 하천까지 흙탕물 발생·유출 단계별로 집중 관리"
+        ],
+        "research_ideas": [],
+        "background": "",
+        "purpose": "",
+        "main_points": [
+          "첨부파일 (원주청 12.29) 도암호 상류 고랭지밭을 계단식밭으로… 흙탕물 줄이고 환경?농업 상생발전(보도자료).pdf(724.9 KB)",
+          "▷ 원주지방환경청, 도암호 상류 계단식밭 조성사업 예산 전년 25억 원에서 325억 원으로 13배 확대",
+          "▷ 같은 지역 비점오염저감 국고보조사업에도 188억 원 투입, 농경지에서 하천까지 흙탕물 발생·유출 단계별로 집중 관리",
+          "강원도 평창군에 위치한 도암호* 상류의 가파른 고랭지밭이 환경과 농업이 공존하는 계단식밭으로 바뀐다.",
+          "기후에너지환경부 소속 원주지방환경청(청장 박소영)은 내년(2027년)부터 전년 25억 원에서 13배 늘어난 325억 원의 예산을 들여 도암호 상류 고랭지밭에서 발생하는 흙탕물을 근본적으로 저감하고 지속가능한 영농환경을 조성하는 계단식밭 확대 사업을 본격적으로 추진한다고 밝혔다."
+        ],
+        "conclusion": "",
+        "korea_implications": "",
+        "industry_implications": "",
+        "limitations": "원문 핵심 구절 자동 발췌(비번역). 전체 문맥을 확정적으로 재구성한 AI 요약은 아님.",
+        "evidence_sections": "발표기관 공개 본문/초록"
+      }
     },
     {
       "id": "2e3c2cfabf2f2b",
@@ -5699,7 +5916,7 @@
       "priority": "참고",
       "priority_reasons": [],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-29"
+      "source_last_attempt": "2027-01-01"
     },
     {
       "id": "d99ac404221657",
@@ -10201,7 +10418,7 @@
         "탄소배출권·GHG"
       ],
       "priority_basis": "개인 관심주제와 공개 제목·발췌문의 키워드 일치",
-      "source_last_attempt": "2026-12-29"
+      "source_last_attempt": "2027-01-01"
     },
     {
       "id": "d776660b1627c6",
